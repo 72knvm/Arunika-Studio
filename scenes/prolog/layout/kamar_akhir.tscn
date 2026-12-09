@@ -1,0 +1,75 @@
+[gd_scene format=3]
+
+[ext_resource type="FontFile" path="res://assets/fonts/pixelify.ttf" id="1_qm4fi"]
+[ext_resource type="Texture2D" path="res://assets/world/ruins/sky.png" id="2_j26bw"]
+[ext_resource type="Texture2D" path="res://assets/world/ruins/city.tres" id="3_s21tp"]
+[ext_resource type="Texture2D" path="res://assets/world/room/aftermath.png" id="4_1hd4f"]
+[ext_resource type="Shader" path="res://assets/shaders/cutout.gdshader" id="5_yvcr7"]
+[ext_resource type="Texture2D" path="res://assets/characters/saka/idle_left.png" id="6_tow5k"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_qm4fi"]
+shader = ExtResource("5_yvcr7")
+shader_parameter/alpha_threshold = null
+
+[sub_resource type="AtlasTexture" id="IdleLeft1"]
+atlas = ExtResource("6_tow5k")
+region = Rect2(154, 33, 223, 689)
+filter_clip = true
+
+[node name="KamarSetelahDoomsday" type="Node2D" unique_id=337213746]
+texture_filter = 1
+
+[node name="Judul" type="Label" parent="." unique_id=2139702724]
+z_index = 250
+offset_left = 48.0
+offset_top = -108.0
+offset_right = 48.0
+offset_bottom = -108.0
+theme_override_colors/font_color = Color(0.91764706, 0.8627451, 0.73333335, 1)
+theme_override_fonts/font = ExtResource("1_qm4fi")
+theme_override_font_sizes/font_size = 68
+text = "6 · Kamar Saka setelah Doomsday"
+
+[node name="Peta" type="Control" parent="." unique_id=1261544116]
+clip_contents = true
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1672.0
+offset_bottom = 941.0
+mouse_filter = 2
+
+[node name="Aset" type="Node2D" parent="Peta" unique_id=102920173]
+
+[node name="WindowClip" type="Control" parent="Peta/Aset" unique_id=1014173400]
+clip_contents = true
+layout_mode = 3
+anchors_preset = 0
+offset_left = 239.0
+offset_top = 254.0
+offset_right = 944.0
+offset_bottom = 503.0
+mouse_filter = 2
+
+[node name="Sky" type="Sprite2D" parent="Peta/Aset/WindowClip" unique_id=596991082]
+position = Vector2(-195, -254)
+texture = ExtResource("2_j26bw")
+centered = false
+
+[node name="City" type="Sprite2D" parent="Peta/Aset/WindowClip" unique_id=523431468]
+position = Vector2(-239, -254)
+texture = ExtResource("3_s21tp")
+centered = false
+
+[node name="RoomShell" type="Sprite2D" parent="Peta/Aset" unique_id=794524722]
+texture = ExtResource("4_1hd4f")
+centered = false
+
+[node name="SakaPreview" type="Node2D" parent="Peta/Aset" unique_id=993910147]
+z_index = 2
+position = Vector2(1320, 760)
+
+[node name="Sprite" type="Sprite2D" parent="Peta/Aset/SakaPreview" unique_id=1548464268]
+material = SubResource("ShaderMaterial_qm4fi")
+scale = Vector2(0.54992765, 0.54992765)
+texture = SubResource("IdleLeft1")
+offset = Vector2(0, -344.5)

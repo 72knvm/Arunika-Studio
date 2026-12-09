@@ -1,0 +1,48 @@
+{
+  "intro": [
+    {"speaker": "Saka", "text": "Permisi... Ki Pranata?"},
+    {"speaker": "Ki Pranata", "text": "Iya. Ada apa, Nak?"},
+    {"speaker": "Saka", "text": "Ibu yang lagi jemur ikan dekat pantai nyuruh saya ke sini, Ki. Katanya saya boleh pinjam kain kering."}
+  ],
+  "intro_alone": [
+    {"speaker": "Saka", "text": "Permisi... boleh saya minta tolong?"},
+    {"speaker": "Ki Pranata", "text": "Tentu, Nak. Ada apa?"},
+    {"speaker": "Saka", "text": "Baju saya basah semua. Apa ada kain kering yang bisa saya pinjam?"}
+  ],
+  "conversation": [
+    {"speaker": "Ki Pranata", "text": "Boleh. Tapi... kau datang dari mana? Pakaianmu asing sekali."},
+    {"speaker": "Ki Pranata", "text": "Dan matamu... mengapa sebelahnya bercahaya?"},
+    {"speaker": "Saka", "text": "Ini... alat untuk membantu saya melihat, Ki."},
+    {"speaker": "Ki Pranata", "text": "Alat...? Belum pernah kulihat yang seperti itu."},
+    {"speaker": "Ki Pranata", "text": "Kau bisa bercerita nanti. Berteduhlah dulu. Kau baru naik dari laut?"},
+    {"speaker": "Saka", "text": "Iya, Ki. Perahu saya karam. Saya terbawa arus... tadi cuma bisa pegangan sama kayu sampai ke pantai."},
+    {"speaker": "Ki Pranata", "text": "Karam...? Syukur kau masih selamat. Ombak di selat ini tak selalu ramah."},
+    {"speaker": "Ki Pranata", "text": "Siapa namamu, Nak?"},
+    {"speaker": "Saka", "text": "Saka."},
+    {"speaker": "Ki Pranata", "text": "Dengar, Saka. Kau perlu mengganti pakaianmu sebelum berjalan lebih jauh."},
+    {"speaker": "Saka", "text": "Karena bajunya basah?"},
+    {"speaker": "Ki Pranata", "text": "Bukan hanya itu. Pakaianmu terlalu mencolok untuk orang di sini."},
+    {"speaker": "Ki Pranata", "text": "Kalau prajurit bandar melihatmu, mereka bisa mengira kau mata-mata. Akan sulit menjelaskan dirimu nanti."},
+    {"speaker": "Ki Pranata", "text": "Pakai kain ini. Simpan dulu pakaianmu. Setidaknya kau tak terlalu menarik perhatian."},
+    {"speaker": "Saka", "text": "Baik, Ki. Terima kasih."}
+  ],
+  "after_change": [
+    {"speaker": "Ki Pranata", "text": "Kalau hendak mencari tumpangan ke bandar, ikuti jalan di sebelah sana. Tapi jauhi tanjung timur."},
+    {"speaker": "Saka", "text": "Memangnya ada apa di sana?"},
+    {"speaker": "Ki Pranata", "text": "Ada kuil pesisir. Tetua sudah menutupnya, tetapi langit di atasnya masih sering bergemuruh tanpa hujan."},
+    {"speaker": "Ki Pranata", "text": "Petirnya berwarna ungu. Orang-orang pun tak berani mendekat."},
+    {"speaker": "Saka", "text": "...Petir ungu?"},
+    {"speaker": "Ki Pranata", "text": "Ya. Entah apa yang sedang terjadi di sana. Lebih baik kau menghindarinya."},
+    {"speaker": "Saka", "text": "Saya mengerti, Ki. Terima kasih... sudah menolong saya."},
+    {"speaker": "Ki Pranata", "text": "Hati-hati di jalan, Saka."},
+    {"speaker": "Saka (batin)", "text": "Petir ungu... sama kayak di jembatan."},
+    {"speaker": "Saka (batin)", "text": "Kalau itu jejak Kala... mungkin gua bisa nemuin petunjuk soal Tara di sana."},
+    {"speaker": "Saka (batin)", "text": "Gua harus lihat sendiri."}
+  ],
+  "repeat": [
+    {"speaker": "Ki Pranata", "text": "Pakai dulu kainnya, Saka. Kau bisa berganti di tempat teduh."}
+  ],
+  "repeat_after_change": [
+    {"speaker": "Ki Pranata", "text": "Hati-hati di jalan, Saka."}
+  ]
+}

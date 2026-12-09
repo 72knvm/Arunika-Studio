@@ -1,0 +1,21 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/prolog/layout/kamar_akhir.tscn" id="1_kamar_akhir"]
+[ext_resource type="PackedScene" path="res://scenes/prolog/layout/komputer.tscn" id="2_komputer"]
+[ext_resource type="PackedScene" path="res://scenes/prolog/layout/brankas.tscn" id="3_brankas"]
+[ext_resource type="PackedScene" path="res://scenes/prolog/layout/portal.tscn" id="4_portal"]
+
+[node name="PenutupProlog" type="Node2D" unique_id=861482904]
+texture_filter = 1
+
+[node name="KamarSetelahDoomsday" parent="." instance=ExtResource("1_kamar_akhir")]
+position = Vector2(0, 145)
+
+[node name="Komputer" parent="." instance=ExtResource("2_komputer")]
+position = Vector2(1832, 145)
+
+[node name="Brankas" parent="." instance=ExtResource("3_brankas")]
+position = Vector2(0, 1275)
+
+[node name="Portal" parent="." instance=ExtResource("4_portal")]
+position = Vector2(1832, 1275)

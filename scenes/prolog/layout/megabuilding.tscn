@@ -1,0 +1,101 @@
+[gd_scene format=3]
+
+[ext_resource type="FontFile" path="res://assets/fonts/pixelify.ttf" id="1_8y7ys"]
+[ext_resource type="Shader" path="res://assets/shaders/cutout.gdshader" id="5_5tt08"]
+[ext_resource type="Texture2D" path="res://assets/world/tower/exterior.png" id="40_aq44c"]
+[ext_resource type="Texture2D" path="res://assets/world/tower/door.png" id="41_o1d31"]
+[ext_resource type="Texture2D" path="res://assets/characters/saka/idle_left.png" id="42_imk3c"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_03e1f"]
+atlas = ExtResource("40_aq44c")
+region = Rect2(0, 940, 1672, 1)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p4qd6"]
+atlas = ExtResource("41_o1d31")
+region = Rect2(0, 0, 150, 450)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_c01jd"]
+atlas = ExtResource("41_o1d31")
+region = Rect2(150, 0, 150, 450)
+filter_clip = true
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_w3nf5"]
+shader = ExtResource("5_5tt08")
+shader_parameter/alpha_threshold = null
+
+[sub_resource type="AtlasTexture" id="IdleLeft1"]
+atlas = ExtResource("42_imk3c")
+region = Rect2(154, 33, 223, 689)
+filter_clip = true
+
+[node name="Megabuilding" type="Node2D" unique_id=424804605]
+texture_filter = 1
+
+[node name="Judul" type="Label" parent="." unique_id=2133112535]
+z_index = 250
+offset_left = 48.0
+offset_top = -108.0
+offset_right = 48.0
+offset_bottom = -108.0
+theme_override_colors/font_color = Color(0.91764706, 0.8627451, 0.73333335, 1)
+theme_override_fonts/font = ExtResource("1_8y7ys")
+theme_override_font_sizes/font_size = 68
+text = "5 · Pintu Megabuilding"
+
+[node name="Peta" type="Control" parent="." unique_id=1817476574]
+clip_contents = true
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1672.0
+offset_bottom = 941.0
+mouse_filter = 2
+
+[node name="Aset" type="Node2D" parent="Peta" unique_id=729447930]
+
+[node name="EntranceFacade" type="Node2D" parent="Peta/Aset" unique_id=746282224]
+texture_filter = 1
+
+[node name="Exterior" type="Sprite2D" parent="Peta/Aset/EntranceFacade" unique_id=1289288418]
+texture = ExtResource("40_aq44c")
+centered = false
+
+[node name="GroundExtension" type="Sprite2D" parent="Peta/Aset/EntranceFacade" unique_id=714194029]
+position = Vector2(0, 941)
+scale = Vector2(1, 700)
+texture = SubResource("AtlasTexture_03e1f")
+centered = false
+
+[node name="DoorOpening" type="Control" parent="Peta/Aset/EntranceFacade" unique_id=909736929]
+clip_contents = true
+layout_mode = 3
+anchors_preset = 0
+offset_left = 280.0
+offset_top = 420.0
+offset_right = 580.0
+offset_bottom = 870.0
+mouse_filter = 2
+
+[node name="Node2D" type="Node2D" parent="Peta/Aset/EntranceFacade/DoorOpening" unique_id=1474802250]
+
+[node name="Sprite2D" type="Sprite2D" parent="Peta/Aset/EntranceFacade/DoorOpening/Node2D" unique_id=1933818027]
+texture = SubResource("AtlasTexture_p4qd6")
+centered = false
+
+[node name="Node2D2" type="Node2D" parent="Peta/Aset/EntranceFacade/DoorOpening" unique_id=1733513898]
+position = Vector2(150, 0)
+
+[node name="Sprite2D" type="Sprite2D" parent="Peta/Aset/EntranceFacade/DoorOpening/Node2D2" unique_id=138553388]
+texture = SubResource("AtlasTexture_c01jd")
+centered = false
+
+[node name="SakaPreview" type="Node2D" parent="Peta/Aset" unique_id=776349400]
+z_index = 2
+position = Vector2(1380, 870)
+
+[node name="Sprite" type="Sprite2D" parent="Peta/Aset/SakaPreview" unique_id=2130768369]
+material = SubResource("ShaderMaterial_w3nf5")
+scale = Vector2(0.54992765, 0.54992765)
+texture = SubResource("IdleLeft1")
+offset = Vector2(0, -344.5)

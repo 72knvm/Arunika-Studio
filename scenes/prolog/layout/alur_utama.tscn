@@ -1,0 +1,29 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/prolog/layout/kamar.tscn" id="1_kamar"]
+[ext_resource type="PackedScene" path="res://scenes/prolog/layout/jembatan.tscn" id="2_jembatan"]
+[ext_resource type="PackedScene" path="res://scenes/prolog/layout/kedai.tscn" id="3_kedai"]
+[ext_resource type="PackedScene" path="res://scenes/prolog/layout/doomsday.tscn" id="4_doomsday"]
+[ext_resource type="PackedScene" path="res://scenes/prolog/layout/megabuilding.tscn" id="5_megabuilding"]
+[ext_resource type="PackedScene" path="res://scenes/prolog/layout/pintu.tscn" id="6_pintu"]
+
+[node name="AsetProlog" type="Node2D" unique_id=17831793]
+texture_filter = 1
+
+[node name="KamarSaka" parent="." instance=ExtResource("1_kamar")]
+position = Vector2(0, 145)
+
+[node name="JembatanAstanapura" parent="." instance=ExtResource("2_jembatan")]
+position = Vector2(0, 1275)
+
+[node name="KedaiMakInah" parent="." instance=ExtResource("3_kedai")]
+position = Vector2(0, 2405)
+
+[node name="Doomsday" parent="." instance=ExtResource("4_doomsday")]
+position = Vector2(0, 3535)
+
+[node name="Megabuilding" parent="." instance=ExtResource("5_megabuilding")]
+position = Vector2(0, 4665)
+
+[node name="TampilanDekatPintu" parent="." instance=ExtResource("6_pintu")]
+position = Vector2(1832, 4665)

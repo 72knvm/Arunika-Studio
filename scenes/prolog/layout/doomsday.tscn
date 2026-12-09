@@ -1,0 +1,690 @@
+[gd_scene format=3]
+
+[ext_resource type="FontFile" path="res://assets/fonts/pixelify.ttf" id="1_8y7ys"]
+[ext_resource type="Shader" path="res://assets/shaders/cutout.gdshader" id="5_5tt08"]
+[ext_resource type="Texture2D" path="res://assets/characters/saka/idle_right.png" id="15_v5jnu"]
+[ext_resource type="Material" path="res://assets/world/ruins/sky_material.tres" id="21_pgi7p"]
+[ext_resource type="Texture2D" path="res://assets/world/ruins/sky.png" id="22_b8l03"]
+[ext_resource type="Material" path="res://assets/world/ruins/sea_material.tres" id="23_vop1p"]
+[ext_resource type="Texture2D" path="res://assets/world/ruins/sea.tres" id="24_6773x"]
+[ext_resource type="Texture2D" path="res://assets/world/ruins/city.tres" id="25_xiiyg"]
+[ext_resource type="Material" path="res://assets/world/ruins/floor_material.tres" id="26_genb7"]
+[ext_resource type="Texture2D" path="res://assets/world/ruins/floor.tres" id="27_bf8ub"]
+[ext_resource type="Material" path="res://assets/world/ruins/glass_material.tres" id="28_ocs23"]
+[ext_resource type="Texture2D" path="res://assets/world/ruins/rail.tres" id="29_t2jhi"]
+[ext_resource type="Material" path="res://assets/world/ruins/lamp_material.tres" id="30_ha2dh"]
+[ext_resource type="Texture2D" path="res://assets/world/ruins/lamp_leaning.tres" id="31_x42bi"]
+[ext_resource type="Texture2D" path="res://assets/world/ruins/lamp_snapped.tres" id="32_xeqxy"]
+[ext_resource type="Material" path="res://assets/props/debris/material.tres" id="33_37gw6"]
+[ext_resource type="Texture2D" path="res://assets/props/debris/concrete01.tres" id="34_iykqu"]
+[ext_resource type="Texture2D" path="res://assets/props/debris/concrete02.tres" id="35_2wdhl"]
+[ext_resource type="Texture2D" path="res://assets/props/debris/concrete03.tres" id="36_mqoxo"]
+[ext_resource type="Shader" path="res://assets/shaders/possession.gdshader" id="37_rtvq3"]
+[ext_resource type="Texture2D" path="res://assets/characters/tara/maestro.png" id="38_6tj22"]
+[ext_resource type="Shader" path="res://assets/shaders/portal.gdshader" id="39_dk80c"]
+
+[sub_resource type="AtlasTexture" id="IdleRight1"]
+atlas = ExtResource("15_v5jnu")
+region = Rect2(184, 123, 169, 542)
+filter_clip = true
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_lq4sy"]
+shader = ExtResource("5_5tt08")
+shader_parameter/alpha_threshold = null
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_jkw6q"]
+shader = ExtResource("37_rtvq3")
+shader_parameter/strength = null
+shader_parameter/pulse = null
+shader_parameter/alpha_threshold = null
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7h3o7"]
+atlas = ExtResource("38_6tj22")
+region = Rect2(46, 20, 933, 1434)
+filter_clip = true
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_hrmwe"]
+shader = ExtResource("5_5tt08")
+shader_parameter/alpha_threshold = null
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_5bs4t"]
+shader = ExtResource("39_dk80c")
+shader_parameter/portal_radius = Vector2(140.95093, 183.16032)
+shader_parameter/surface_size = Vector2(422.85278, 549.48096)
+shader_parameter/elapsed = 0.0
+shader_parameter/openness = 0.9
+shader_parameter/intake = 0.0
+shader_parameter/pixel_size = 3.0
+
+[node name="Doomsday" type="Node2D" unique_id=1403728890]
+texture_filter = 1
+
+[node name="Judul" type="Label" parent="." unique_id=1411680909]
+z_index = 250
+offset_left = 48.0
+offset_top = -108.0
+offset_right = 48.0
+offset_bottom = -108.0
+theme_override_colors/font_color = Color(0.91764706, 0.8627451, 0.73333335, 1)
+theme_override_fonts/font = ExtResource("1_8y7ys")
+theme_override_font_sizes/font_size = 68
+text = "4 · Doomsday di jembatan"
+
+[node name="Peta" type="Control" parent="." unique_id=1366659124]
+clip_contents = true
+layout_mode = 3
+anchors_preset = 0
+offset_right = 4800.0
+offset_bottom = 941.0
+mouse_filter = 2
+
+[node name="Aset" type="Node2D" parent="Peta" unique_id=1453896622]
+
+[node name="Latar" type="Node2D" parent="Peta/Aset" unique_id=129511035]
+
+[node name="Sky" type="Sprite2D" parent="Peta/Aset/Latar" unique_id=19671886]
+material = ExtResource("21_pgi7p")
+scale = Vector2(2.8708134, 1)
+texture = ExtResource("22_b8l03")
+centered = false
+
+[node name="Sea" type="Sprite2D" parent="Peta/Aset/Latar" unique_id=701905210]
+material = ExtResource("23_vop1p")
+position = Vector2(0, 554)
+scale = Vector2(2.8708134, 1.0661157)
+texture = ExtResource("24_6773x")
+centered = false
+
+[node name="City" type="Sprite2D" parent="Peta/Aset/Latar" unique_id=1726146211]
+material = SubResource("ShaderMaterial_lq4sy")
+scale = Vector2(2.8708134, 0.9870968)
+texture = ExtResource("25_xiiyg")
+centered = false
+
+[node name="RuinedArt" type="Node2D" parent="Peta/Aset" unique_id=976986404]
+
+[node name="Sprite2D" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=1687828756]
+material = ExtResource("26_genb7")
+position = Vector2(-1920, 832)
+scale = Vector2(1, 0.88617885)
+texture = ExtResource("27_bf8ub")
+centered = false
+
+[node name="Polygon2D" type="Polygon2D" parent="Peta/Aset/RuinedArt/Sprite2D" unique_id=216674127]
+z_index = -1
+color = Color(0.14117648, 0.19215687, 0.23529412, 1)
+polygon = PackedVector2Array(0, 123, 384, 123, 384, 969.33026, 0, 969.33026)
+
+[node name="Sprite2D2" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=1543200973]
+material = ExtResource("26_genb7")
+position = Vector2(-1536, 832)
+scale = Vector2(1, 0.88617885)
+texture = ExtResource("27_bf8ub")
+centered = false
+
+[node name="Polygon2D" type="Polygon2D" parent="Peta/Aset/RuinedArt/Sprite2D2" unique_id=1818714715]
+z_index = -1
+color = Color(0.14117648, 0.19215687, 0.23529412, 1)
+polygon = PackedVector2Array(0, 123, 384, 123, 384, 969.33026, 0, 969.33026)
+
+[node name="Sprite2D3" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=1060334924]
+material = ExtResource("26_genb7")
+position = Vector2(-1152, 832)
+scale = Vector2(1, 0.88617885)
+texture = ExtResource("27_bf8ub")
+centered = false
+
+[node name="Polygon2D" type="Polygon2D" parent="Peta/Aset/RuinedArt/Sprite2D3" unique_id=1195127019]
+z_index = -1
+color = Color(0.14117648, 0.19215687, 0.23529412, 1)
+polygon = PackedVector2Array(0, 123, 384, 123, 384, 969.33026, 0, 969.33026)
+
+[node name="Sprite2D4" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=1468252351]
+material = ExtResource("26_genb7")
+position = Vector2(-768, 832)
+scale = Vector2(1, 0.88617885)
+texture = ExtResource("27_bf8ub")
+centered = false
+
+[node name="Polygon2D" type="Polygon2D" parent="Peta/Aset/RuinedArt/Sprite2D4" unique_id=277832159]
+z_index = -1
+color = Color(0.14117648, 0.19215687, 0.23529412, 1)
+polygon = PackedVector2Array(0, 123, 384, 123, 384, 969.33026, 0, 969.33026)
+
+[node name="Sprite2D5" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=2096103466]
+material = ExtResource("26_genb7")
+position = Vector2(-384, 832)
+scale = Vector2(1, 0.88617885)
+texture = ExtResource("27_bf8ub")
+centered = false
+
+[node name="Polygon2D" type="Polygon2D" parent="Peta/Aset/RuinedArt/Sprite2D5" unique_id=745508088]
+z_index = -1
+color = Color(0.14117648, 0.19215687, 0.23529412, 1)
+polygon = PackedVector2Array(0, 123, 384, 123, 384, 969.33026, 0, 969.33026)
+
+[node name="Sprite2D6" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=1911850467]
+material = ExtResource("26_genb7")
+position = Vector2(0, 832)
+scale = Vector2(1, 0.88617885)
+texture = ExtResource("27_bf8ub")
+centered = false
+
+[node name="Polygon2D" type="Polygon2D" parent="Peta/Aset/RuinedArt/Sprite2D6" unique_id=772251183]
+z_index = -1
+color = Color(0.14117648, 0.19215687, 0.23529412, 1)
+polygon = PackedVector2Array(0, 123, 384, 123, 384, 969.33026, 0, 969.33026)
+
+[node name="Sprite2D7" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=1999284430]
+material = ExtResource("26_genb7")
+position = Vector2(384, 832)
+scale = Vector2(1, 0.88617885)
+texture = ExtResource("27_bf8ub")
+centered = false
+
+[node name="Polygon2D" type="Polygon2D" parent="Peta/Aset/RuinedArt/Sprite2D7" unique_id=162524876]
+z_index = -1
+color = Color(0.14117648, 0.19215687, 0.23529412, 1)
+polygon = PackedVector2Array(0, 123, 384, 123, 384, 969.33026, 0, 969.33026)
+
+[node name="Sprite2D8" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=1686742742]
+material = ExtResource("26_genb7")
+position = Vector2(768, 832)
+scale = Vector2(1, 0.88617885)
+texture = ExtResource("27_bf8ub")
+centered = false
+
+[node name="Polygon2D" type="Polygon2D" parent="Peta/Aset/RuinedArt/Sprite2D8" unique_id=647900720]
+z_index = -1
+color = Color(0.14117648, 0.19215687, 0.23529412, 1)
+polygon = PackedVector2Array(0, 123, 384, 123, 384, 969.33026, 0, 969.33026)
+
+[node name="Sprite2D9" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=1810252953]
+material = ExtResource("26_genb7")
+position = Vector2(1152, 832)
+scale = Vector2(1, 0.88617885)
+texture = ExtResource("27_bf8ub")
+centered = false
+
+[node name="Polygon2D" type="Polygon2D" parent="Peta/Aset/RuinedArt/Sprite2D9" unique_id=2036406659]
+z_index = -1
+color = Color(0.14117648, 0.19215687, 0.23529412, 1)
+polygon = PackedVector2Array(0, 123, 384, 123, 384, 969.33026, 0, 969.33026)
+
+[node name="Sprite2D10" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=337753664]
+material = ExtResource("26_genb7")
+position = Vector2(1536, 832)
+scale = Vector2(1, 0.88617885)
+texture = ExtResource("27_bf8ub")
+centered = false
+
+[node name="Polygon2D" type="Polygon2D" parent="Peta/Aset/RuinedArt/Sprite2D10" unique_id=1757736811]
+z_index = -1
+color = Color(0.14117648, 0.19215687, 0.23529412, 1)
+polygon = PackedVector2Array(0, 123, 384, 123, 384, 969.33026, 0, 969.33026)
+
+[node name="Sprite2D11" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=2092308480]
+material = ExtResource("26_genb7")
+position = Vector2(1920, 832)
+scale = Vector2(1, 0.88617885)
+texture = ExtResource("27_bf8ub")
+centered = false
+
+[node name="Polygon2D" type="Polygon2D" parent="Peta/Aset/RuinedArt/Sprite2D11" unique_id=1522309418]
+z_index = -1
+color = Color(0.14117648, 0.19215687, 0.23529412, 1)
+polygon = PackedVector2Array(0, 123, 384, 123, 384, 969.33026, 0, 969.33026)
+
+[node name="Sprite2D12" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=1152657472]
+material = ExtResource("26_genb7")
+position = Vector2(2304, 832)
+scale = Vector2(1, 0.88617885)
+texture = ExtResource("27_bf8ub")
+centered = false
+
+[node name="Polygon2D" type="Polygon2D" parent="Peta/Aset/RuinedArt/Sprite2D12" unique_id=42922046]
+z_index = -1
+color = Color(0.14117648, 0.19215687, 0.23529412, 1)
+polygon = PackedVector2Array(0, 123, 384, 123, 384, 969.33026, 0, 969.33026)
+
+[node name="Sprite2D13" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=2029596960]
+material = ExtResource("26_genb7")
+position = Vector2(2688, 832)
+scale = Vector2(1, 0.88617885)
+texture = ExtResource("27_bf8ub")
+centered = false
+
+[node name="Polygon2D" type="Polygon2D" parent="Peta/Aset/RuinedArt/Sprite2D13" unique_id=1466916157]
+z_index = -1
+color = Color(0.14117648, 0.19215687, 0.23529412, 1)
+polygon = PackedVector2Array(0, 123, 384, 123, 384, 969.33026, 0, 969.33026)
+
+[node name="Sprite2D14" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=812519385]
+material = ExtResource("26_genb7")
+position = Vector2(3072, 832)
+scale = Vector2(1, 0.88617885)
+texture = ExtResource("27_bf8ub")
+centered = false
+
+[node name="Polygon2D" type="Polygon2D" parent="Peta/Aset/RuinedArt/Sprite2D14" unique_id=1832397300]
+z_index = -1
+color = Color(0.14117648, 0.19215687, 0.23529412, 1)
+polygon = PackedVector2Array(0, 123, 384, 123, 384, 969.33026, 0, 969.33026)
+
+[node name="Sprite2D15" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=203072123]
+material = ExtResource("26_genb7")
+position = Vector2(3456, 832)
+scale = Vector2(1, 0.88617885)
+texture = ExtResource("27_bf8ub")
+centered = false
+
+[node name="Polygon2D" type="Polygon2D" parent="Peta/Aset/RuinedArt/Sprite2D15" unique_id=318444317]
+z_index = -1
+color = Color(0.14117648, 0.19215687, 0.23529412, 1)
+polygon = PackedVector2Array(0, 123, 384, 123, 384, 969.33026, 0, 969.33026)
+
+[node name="Sprite2D16" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=1232211635]
+material = ExtResource("26_genb7")
+position = Vector2(3840, 832)
+scale = Vector2(1, 0.88617885)
+texture = ExtResource("27_bf8ub")
+centered = false
+
+[node name="Polygon2D" type="Polygon2D" parent="Peta/Aset/RuinedArt/Sprite2D16" unique_id=1055295702]
+z_index = -1
+color = Color(0.14117648, 0.19215687, 0.23529412, 1)
+polygon = PackedVector2Array(0, 123, 384, 123, 384, 969.33026, 0, 969.33026)
+
+[node name="Sprite2D17" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=1434723981]
+material = ExtResource("26_genb7")
+position = Vector2(4224, 832)
+scale = Vector2(1, 0.88617885)
+texture = ExtResource("27_bf8ub")
+centered = false
+
+[node name="Polygon2D" type="Polygon2D" parent="Peta/Aset/RuinedArt/Sprite2D17" unique_id=236650109]
+z_index = -1
+color = Color(0.14117648, 0.19215687, 0.23529412, 1)
+polygon = PackedVector2Array(0, 123, 384, 123, 384, 969.33026, 0, 969.33026)
+
+[node name="Sprite2D18" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=1741437486]
+material = ExtResource("26_genb7")
+position = Vector2(4608, 832)
+scale = Vector2(1, 0.88617885)
+texture = ExtResource("27_bf8ub")
+centered = false
+
+[node name="Polygon2D" type="Polygon2D" parent="Peta/Aset/RuinedArt/Sprite2D18" unique_id=1345590525]
+z_index = -1
+color = Color(0.14117648, 0.19215687, 0.23529412, 1)
+polygon = PackedVector2Array(0, 123, 384, 123, 384, 969.33026, 0, 969.33026)
+
+[node name="Sprite2D19" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=518090595]
+material = ExtResource("26_genb7")
+position = Vector2(4992, 832)
+scale = Vector2(1, 0.88617885)
+texture = ExtResource("27_bf8ub")
+centered = false
+
+[node name="Polygon2D" type="Polygon2D" parent="Peta/Aset/RuinedArt/Sprite2D19" unique_id=2012577608]
+z_index = -1
+color = Color(0.14117648, 0.19215687, 0.23529412, 1)
+polygon = PackedVector2Array(0, 123, 384, 123, 384, 969.33026, 0, 969.33026)
+
+[node name="Sprite2D20" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=1159582774]
+material = ExtResource("26_genb7")
+position = Vector2(5376, 832)
+scale = Vector2(1, 0.88617885)
+texture = ExtResource("27_bf8ub")
+centered = false
+
+[node name="Polygon2D" type="Polygon2D" parent="Peta/Aset/RuinedArt/Sprite2D20" unique_id=141601347]
+z_index = -1
+color = Color(0.14117648, 0.19215687, 0.23529412, 1)
+polygon = PackedVector2Array(0, 123, 384, 123, 384, 969.33026, 0, 969.33026)
+
+[node name="Sprite2D21" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=1064687506]
+material = ExtResource("26_genb7")
+position = Vector2(5760, 832)
+scale = Vector2(1, 0.88617885)
+texture = ExtResource("27_bf8ub")
+centered = false
+
+[node name="Polygon2D" type="Polygon2D" parent="Peta/Aset/RuinedArt/Sprite2D21" unique_id=1358606949]
+z_index = -1
+color = Color(0.14117648, 0.19215687, 0.23529412, 1)
+polygon = PackedVector2Array(0, 123, 384, 123, 384, 969.33026, 0, 969.33026)
+
+[node name="Sprite2D22" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=2076840409]
+material = ExtResource("26_genb7")
+position = Vector2(6144, 832)
+scale = Vector2(1, 0.88617885)
+texture = ExtResource("27_bf8ub")
+centered = false
+
+[node name="Polygon2D" type="Polygon2D" parent="Peta/Aset/RuinedArt/Sprite2D22" unique_id=668689337]
+z_index = -1
+color = Color(0.14117648, 0.19215687, 0.23529412, 1)
+polygon = PackedVector2Array(0, 123, 384, 123, 384, 969.33026, 0, 969.33026)
+
+[node name="RuinedRail-4" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=28138166]
+material = ExtResource("28_ocs23")
+position = Vector2(-1833.5385, 630)
+scale = Vector2(0.34529915, 0.34529915)
+texture = ExtResource("29_t2jhi")
+centered = false
+
+[node name="RuinedRail-3" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=1887681735]
+material = ExtResource("28_ocs23")
+position = Vector2(-1375.1538, 630)
+scale = Vector2(0.34529915, 0.34529915)
+texture = ExtResource("29_t2jhi")
+centered = false
+
+[node name="RuinedRail-2" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=270937022]
+material = ExtResource("28_ocs23")
+position = Vector2(-916.7692, 630)
+scale = Vector2(0.34529915, 0.34529915)
+texture = ExtResource("29_t2jhi")
+centered = false
+
+[node name="RuinedRail-1" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=1175657885]
+material = ExtResource("28_ocs23")
+position = Vector2(-458.3846, 630)
+scale = Vector2(0.34529915, 0.34529915)
+texture = ExtResource("29_t2jhi")
+centered = false
+
+[node name="RuinedRail0" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=1887762054]
+material = ExtResource("28_ocs23")
+position = Vector2(0, 630)
+scale = Vector2(0.34529915, 0.34529915)
+texture = ExtResource("29_t2jhi")
+centered = false
+
+[node name="RuinedRail1" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=842121362]
+material = ExtResource("28_ocs23")
+position = Vector2(458.3846, 630)
+scale = Vector2(0.34529915, 0.34529915)
+texture = ExtResource("29_t2jhi")
+centered = false
+
+[node name="RuinedRail2" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=459502174]
+material = ExtResource("28_ocs23")
+position = Vector2(916.7692, 630)
+scale = Vector2(0.34529915, 0.34529915)
+texture = ExtResource("29_t2jhi")
+centered = false
+
+[node name="RuinedRail3" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=882287141]
+material = ExtResource("28_ocs23")
+position = Vector2(1375.1538, 630)
+scale = Vector2(0.34529915, 0.34529915)
+texture = ExtResource("29_t2jhi")
+centered = false
+
+[node name="RuinedRail4" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=169305639]
+material = ExtResource("28_ocs23")
+position = Vector2(1833.5385, 630)
+scale = Vector2(0.34529915, 0.34529915)
+texture = ExtResource("29_t2jhi")
+centered = false
+
+[node name="RuinedRail5" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=949603901]
+material = ExtResource("28_ocs23")
+position = Vector2(2291.923, 630)
+scale = Vector2(0.34529915, 0.34529915)
+texture = ExtResource("29_t2jhi")
+centered = false
+
+[node name="RuinedRail6" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=881643013]
+material = ExtResource("28_ocs23")
+position = Vector2(2750.3076, 630)
+scale = Vector2(0.34529915, 0.34529915)
+texture = ExtResource("29_t2jhi")
+centered = false
+
+[node name="RuinedRail7" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=838920507]
+material = ExtResource("28_ocs23")
+position = Vector2(3208.6924, 630)
+scale = Vector2(0.34529915, 0.34529915)
+texture = ExtResource("29_t2jhi")
+centered = false
+
+[node name="RuinedRail8" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=562324424]
+material = ExtResource("28_ocs23")
+position = Vector2(3667.077, 630)
+scale = Vector2(0.34529915, 0.34529915)
+texture = ExtResource("29_t2jhi")
+centered = false
+
+[node name="RuinedRail9" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=1496293369]
+material = ExtResource("28_ocs23")
+position = Vector2(4125.4614, 630)
+scale = Vector2(0.34529915, 0.34529915)
+texture = ExtResource("29_t2jhi")
+centered = false
+
+[node name="RuinedRail10" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=1455424280]
+material = ExtResource("28_ocs23")
+position = Vector2(4583.846, 630)
+scale = Vector2(0.34529915, 0.34529915)
+texture = ExtResource("29_t2jhi")
+centered = false
+
+[node name="RuinedRail11" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=595460815]
+material = ExtResource("28_ocs23")
+position = Vector2(5042.231, 630)
+scale = Vector2(0.34529915, 0.34529915)
+texture = ExtResource("29_t2jhi")
+centered = false
+
+[node name="RuinedRail12" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=753346741]
+material = ExtResource("28_ocs23")
+position = Vector2(5500.615, 630)
+scale = Vector2(0.34529915, 0.34529915)
+texture = ExtResource("29_t2jhi")
+centered = false
+
+[node name="RuinedRail13" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=1682251960]
+material = ExtResource("28_ocs23")
+position = Vector2(5959, 630)
+scale = Vector2(0.34529915, 0.34529915)
+texture = ExtResource("29_t2jhi")
+centered = false
+
+[node name="RuinedRail14" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=1231874065]
+material = ExtResource("28_ocs23")
+position = Vector2(6417.385, 630)
+scale = Vector2(0.34529915, 0.34529915)
+texture = ExtResource("29_t2jhi")
+centered = false
+
+[node name="RuinedLamp-2" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=1371092419]
+material = ExtResource("30_ha2dh")
+position = Vector2(-2130, 181.92725)
+scale = Vector2(0.39636365, 0.39636365)
+texture = ExtResource("31_x42bi")
+centered = false
+
+[node name="RuinedLamp-1" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=1429343849]
+material = ExtResource("30_ha2dh")
+position = Vector2(-1030, 538.4905)
+scale = Vector2(0.34713376, 0.34713376)
+texture = ExtResource("32_xeqxy")
+centered = false
+
+[node name="RuinedLamp0" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=694279299]
+material = ExtResource("30_ha2dh")
+position = Vector2(70, 181.92725)
+scale = Vector2(0.39636365, 0.39636365)
+texture = ExtResource("31_x42bi")
+centered = false
+
+[node name="RuinedLamp1" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=666945275]
+material = ExtResource("30_ha2dh")
+position = Vector2(1170, 538.4905)
+scale = Vector2(0.34713376, 0.34713376)
+texture = ExtResource("32_xeqxy")
+centered = false
+
+[node name="RuinedLamp2" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=506947476]
+material = ExtResource("30_ha2dh")
+position = Vector2(2270, 181.92725)
+scale = Vector2(0.39636365, 0.39636365)
+texture = ExtResource("31_x42bi")
+centered = false
+
+[node name="RuinedLamp3" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=1105776470]
+material = ExtResource("30_ha2dh")
+position = Vector2(3370, 538.4905)
+scale = Vector2(0.34713376, 0.34713376)
+texture = ExtResource("32_xeqxy")
+centered = false
+
+[node name="RuinedLamp4" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=1144359303]
+material = ExtResource("30_ha2dh")
+position = Vector2(4470, 181.92725)
+scale = Vector2(0.39636365, 0.39636365)
+texture = ExtResource("31_x42bi")
+centered = false
+
+[node name="RuinedLamp5" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=1735296483]
+material = ExtResource("30_ha2dh")
+position = Vector2(5570, 538.4905)
+scale = Vector2(0.34713376, 0.34713376)
+texture = ExtResource("32_xeqxy")
+centered = false
+
+[node name="Sprite2D23" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=901201423]
+material = ExtResource("33_37gw6")
+position = Vector2(500, 848)
+scale = Vector2(0.08506616, 0.10714286)
+texture = ExtResource("34_iykqu")
+centered = false
+
+[node name="Sprite2D24" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=1830540205]
+material = ExtResource("33_37gw6")
+position = Vector2(810, 854)
+scale = Vector2(0.100446425, 0.13559322)
+texture = ExtResource("35_2wdhl")
+centered = false
+
+[node name="Sprite2D25" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=304017897]
+material = ExtResource("33_37gw6")
+position = Vector2(1120, 860)
+scale = Vector2(0.12195122, 0.08219178)
+texture = ExtResource("36_mqoxo")
+centered = false
+
+[node name="Sprite2D26" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=8539048]
+material = ExtResource("33_37gw6")
+position = Vector2(1430, 848)
+scale = Vector2(0.08506616, 0.10714286)
+texture = ExtResource("34_iykqu")
+centered = false
+
+[node name="Sprite2D27" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=713487223]
+material = ExtResource("33_37gw6")
+position = Vector2(1740, 854)
+scale = Vector2(0.100446425, 0.13559322)
+texture = ExtResource("35_2wdhl")
+centered = false
+
+[node name="Sprite2D28" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=1120886953]
+material = ExtResource("33_37gw6")
+position = Vector2(2050, 860)
+scale = Vector2(0.12195122, 0.08219178)
+texture = ExtResource("36_mqoxo")
+centered = false
+
+[node name="Sprite2D29" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=1781133856]
+material = ExtResource("33_37gw6")
+position = Vector2(2360, 848)
+scale = Vector2(0.08506616, 0.10714286)
+texture = ExtResource("34_iykqu")
+centered = false
+
+[node name="Sprite2D30" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=719018071]
+material = ExtResource("33_37gw6")
+position = Vector2(2670, 854)
+scale = Vector2(0.100446425, 0.13559322)
+texture = ExtResource("35_2wdhl")
+centered = false
+
+[node name="Sprite2D31" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=882207845]
+material = ExtResource("33_37gw6")
+position = Vector2(2980, 860)
+scale = Vector2(0.12195122, 0.08219178)
+texture = ExtResource("36_mqoxo")
+centered = false
+
+[node name="Sprite2D32" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=2137894125]
+material = ExtResource("33_37gw6")
+position = Vector2(3290, 848)
+scale = Vector2(0.08506616, 0.10714286)
+texture = ExtResource("34_iykqu")
+centered = false
+
+[node name="Sprite2D33" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=857983932]
+material = ExtResource("33_37gw6")
+position = Vector2(3600, 854)
+scale = Vector2(0.100446425, 0.13559322)
+texture = ExtResource("35_2wdhl")
+centered = false
+
+[node name="Sprite2D34" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=1926515509]
+material = ExtResource("33_37gw6")
+position = Vector2(3910, 860)
+scale = Vector2(0.12195122, 0.08219178)
+texture = ExtResource("36_mqoxo")
+centered = false
+
+[node name="Sprite2D35" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=1908089924]
+material = ExtResource("33_37gw6")
+position = Vector2(4220, 848)
+scale = Vector2(0.08506616, 0.10714286)
+texture = ExtResource("34_iykqu")
+centered = false
+
+[node name="Sprite2D36" type="Sprite2D" parent="Peta/Aset/RuinedArt" unique_id=624550922]
+material = ExtResource("33_37gw6")
+position = Vector2(4530, 854)
+scale = Vector2(0.100446425, 0.13559322)
+texture = ExtResource("35_2wdhl")
+centered = false
+
+[node name="Tara" type="Node2D" parent="Peta/Aset" unique_id=168834582]
+z_index = 2
+texture_filter = 1
+position = Vector2(2250, 270)
+
+[node name="DoomsdayPose" type="Sprite2D" parent="Peta/Aset/Tara" unique_id=2097054296]
+material = SubResource("ShaderMaterial_jkw6q")
+position = Vector2(-73.96722, -227.3719)
+scale = Vector2(0.15855782, 0.15855782)
+texture = SubResource("AtlasTexture_7h3o7")
+centered = false
+
+[node name="SakaPreview" type="Node2D" parent="Peta/Aset" unique_id=1602927699]
+z_index = 2
+position = Vector2(1650, 870)
+
+[node name="Sprite" type="Sprite2D" parent="Peta/Aset/SakaPreview" unique_id=840368940]
+material = SubResource("ShaderMaterial_hrmwe")
+scale = Vector2(0.6998158, 0.6998158)
+texture = SubResource("IdleRight1")
+offset = Vector2(0, -271)
+
+[node name="TemporalPortal" type="Node2D" parent="Peta/Aset" unique_id=2088400344]
+z_index = 1
+texture_filter = 1
+position = Vector2(2285.5044, 110.839676)
+
+[node name="PortalSurface" type="ColorRect" parent="Peta/Aset/TemporalPortal" unique_id=1459478871]
+material = SubResource("ShaderMaterial_5bs4t")
+offset_left = -211.42639
+offset_top = -274.74048
+offset_right = 211.42639
+offset_bottom = 274.74048
+mouse_filter = 2

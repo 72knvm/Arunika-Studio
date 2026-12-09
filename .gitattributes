@@ -1,0 +1,8 @@
+# Normalize EOL for all files that Git considers text files.
+* text=auto eol=lf
+
+# Keep this prototype's small artwork as regular binary files for simple clones.
+*.png binary -filter
+*.pxo binary -filter
+*.ogg binary
+*.ttf binary

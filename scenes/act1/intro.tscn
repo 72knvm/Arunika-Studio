@@ -1,0 +1,155 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://scripts/act1/intro.gd" id="1_script"]
+[ext_resource type="Texture2D" path="res://assets/act1/intro/sea_clear.png" id="2_sea"]
+[ext_resource type="AudioStream" path="res://assets/act1/intro/surf.ogg" id="8_surf"]
+[ext_resource type="FontFile" path="res://assets/fonts/pixelify.ttf" id="9_font"]
+[ext_resource type="Texture2D" path="res://assets/act1/intro/saka_prolog.png" id="10_driftwood"]
+[ext_resource type="Shader" path="res://assets/act1/intro/waterline.gdshader" id="11_waterline"]
+[ext_resource type="AudioStream" path="res://assets/act1/intro/gulls.ogg" id="12_gulls"]
+
+[sub_resource type="ShaderMaterial" id="Material_ocean"]
+shader = ExtResource("11_waterline")
+
+[sub_resource type="ShaderMaterial" id="Material_castaway"]
+shader = ExtResource("11_waterline")
+shader_parameter/floating_actor = true
+
+[sub_resource type="FontVariation" id="Font_title"]
+base_font = ExtResource("9_font")
+variation_opentype = {"wght": 600.0}
+
+[sub_resource type="StyleBoxFlat" id="Button_normal"]
+bg_color = Color(0.055, 0.11, 0.16, 0.94)
+expand_margin_top = -25.0
+expand_margin_bottom = -25.0
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.39, 0.58, 0.64, 0.88)
+
+[sub_resource type="StyleBoxFlat" id="Button_hover"]
+bg_color = Color(0.10, 0.23, 0.29, 1)
+expand_margin_top = -25.0
+expand_margin_bottom = -25.0
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.69, 0.82, 0.80, 1)
+
+[sub_resource type="StyleBoxFlat" id="Button_focus"]
+draw_center = false
+expand_margin_top = -25.0
+expand_margin_bottom = -25.0
+border_width_left = 2
+border_width_top = 2
+border_width_right = 2
+border_width_bottom = 2
+border_color = Color(0.92, 0.81, 0.59, 1)
+
+[node name="Act1Intro" type="Node2D"]
+texture_filter = 1
+script = ExtResource("1_script")
+
+[node name="Ocean" type="Node2D" parent="."]
+position = Vector2(0, -68)
+scale = Vector2(1.24, 1.24)
+
+[node name="Water" type="Sprite2D" parent="Ocean"]
+material = SubResource("Material_ocean")
+texture = ExtResource("2_sea")
+centered = false
+
+[node name="Saka" type="Sprite2D" parent="Ocean"]
+material = SubResource("Material_castaway")
+position = Vector2(1620, 480)
+scale = Vector2(0.285, 0.285)
+texture = ExtResource("10_driftwood")
+
+[node name="Wake" type="Node2D" parent="Ocean"]
+
+[node name="Birds" type="Node2D" parent="Ocean"]
+
+[node name="Interface" type="CanvasLayer" parent="."]
+layer = 25
+
+[node name="Veil" type="ColorRect" parent="Interface"]
+offset_right = 1672.0
+offset_bottom = 941.0
+mouse_filter = 2
+color = Color(0.00784, 0.03529, 0.07451, 1)
+
+[node name="Studio" type="Label" parent="Interface"]
+modulate = Color(1, 1, 1, 0)
+offset_top = 383.0
+offset_right = 1672.0
+offset_bottom = 543.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.98, 0.92, 0.78, 1)
+theme_override_font_sizes/font_size = 72
+text = "ARUNIKA STUDIO"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Presents" type="Label" parent="Interface"]
+modulate = Color(1, 1, 1, 0)
+offset_top = 397.0
+offset_right = 1672.0
+offset_bottom = 527.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.98, 0.92, 0.78, 1)
+theme_override_font_sizes/font_size = 44
+text = "Presents"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Title" type="Control" parent="Interface"]
+modulate = Color(1, 1, 1, 0)
+mouse_filter = 2
+
+[node name="Main" type="Label" parent="Interface/Title"]
+offset_left = 92.0
+offset_top = 212.0
+offset_right = 822.0
+offset_bottom = 450.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.09, 0.14, 0.20, 1)
+theme_override_fonts/font = SubResource("Font_title")
+theme_override_font_sizes/font_size = 190
+text = "KALA"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Subtitle" type="Label" parent="Interface/Title"]
+offset_left = 92.0
+offset_top = 435.0
+offset_right = 822.0
+offset_bottom = 509.0
+mouse_filter = 2
+theme_override_colors/font_color = Color(0.09, 0.14, 0.20, 1)
+theme_override_font_sizes/font_size = 47
+text = "Singkap Garis Waktu"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Action" type="Button" parent="Interface"]
+offset_left = 1265.0
+offset_top = 807.0
+offset_right = 1615.0
+offset_bottom = 933.0
+theme_override_colors/font_color = Color(0.98, 0.94, 0.83, 1)
+theme_override_font_sizes/font_size = 27
+theme_override_styles/normal = SubResource("Button_normal")
+theme_override_styles/hover = SubResource("Button_hover")
+theme_override_styles/pressed = SubResource("Button_hover")
+theme_override_styles/focus = SubResource("Button_focus")
+text = "Lewati sinematik"
+
+[node name="Surf" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("8_surf")
+volume_db = -22.0
+
+[node name="Gulls" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("12_gulls")

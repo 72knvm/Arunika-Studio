@@ -1,0 +1,1121 @@
+[gd_scene format=3]
+
+[ext_resource type="FontFile" path="res://assets/fonts/pixelify.ttf" id="1_8y7ys"]
+[ext_resource type="Texture2D" path="res://assets/world/morning/sky.png" id="2_mmhuo"]
+[ext_resource type="Texture2D" path="res://assets/world/morning/city.tres" id="3_bqpgd"]
+[ext_resource type="Shader" path="res://assets/shaders/cutout.gdshader" id="5_5tt08"]
+[ext_resource type="Texture2D" path="res://assets/characters/tara/idle.png" id="7_ln504"]
+[ext_resource type="Material" path="res://assets/world/morning/sea_material.tres" id="8_ftn8f"]
+[ext_resource type="Texture2D" path="res://assets/world/morning/sea.png" id="9_mdlh0"]
+[ext_resource type="Texture2D" path="res://assets/world/bridge/bridge.png" id="10_43lar"]
+[ext_resource type="Shader" path="res://assets/shaders/bridge_glass.gdshader" id="11_rmla3"]
+[ext_resource type="Texture2D" path="res://assets/world/bridge/lamp.png" id="12_8qxyu"]
+[ext_resource type="Texture2D" path="res://assets/world/kedai/kiosks.png" id="13_ivjnc"]
+[ext_resource type="Texture2D" path="res://assets/world/kedai/furniture.png" id="14_ooc0x"]
+[ext_resource type="Texture2D" path="res://assets/characters/saka/idle_right.png" id="15_v5jnu"]
+[ext_resource type="Shader" path="res://assets/shaders/bridge_morning_rays.gdshader" id="16_q3n1u"]
+
+[sub_resource type="AtlasTexture" id="Idle1"]
+atlas = ExtResource("7_ln504")
+region = Rect2(246, 162, 247, 559)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_mmhuo"]
+atlas = ExtResource("9_mdlh0")
+region = Rect2(0, 578, 1672, 363)
+filter_clip = true
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_bqpgd"]
+shader = ExtResource("5_5tt08")
+shader_parameter/alpha_threshold = null
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ar03t"]
+shader = ExtResource("5_5tt08")
+shader_parameter/alpha_threshold = null
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5tt08"]
+atlas = ExtResource("10_43lar")
+region = Rect2(0, 136, 384, 109)
+filter_clip = true
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_4fca6"]
+shader = ExtResource("11_rmla3")
+shader_parameter/glass_opacity = null
+shader_parameter/glass_x = null
+shader_parameter/glass_y = null
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ln504"]
+atlas = ExtResource("10_43lar")
+region = Rect2(0, 0, 384, 136)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ftn8f"]
+atlas = ExtResource("10_43lar")
+region = Rect2(0, 244, 384, 1)
+filter_clip = true
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_mdlh0"]
+shader = ExtResource("5_5tt08")
+shader_parameter/alpha_threshold = null
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_43lar"]
+atlas = ExtResource("12_8qxyu")
+region = Rect2(251, 115, 663, 1294)
+filter_clip = true
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_rmla3"]
+shader = ExtResource("5_5tt08")
+shader_parameter/alpha_threshold = null
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_8qxyu"]
+shader = ExtResource("5_5tt08")
+shader_parameter/alpha_threshold = null
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ivjnc"]
+shader = ExtResource("5_5tt08")
+shader_parameter/alpha_threshold = null
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ooc0x"]
+shader = ExtResource("5_5tt08")
+shader_parameter/alpha_threshold = null
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_v5jnu"]
+shader = ExtResource("5_5tt08")
+shader_parameter/alpha_threshold = null
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_q3n1u"]
+shader = ExtResource("5_5tt08")
+shader_parameter/alpha_threshold = null
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_5p71l"]
+shader = ExtResource("5_5tt08")
+shader_parameter/alpha_threshold = null
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_vkh3m"]
+shader = ExtResource("5_5tt08")
+shader_parameter/alpha_threshold = null
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_gd8ye"]
+shader = ExtResource("5_5tt08")
+shader_parameter/alpha_threshold = null
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_qkpmm"]
+shader = ExtResource("5_5tt08")
+shader_parameter/alpha_threshold = null
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_pgi7p"]
+shader = ExtResource("5_5tt08")
+shader_parameter/alpha_threshold = null
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_b8l03"]
+shader = ExtResource("5_5tt08")
+shader_parameter/alpha_threshold = null
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_vop1p"]
+shader = ExtResource("5_5tt08")
+shader_parameter/alpha_threshold = null
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_6773x"]
+shader = ExtResource("5_5tt08")
+shader_parameter/alpha_threshold = 0.5
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xiiyg"]
+atlas = ExtResource("13_ivjnc")
+region = Rect2(47, 47, 940, 699)
+filter_clip = true
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_genb7"]
+shader = ExtResource("5_5tt08")
+shader_parameter/alpha_threshold = 0.5
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bf8ub"]
+atlas = ExtResource("13_ivjnc")
+region = Rect2(987, 47, 968, 699)
+filter_clip = true
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ocs23"]
+shader = ExtResource("5_5tt08")
+shader_parameter/alpha_threshold = 0.5
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_t2jhi"]
+atlas = ExtResource("14_ooc0x")
+region = Rect2(1077, 280, 844, 353)
+filter_clip = true
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ha2dh"]
+shader = ExtResource("5_5tt08")
+shader_parameter/alpha_threshold = 0.5
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_x42bi"]
+atlas = ExtResource("14_ooc0x")
+region = Rect2(1077, 280, 844, 353)
+filter_clip = true
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_xeqxy"]
+shader = ExtResource("5_5tt08")
+shader_parameter/alpha_threshold = null
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_37gw6"]
+shader = ExtResource("5_5tt08")
+shader_parameter/alpha_threshold = null
+
+[sub_resource type="AtlasTexture" id="IdleRight1"]
+atlas = ExtResource("15_v5jnu")
+region = Rect2(184, 123, 169, 542)
+filter_clip = true
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_iykqu"]
+resource_local_to_scene = true
+shader = ExtResource("16_q3n1u")
+shader_parameter/sun_x = 1179.0621452331543
+shader_parameter/lamp_origin = Vector2(-2130, 218)
+shader_parameter/lamp_scale = 0.4714065
+shader_parameter/lamp_spacing = 1100.0
+
+[node name="JembatanAstanapura" type="Node2D" unique_id=1134019777]
+texture_filter = 1
+
+[node name="Judul" type="Label" parent="." unique_id=69531731]
+z_index = 250
+offset_left = 48.0
+offset_top = -108.0
+offset_right = 48.0
+offset_bottom = -108.0
+theme_override_colors/font_color = Color(0.91764706, 0.8627451, 0.73333335, 1)
+theme_override_fonts/font = ExtResource("1_8y7ys")
+theme_override_font_sizes/font_size = 68
+text = "2 · Jembatan Astanapura"
+
+[node name="Peta" type="Control" parent="." unique_id=1107639988]
+clip_contents = true
+layout_mode = 3
+anchors_preset = 0
+offset_right = 11155.36
+offset_bottom = 941.0
+mouse_filter = 2
+
+[node name="Aset" type="Node2D" parent="Peta" unique_id=69593189]
+
+[node name="Latar" type="Node2D" parent="Peta/Aset" unique_id=798291095]
+
+[node name="Sky" type="Sprite2D" parent="Peta/Aset/Latar" unique_id=2018773176]
+scale = Vector2(6.671866, 1)
+texture = ExtResource("2_mmhuo")
+centered = false
+
+[node name="Sea" type="Sprite2D" parent="Peta/Aset/Latar" unique_id=1223770858]
+material = ExtResource("8_ftn8f")
+position = Vector2(0, 554)
+scale = Vector2(6.671866, 1.0661157)
+texture = SubResource("AtlasTexture_mmhuo")
+centered = false
+
+[node name="City" type="Sprite2D" parent="Peta/Aset/Latar" unique_id=1318718054]
+material = SubResource("ShaderMaterial_bqpgd")
+scale = Vector2(6.671866, 0.9870968)
+texture = ExtResource("3_bqpgd")
+centered = false
+
+[node name="Bridge" type="Node2D" parent="Peta/Aset" unique_id=2091226433]
+
+[node name="Segment-5" type="Sprite2D" parent="Peta/Aset/Bridge" unique_id=1183323257]
+material = SubResource("ShaderMaterial_ar03t")
+position = Vector2(-1920, 832)
+texture = SubResource("AtlasTexture_5tt08")
+centered = false
+
+[node name="Rail" type="Sprite2D" parent="Peta/Aset/Bridge/Segment-5" unique_id=1416199495]
+material = SubResource("ShaderMaterial_4fca6")
+position = Vector2(0, -202)
+scale = Vector2(1, 1.4852941)
+texture = SubResource("AtlasTexture_ln504")
+centered = false
+
+[node name="Foundation" type="Sprite2D" parent="Peta/Aset/Bridge/Segment-5" unique_id=1091191043]
+position = Vector2(0, 109)
+scale = Vector2(1, 700)
+texture = SubResource("AtlasTexture_ftn8f")
+centered = false
+
+[node name="Segment-4" type="Sprite2D" parent="Peta/Aset/Bridge" unique_id=68691341]
+material = SubResource("ShaderMaterial_ar03t")
+position = Vector2(-1536, 832)
+texture = SubResource("AtlasTexture_5tt08")
+centered = false
+
+[node name="Rail" type="Sprite2D" parent="Peta/Aset/Bridge/Segment-4" unique_id=1706998593]
+material = SubResource("ShaderMaterial_4fca6")
+position = Vector2(0, -202)
+scale = Vector2(1, 1.4852941)
+texture = SubResource("AtlasTexture_ln504")
+centered = false
+
+[node name="Foundation" type="Sprite2D" parent="Peta/Aset/Bridge/Segment-4" unique_id=1446748097]
+position = Vector2(0, 109)
+scale = Vector2(1, 700)
+texture = SubResource("AtlasTexture_ftn8f")
+centered = false
+
+[node name="Segment-3" type="Sprite2D" parent="Peta/Aset/Bridge" unique_id=977389638]
+material = SubResource("ShaderMaterial_ar03t")
+position = Vector2(-1152, 832)
+texture = SubResource("AtlasTexture_5tt08")
+centered = false
+
+[node name="Rail" type="Sprite2D" parent="Peta/Aset/Bridge/Segment-3" unique_id=1314273240]
+material = SubResource("ShaderMaterial_4fca6")
+position = Vector2(0, -202)
+scale = Vector2(1, 1.4852941)
+texture = SubResource("AtlasTexture_ln504")
+centered = false
+
+[node name="Foundation" type="Sprite2D" parent="Peta/Aset/Bridge/Segment-3" unique_id=1388826723]
+position = Vector2(0, 109)
+scale = Vector2(1, 700)
+texture = SubResource("AtlasTexture_ftn8f")
+centered = false
+
+[node name="Segment-2" type="Sprite2D" parent="Peta/Aset/Bridge" unique_id=2028082399]
+material = SubResource("ShaderMaterial_ar03t")
+position = Vector2(-768, 832)
+texture = SubResource("AtlasTexture_5tt08")
+centered = false
+
+[node name="Rail" type="Sprite2D" parent="Peta/Aset/Bridge/Segment-2" unique_id=1953123622]
+material = SubResource("ShaderMaterial_4fca6")
+position = Vector2(0, -202)
+scale = Vector2(1, 1.4852941)
+texture = SubResource("AtlasTexture_ln504")
+centered = false
+
+[node name="Foundation" type="Sprite2D" parent="Peta/Aset/Bridge/Segment-2" unique_id=809602657]
+position = Vector2(0, 109)
+scale = Vector2(1, 700)
+texture = SubResource("AtlasTexture_ftn8f")
+centered = false
+
+[node name="Segment-1" type="Sprite2D" parent="Peta/Aset/Bridge" unique_id=2134892331]
+material = SubResource("ShaderMaterial_ar03t")
+position = Vector2(-384, 832)
+texture = SubResource("AtlasTexture_5tt08")
+centered = false
+
+[node name="Rail" type="Sprite2D" parent="Peta/Aset/Bridge/Segment-1" unique_id=1080227414]
+material = SubResource("ShaderMaterial_4fca6")
+position = Vector2(0, -202)
+scale = Vector2(1, 1.4852941)
+texture = SubResource("AtlasTexture_ln504")
+centered = false
+
+[node name="Foundation" type="Sprite2D" parent="Peta/Aset/Bridge/Segment-1" unique_id=885741333]
+position = Vector2(0, 109)
+scale = Vector2(1, 700)
+texture = SubResource("AtlasTexture_ftn8f")
+centered = false
+
+[node name="Segment00" type="Sprite2D" parent="Peta/Aset/Bridge" unique_id=1176708760]
+material = SubResource("ShaderMaterial_ar03t")
+position = Vector2(0, 832)
+texture = SubResource("AtlasTexture_5tt08")
+centered = false
+
+[node name="Rail" type="Sprite2D" parent="Peta/Aset/Bridge/Segment00" unique_id=138819915]
+material = SubResource("ShaderMaterial_4fca6")
+position = Vector2(0, -202)
+scale = Vector2(1, 1.4852941)
+texture = SubResource("AtlasTexture_ln504")
+centered = false
+
+[node name="Foundation" type="Sprite2D" parent="Peta/Aset/Bridge/Segment00" unique_id=1500292376]
+position = Vector2(0, 109)
+scale = Vector2(1, 700)
+texture = SubResource("AtlasTexture_ftn8f")
+centered = false
+
+[node name="Segment01" type="Sprite2D" parent="Peta/Aset/Bridge" unique_id=1813734900]
+material = SubResource("ShaderMaterial_ar03t")
+position = Vector2(384, 832)
+texture = SubResource("AtlasTexture_5tt08")
+centered = false
+
+[node name="Rail" type="Sprite2D" parent="Peta/Aset/Bridge/Segment01" unique_id=1156052981]
+material = SubResource("ShaderMaterial_4fca6")
+position = Vector2(0, -202)
+scale = Vector2(1, 1.4852941)
+texture = SubResource("AtlasTexture_ln504")
+centered = false
+
+[node name="Foundation" type="Sprite2D" parent="Peta/Aset/Bridge/Segment01" unique_id=1614341947]
+position = Vector2(0, 109)
+scale = Vector2(1, 700)
+texture = SubResource("AtlasTexture_ftn8f")
+centered = false
+
+[node name="Segment02" type="Sprite2D" parent="Peta/Aset/Bridge" unique_id=100505569]
+material = SubResource("ShaderMaterial_ar03t")
+position = Vector2(768, 832)
+texture = SubResource("AtlasTexture_5tt08")
+centered = false
+
+[node name="Rail" type="Sprite2D" parent="Peta/Aset/Bridge/Segment02" unique_id=283638756]
+material = SubResource("ShaderMaterial_4fca6")
+position = Vector2(0, -202)
+scale = Vector2(1, 1.4852941)
+texture = SubResource("AtlasTexture_ln504")
+centered = false
+
+[node name="Foundation" type="Sprite2D" parent="Peta/Aset/Bridge/Segment02" unique_id=161055039]
+position = Vector2(0, 109)
+scale = Vector2(1, 700)
+texture = SubResource("AtlasTexture_ftn8f")
+centered = false
+
+[node name="Segment03" type="Sprite2D" parent="Peta/Aset/Bridge" unique_id=605469398]
+material = SubResource("ShaderMaterial_ar03t")
+position = Vector2(1152, 832)
+texture = SubResource("AtlasTexture_5tt08")
+centered = false
+
+[node name="Rail" type="Sprite2D" parent="Peta/Aset/Bridge/Segment03" unique_id=1684935647]
+material = SubResource("ShaderMaterial_4fca6")
+position = Vector2(0, -202)
+scale = Vector2(1, 1.4852941)
+texture = SubResource("AtlasTexture_ln504")
+centered = false
+
+[node name="Foundation" type="Sprite2D" parent="Peta/Aset/Bridge/Segment03" unique_id=637838126]
+position = Vector2(0, 109)
+scale = Vector2(1, 700)
+texture = SubResource("AtlasTexture_ftn8f")
+centered = false
+
+[node name="Segment04" type="Sprite2D" parent="Peta/Aset/Bridge" unique_id=822428229]
+material = SubResource("ShaderMaterial_ar03t")
+position = Vector2(1536, 832)
+texture = SubResource("AtlasTexture_5tt08")
+centered = false
+
+[node name="Rail" type="Sprite2D" parent="Peta/Aset/Bridge/Segment04" unique_id=776981502]
+material = SubResource("ShaderMaterial_4fca6")
+position = Vector2(0, -202)
+scale = Vector2(1, 1.4852941)
+texture = SubResource("AtlasTexture_ln504")
+centered = false
+
+[node name="Foundation" type="Sprite2D" parent="Peta/Aset/Bridge/Segment04" unique_id=11764848]
+position = Vector2(0, 109)
+scale = Vector2(1, 700)
+texture = SubResource("AtlasTexture_ftn8f")
+centered = false
+
+[node name="Segment05" type="Sprite2D" parent="Peta/Aset/Bridge" unique_id=966886672]
+material = SubResource("ShaderMaterial_ar03t")
+position = Vector2(1920, 832)
+texture = SubResource("AtlasTexture_5tt08")
+centered = false
+
+[node name="Rail" type="Sprite2D" parent="Peta/Aset/Bridge/Segment05" unique_id=1202175234]
+material = SubResource("ShaderMaterial_4fca6")
+position = Vector2(0, -202)
+scale = Vector2(1, 1.4852941)
+texture = SubResource("AtlasTexture_ln504")
+centered = false
+
+[node name="Foundation" type="Sprite2D" parent="Peta/Aset/Bridge/Segment05" unique_id=878972623]
+position = Vector2(0, 109)
+scale = Vector2(1, 700)
+texture = SubResource("AtlasTexture_ftn8f")
+centered = false
+
+[node name="Segment06" type="Sprite2D" parent="Peta/Aset/Bridge" unique_id=2042310500]
+material = SubResource("ShaderMaterial_ar03t")
+position = Vector2(2304, 832)
+texture = SubResource("AtlasTexture_5tt08")
+centered = false
+
+[node name="Rail" type="Sprite2D" parent="Peta/Aset/Bridge/Segment06" unique_id=1259508792]
+material = SubResource("ShaderMaterial_4fca6")
+position = Vector2(0, -202)
+scale = Vector2(1, 1.4852941)
+texture = SubResource("AtlasTexture_ln504")
+centered = false
+
+[node name="Foundation" type="Sprite2D" parent="Peta/Aset/Bridge/Segment06" unique_id=795449756]
+position = Vector2(0, 109)
+scale = Vector2(1, 700)
+texture = SubResource("AtlasTexture_ftn8f")
+centered = false
+
+[node name="Segment07" type="Sprite2D" parent="Peta/Aset/Bridge" unique_id=394695576]
+material = SubResource("ShaderMaterial_ar03t")
+position = Vector2(2688, 832)
+texture = SubResource("AtlasTexture_5tt08")
+centered = false
+
+[node name="Rail" type="Sprite2D" parent="Peta/Aset/Bridge/Segment07" unique_id=1553415098]
+material = SubResource("ShaderMaterial_4fca6")
+position = Vector2(0, -202)
+scale = Vector2(1, 1.4852941)
+texture = SubResource("AtlasTexture_ln504")
+centered = false
+
+[node name="Foundation" type="Sprite2D" parent="Peta/Aset/Bridge/Segment07" unique_id=1901159567]
+position = Vector2(0, 109)
+scale = Vector2(1, 700)
+texture = SubResource("AtlasTexture_ftn8f")
+centered = false
+
+[node name="Segment08" type="Sprite2D" parent="Peta/Aset/Bridge" unique_id=1203261407]
+material = SubResource("ShaderMaterial_ar03t")
+position = Vector2(3072, 832)
+texture = SubResource("AtlasTexture_5tt08")
+centered = false
+
+[node name="Rail" type="Sprite2D" parent="Peta/Aset/Bridge/Segment08" unique_id=58617563]
+material = SubResource("ShaderMaterial_4fca6")
+position = Vector2(0, -202)
+scale = Vector2(1, 1.4852941)
+texture = SubResource("AtlasTexture_ln504")
+centered = false
+
+[node name="Foundation" type="Sprite2D" parent="Peta/Aset/Bridge/Segment08" unique_id=1752508064]
+position = Vector2(0, 109)
+scale = Vector2(1, 700)
+texture = SubResource("AtlasTexture_ftn8f")
+centered = false
+
+[node name="Segment09" type="Sprite2D" parent="Peta/Aset/Bridge" unique_id=1438363825]
+material = SubResource("ShaderMaterial_ar03t")
+position = Vector2(3456, 832)
+texture = SubResource("AtlasTexture_5tt08")
+centered = false
+
+[node name="Rail" type="Sprite2D" parent="Peta/Aset/Bridge/Segment09" unique_id=1087365637]
+material = SubResource("ShaderMaterial_4fca6")
+position = Vector2(0, -202)
+scale = Vector2(1, 1.4852941)
+texture = SubResource("AtlasTexture_ln504")
+centered = false
+
+[node name="Foundation" type="Sprite2D" parent="Peta/Aset/Bridge/Segment09" unique_id=272487533]
+position = Vector2(0, 109)
+scale = Vector2(1, 700)
+texture = SubResource("AtlasTexture_ftn8f")
+centered = false
+
+[node name="Segment10" type="Sprite2D" parent="Peta/Aset/Bridge" unique_id=1283793285]
+material = SubResource("ShaderMaterial_ar03t")
+position = Vector2(3840, 832)
+texture = SubResource("AtlasTexture_5tt08")
+centered = false
+
+[node name="Rail" type="Sprite2D" parent="Peta/Aset/Bridge/Segment10" unique_id=772359636]
+material = SubResource("ShaderMaterial_4fca6")
+position = Vector2(0, -202)
+scale = Vector2(1, 1.4852941)
+texture = SubResource("AtlasTexture_ln504")
+centered = false
+
+[node name="Foundation" type="Sprite2D" parent="Peta/Aset/Bridge/Segment10" unique_id=651225976]
+position = Vector2(0, 109)
+scale = Vector2(1, 700)
+texture = SubResource("AtlasTexture_ftn8f")
+centered = false
+
+[node name="Segment11" type="Sprite2D" parent="Peta/Aset/Bridge" unique_id=926839568]
+material = SubResource("ShaderMaterial_ar03t")
+position = Vector2(4224, 832)
+texture = SubResource("AtlasTexture_5tt08")
+centered = false
+
+[node name="Rail" type="Sprite2D" parent="Peta/Aset/Bridge/Segment11" unique_id=1327179140]
+material = SubResource("ShaderMaterial_4fca6")
+position = Vector2(0, -202)
+scale = Vector2(1, 1.4852941)
+texture = SubResource("AtlasTexture_ln504")
+centered = false
+
+[node name="Foundation" type="Sprite2D" parent="Peta/Aset/Bridge/Segment11" unique_id=1688174434]
+position = Vector2(0, 109)
+scale = Vector2(1, 700)
+texture = SubResource("AtlasTexture_ftn8f")
+centered = false
+
+[node name="Segment12" type="Sprite2D" parent="Peta/Aset/Bridge" unique_id=1253116955]
+material = SubResource("ShaderMaterial_ar03t")
+position = Vector2(4608, 832)
+texture = SubResource("AtlasTexture_5tt08")
+centered = false
+
+[node name="Rail" type="Sprite2D" parent="Peta/Aset/Bridge/Segment12" unique_id=968245277]
+material = SubResource("ShaderMaterial_4fca6")
+position = Vector2(0, -202)
+scale = Vector2(1, 1.4852941)
+texture = SubResource("AtlasTexture_ln504")
+centered = false
+
+[node name="Foundation" type="Sprite2D" parent="Peta/Aset/Bridge/Segment12" unique_id=1179094553]
+position = Vector2(0, 109)
+scale = Vector2(1, 700)
+texture = SubResource("AtlasTexture_ftn8f")
+centered = false
+
+[node name="Segment13" type="Sprite2D" parent="Peta/Aset/Bridge" unique_id=794899272]
+material = SubResource("ShaderMaterial_ar03t")
+position = Vector2(4992, 832)
+texture = SubResource("AtlasTexture_5tt08")
+centered = false
+
+[node name="Rail" type="Sprite2D" parent="Peta/Aset/Bridge/Segment13" unique_id=42323095]
+material = SubResource("ShaderMaterial_4fca6")
+position = Vector2(0, -202)
+scale = Vector2(1, 1.4852941)
+texture = SubResource("AtlasTexture_ln504")
+centered = false
+
+[node name="Foundation" type="Sprite2D" parent="Peta/Aset/Bridge/Segment13" unique_id=380920690]
+position = Vector2(0, 109)
+scale = Vector2(1, 700)
+texture = SubResource("AtlasTexture_ftn8f")
+centered = false
+
+[node name="Segment14" type="Sprite2D" parent="Peta/Aset/Bridge" unique_id=712495586]
+material = SubResource("ShaderMaterial_ar03t")
+position = Vector2(5376, 832)
+texture = SubResource("AtlasTexture_5tt08")
+centered = false
+
+[node name="Rail" type="Sprite2D" parent="Peta/Aset/Bridge/Segment14" unique_id=1944740041]
+material = SubResource("ShaderMaterial_4fca6")
+position = Vector2(0, -202)
+scale = Vector2(1, 1.4852941)
+texture = SubResource("AtlasTexture_ln504")
+centered = false
+
+[node name="Foundation" type="Sprite2D" parent="Peta/Aset/Bridge/Segment14" unique_id=635187052]
+position = Vector2(0, 109)
+scale = Vector2(1, 700)
+texture = SubResource("AtlasTexture_ftn8f")
+centered = false
+
+[node name="Segment15" type="Sprite2D" parent="Peta/Aset/Bridge" unique_id=277032149]
+material = SubResource("ShaderMaterial_ar03t")
+position = Vector2(5760, 832)
+texture = SubResource("AtlasTexture_5tt08")
+centered = false
+
+[node name="Rail" type="Sprite2D" parent="Peta/Aset/Bridge/Segment15" unique_id=1807988076]
+material = SubResource("ShaderMaterial_4fca6")
+position = Vector2(0, -202)
+scale = Vector2(1, 1.4852941)
+texture = SubResource("AtlasTexture_ln504")
+centered = false
+
+[node name="Foundation" type="Sprite2D" parent="Peta/Aset/Bridge/Segment15" unique_id=2145976547]
+position = Vector2(0, 109)
+scale = Vector2(1, 700)
+texture = SubResource("AtlasTexture_ftn8f")
+centered = false
+
+[node name="Segment16" type="Sprite2D" parent="Peta/Aset/Bridge" unique_id=228351981]
+material = SubResource("ShaderMaterial_ar03t")
+position = Vector2(6144, 832)
+texture = SubResource("AtlasTexture_5tt08")
+centered = false
+
+[node name="Rail" type="Sprite2D" parent="Peta/Aset/Bridge/Segment16" unique_id=738025379]
+material = SubResource("ShaderMaterial_4fca6")
+position = Vector2(0, -202)
+scale = Vector2(1, 1.4852941)
+texture = SubResource("AtlasTexture_ln504")
+centered = false
+
+[node name="Foundation" type="Sprite2D" parent="Peta/Aset/Bridge/Segment16" unique_id=1002297487]
+position = Vector2(0, 109)
+scale = Vector2(1, 700)
+texture = SubResource("AtlasTexture_ftn8f")
+centered = false
+
+[node name="Segment17" type="Sprite2D" parent="Peta/Aset/Bridge" unique_id=786705870]
+material = SubResource("ShaderMaterial_ar03t")
+position = Vector2(6528, 832)
+texture = SubResource("AtlasTexture_5tt08")
+centered = false
+
+[node name="Rail" type="Sprite2D" parent="Peta/Aset/Bridge/Segment17" unique_id=1761434591]
+material = SubResource("ShaderMaterial_4fca6")
+position = Vector2(0, -202)
+scale = Vector2(1, 1.4852941)
+texture = SubResource("AtlasTexture_ln504")
+centered = false
+
+[node name="Foundation" type="Sprite2D" parent="Peta/Aset/Bridge/Segment17" unique_id=375712642]
+position = Vector2(0, 109)
+scale = Vector2(1, 700)
+texture = SubResource("AtlasTexture_ftn8f")
+centered = false
+
+[node name="Segment18" type="Sprite2D" parent="Peta/Aset/Bridge" unique_id=34708377]
+material = SubResource("ShaderMaterial_ar03t")
+position = Vector2(6912, 832)
+texture = SubResource("AtlasTexture_5tt08")
+centered = false
+
+[node name="Rail" type="Sprite2D" parent="Peta/Aset/Bridge/Segment18" unique_id=1624664592]
+material = SubResource("ShaderMaterial_4fca6")
+position = Vector2(0, -202)
+scale = Vector2(1, 1.4852941)
+texture = SubResource("AtlasTexture_ln504")
+centered = false
+
+[node name="Foundation" type="Sprite2D" parent="Peta/Aset/Bridge/Segment18" unique_id=879462328]
+position = Vector2(0, 109)
+scale = Vector2(1, 700)
+texture = SubResource("AtlasTexture_ftn8f")
+centered = false
+
+[node name="Segment19" type="Sprite2D" parent="Peta/Aset/Bridge" unique_id=1353691378]
+material = SubResource("ShaderMaterial_ar03t")
+position = Vector2(7296, 832)
+texture = SubResource("AtlasTexture_5tt08")
+centered = false
+
+[node name="Rail" type="Sprite2D" parent="Peta/Aset/Bridge/Segment19" unique_id=1889583825]
+material = SubResource("ShaderMaterial_4fca6")
+position = Vector2(0, -202)
+scale = Vector2(1, 1.4852941)
+texture = SubResource("AtlasTexture_ln504")
+centered = false
+
+[node name="Foundation" type="Sprite2D" parent="Peta/Aset/Bridge/Segment19" unique_id=743525789]
+position = Vector2(0, 109)
+scale = Vector2(1, 700)
+texture = SubResource("AtlasTexture_ftn8f")
+centered = false
+
+[node name="Segment20" type="Sprite2D" parent="Peta/Aset/Bridge" unique_id=1792320679]
+material = SubResource("ShaderMaterial_ar03t")
+position = Vector2(7680, 832)
+texture = SubResource("AtlasTexture_5tt08")
+centered = false
+
+[node name="Rail" type="Sprite2D" parent="Peta/Aset/Bridge/Segment20" unique_id=1519479616]
+material = SubResource("ShaderMaterial_4fca6")
+position = Vector2(0, -202)
+scale = Vector2(1, 1.4852941)
+texture = SubResource("AtlasTexture_ln504")
+centered = false
+
+[node name="Foundation" type="Sprite2D" parent="Peta/Aset/Bridge/Segment20" unique_id=710626752]
+position = Vector2(0, 109)
+scale = Vector2(1, 700)
+texture = SubResource("AtlasTexture_ftn8f")
+centered = false
+
+[node name="Segment21" type="Sprite2D" parent="Peta/Aset/Bridge" unique_id=238209105]
+material = SubResource("ShaderMaterial_ar03t")
+position = Vector2(8064, 832)
+texture = SubResource("AtlasTexture_5tt08")
+centered = false
+
+[node name="Rail" type="Sprite2D" parent="Peta/Aset/Bridge/Segment21" unique_id=19901652]
+material = SubResource("ShaderMaterial_4fca6")
+position = Vector2(0, -202)
+scale = Vector2(1, 1.4852941)
+texture = SubResource("AtlasTexture_ln504")
+centered = false
+
+[node name="Foundation" type="Sprite2D" parent="Peta/Aset/Bridge/Segment21" unique_id=1780084829]
+position = Vector2(0, 109)
+scale = Vector2(1, 700)
+texture = SubResource("AtlasTexture_ftn8f")
+centered = false
+
+[node name="Segment22" type="Sprite2D" parent="Peta/Aset/Bridge" unique_id=1806167591]
+material = SubResource("ShaderMaterial_ar03t")
+position = Vector2(8448, 832)
+texture = SubResource("AtlasTexture_5tt08")
+centered = false
+
+[node name="Rail" type="Sprite2D" parent="Peta/Aset/Bridge/Segment22" unique_id=381812303]
+material = SubResource("ShaderMaterial_4fca6")
+position = Vector2(0, -202)
+scale = Vector2(1, 1.4852941)
+texture = SubResource("AtlasTexture_ln504")
+centered = false
+
+[node name="Foundation" type="Sprite2D" parent="Peta/Aset/Bridge/Segment22" unique_id=2002798818]
+position = Vector2(0, 109)
+scale = Vector2(1, 700)
+texture = SubResource("AtlasTexture_ftn8f")
+centered = false
+
+[node name="Segment23" type="Sprite2D" parent="Peta/Aset/Bridge" unique_id=208440184]
+material = SubResource("ShaderMaterial_ar03t")
+position = Vector2(8832, 832)
+texture = SubResource("AtlasTexture_5tt08")
+centered = false
+
+[node name="Rail" type="Sprite2D" parent="Peta/Aset/Bridge/Segment23" unique_id=67982007]
+material = SubResource("ShaderMaterial_4fca6")
+position = Vector2(0, -202)
+scale = Vector2(1, 1.4852941)
+texture = SubResource("AtlasTexture_ln504")
+centered = false
+
+[node name="Foundation" type="Sprite2D" parent="Peta/Aset/Bridge/Segment23" unique_id=2008238516]
+position = Vector2(0, 109)
+scale = Vector2(1, 700)
+texture = SubResource("AtlasTexture_ftn8f")
+centered = false
+
+[node name="Segment24" type="Sprite2D" parent="Peta/Aset/Bridge" unique_id=107137360]
+material = SubResource("ShaderMaterial_ar03t")
+position = Vector2(9216, 832)
+texture = SubResource("AtlasTexture_5tt08")
+centered = false
+
+[node name="Rail" type="Sprite2D" parent="Peta/Aset/Bridge/Segment24" unique_id=622942836]
+material = SubResource("ShaderMaterial_4fca6")
+position = Vector2(0, -202)
+scale = Vector2(1, 1.4852941)
+texture = SubResource("AtlasTexture_ln504")
+centered = false
+
+[node name="Foundation" type="Sprite2D" parent="Peta/Aset/Bridge/Segment24" unique_id=659303575]
+position = Vector2(0, 109)
+scale = Vector2(1, 700)
+texture = SubResource("AtlasTexture_ftn8f")
+centered = false
+
+[node name="Segment25" type="Sprite2D" parent="Peta/Aset/Bridge" unique_id=1927171030]
+material = SubResource("ShaderMaterial_ar03t")
+position = Vector2(9600, 832)
+texture = SubResource("AtlasTexture_5tt08")
+centered = false
+
+[node name="Rail" type="Sprite2D" parent="Peta/Aset/Bridge/Segment25" unique_id=1141293160]
+material = SubResource("ShaderMaterial_4fca6")
+position = Vector2(0, -202)
+scale = Vector2(1, 1.4852941)
+texture = SubResource("AtlasTexture_ln504")
+centered = false
+
+[node name="Foundation" type="Sprite2D" parent="Peta/Aset/Bridge/Segment25" unique_id=58354045]
+position = Vector2(0, 109)
+scale = Vector2(1, 700)
+texture = SubResource("AtlasTexture_ftn8f")
+centered = false
+
+[node name="Segment26" type="Sprite2D" parent="Peta/Aset/Bridge" unique_id=1333963953]
+material = SubResource("ShaderMaterial_ar03t")
+position = Vector2(9984, 832)
+texture = SubResource("AtlasTexture_5tt08")
+centered = false
+
+[node name="Rail" type="Sprite2D" parent="Peta/Aset/Bridge/Segment26" unique_id=797937062]
+material = SubResource("ShaderMaterial_4fca6")
+position = Vector2(0, -202)
+scale = Vector2(1, 1.4852941)
+texture = SubResource("AtlasTexture_ln504")
+centered = false
+
+[node name="Foundation" type="Sprite2D" parent="Peta/Aset/Bridge/Segment26" unique_id=1055252801]
+position = Vector2(0, 109)
+scale = Vector2(1, 700)
+texture = SubResource("AtlasTexture_ftn8f")
+centered = false
+
+[node name="Segment27" type="Sprite2D" parent="Peta/Aset/Bridge" unique_id=2057619505]
+material = SubResource("ShaderMaterial_ar03t")
+position = Vector2(10368, 832)
+texture = SubResource("AtlasTexture_5tt08")
+centered = false
+
+[node name="Rail" type="Sprite2D" parent="Peta/Aset/Bridge/Segment27" unique_id=11386031]
+material = SubResource("ShaderMaterial_4fca6")
+position = Vector2(0, -202)
+scale = Vector2(1, 1.4852941)
+texture = SubResource("AtlasTexture_ln504")
+centered = false
+
+[node name="Foundation" type="Sprite2D" parent="Peta/Aset/Bridge/Segment27" unique_id=125545290]
+position = Vector2(0, 109)
+scale = Vector2(1, 700)
+texture = SubResource("AtlasTexture_ftn8f")
+centered = false
+
+[node name="Segment28" type="Sprite2D" parent="Peta/Aset/Bridge" unique_id=1816470774]
+material = SubResource("ShaderMaterial_ar03t")
+position = Vector2(10752, 832)
+texture = SubResource("AtlasTexture_5tt08")
+centered = false
+
+[node name="Rail" type="Sprite2D" parent="Peta/Aset/Bridge/Segment28" unique_id=2130361874]
+material = SubResource("ShaderMaterial_4fca6")
+position = Vector2(0, -202)
+scale = Vector2(1, 1.4852941)
+texture = SubResource("AtlasTexture_ln504")
+centered = false
+
+[node name="Foundation" type="Sprite2D" parent="Peta/Aset/Bridge/Segment28" unique_id=1555336404]
+position = Vector2(0, 109)
+scale = Vector2(1, 700)
+texture = SubResource("AtlasTexture_ftn8f")
+centered = false
+
+[node name="Segment29" type="Sprite2D" parent="Peta/Aset/Bridge" unique_id=1090611821]
+material = SubResource("ShaderMaterial_ar03t")
+position = Vector2(11136, 832)
+texture = SubResource("AtlasTexture_5tt08")
+centered = false
+
+[node name="Rail" type="Sprite2D" parent="Peta/Aset/Bridge/Segment29" unique_id=1185069656]
+material = SubResource("ShaderMaterial_4fca6")
+position = Vector2(0, -202)
+scale = Vector2(1, 1.4852941)
+texture = SubResource("AtlasTexture_ln504")
+centered = false
+
+[node name="Foundation" type="Sprite2D" parent="Peta/Aset/Bridge/Segment29" unique_id=1072904863]
+position = Vector2(0, 109)
+scale = Vector2(1, 700)
+texture = SubResource("AtlasTexture_ftn8f")
+centered = false
+
+[node name="Segment30" type="Sprite2D" parent="Peta/Aset/Bridge" unique_id=125373564]
+material = SubResource("ShaderMaterial_ar03t")
+position = Vector2(11520, 832)
+texture = SubResource("AtlasTexture_5tt08")
+centered = false
+
+[node name="Rail" type="Sprite2D" parent="Peta/Aset/Bridge/Segment30" unique_id=248451803]
+material = SubResource("ShaderMaterial_4fca6")
+position = Vector2(0, -202)
+scale = Vector2(1, 1.4852941)
+texture = SubResource("AtlasTexture_ln504")
+centered = false
+
+[node name="Foundation" type="Sprite2D" parent="Peta/Aset/Bridge/Segment30" unique_id=724610506]
+position = Vector2(0, 109)
+scale = Vector2(1, 700)
+texture = SubResource("AtlasTexture_ftn8f")
+centered = false
+
+[node name="Segment31" type="Sprite2D" parent="Peta/Aset/Bridge" unique_id=1489694813]
+material = SubResource("ShaderMaterial_ar03t")
+position = Vector2(11904, 832)
+texture = SubResource("AtlasTexture_5tt08")
+centered = false
+
+[node name="Rail" type="Sprite2D" parent="Peta/Aset/Bridge/Segment31" unique_id=741411276]
+material = SubResource("ShaderMaterial_4fca6")
+position = Vector2(0, -202)
+scale = Vector2(1, 1.4852941)
+texture = SubResource("AtlasTexture_ln504")
+centered = false
+
+[node name="Foundation" type="Sprite2D" parent="Peta/Aset/Bridge/Segment31" unique_id=1474377138]
+position = Vector2(0, 109)
+scale = Vector2(1, 700)
+texture = SubResource("AtlasTexture_ftn8f")
+centered = false
+
+[node name="Segment32" type="Sprite2D" parent="Peta/Aset/Bridge" unique_id=1715945871]
+material = SubResource("ShaderMaterial_ar03t")
+position = Vector2(12288, 832)
+texture = SubResource("AtlasTexture_5tt08")
+centered = false
+
+[node name="Rail" type="Sprite2D" parent="Peta/Aset/Bridge/Segment32" unique_id=1712027899]
+material = SubResource("ShaderMaterial_4fca6")
+position = Vector2(0, -202)
+scale = Vector2(1, 1.4852941)
+texture = SubResource("AtlasTexture_ln504")
+centered = false
+
+[node name="Foundation" type="Sprite2D" parent="Peta/Aset/Bridge/Segment32" unique_id=1566993336]
+position = Vector2(0, 109)
+scale = Vector2(1, 700)
+texture = SubResource("AtlasTexture_ftn8f")
+centered = false
+
+[node name="Segment33" type="Sprite2D" parent="Peta/Aset/Bridge" unique_id=492154897]
+material = SubResource("ShaderMaterial_ar03t")
+position = Vector2(12672, 832)
+texture = SubResource("AtlasTexture_5tt08")
+centered = false
+
+[node name="Rail" type="Sprite2D" parent="Peta/Aset/Bridge/Segment33" unique_id=1513814643]
+material = SubResource("ShaderMaterial_4fca6")
+position = Vector2(0, -202)
+scale = Vector2(1, 1.4852941)
+texture = SubResource("AtlasTexture_ln504")
+centered = false
+
+[node name="Foundation" type="Sprite2D" parent="Peta/Aset/Bridge/Segment33" unique_id=1939392670]
+position = Vector2(0, 109)
+scale = Vector2(1, 700)
+texture = SubResource("AtlasTexture_ftn8f")
+centered = false
+
+[node name="Lamps" type="Node2D" parent="Peta/Aset" unique_id=890738333]
+
+[node name="Lamp-2" type="Sprite2D" parent="Peta/Aset/Lamps" unique_id=1185878923]
+material = SubResource("ShaderMaterial_mdlh0")
+position = Vector2(-2130, 218)
+scale = Vector2(0.4714065, 0.4714065)
+texture = SubResource("AtlasTexture_43lar")
+centered = false
+
+[node name="Lamp-1" type="Sprite2D" parent="Peta/Aset/Lamps" unique_id=1665955351]
+material = SubResource("ShaderMaterial_rmla3")
+position = Vector2(-1030, 218)
+scale = Vector2(0.4714065, 0.4714065)
+texture = SubResource("AtlasTexture_43lar")
+centered = false
+
+[node name="Lamp00" type="Sprite2D" parent="Peta/Aset/Lamps" unique_id=1793841055]
+material = SubResource("ShaderMaterial_8qxyu")
+position = Vector2(70, 218)
+scale = Vector2(0.4714065, 0.4714065)
+texture = SubResource("AtlasTexture_43lar")
+centered = false
+
+[node name="Lamp01" type="Sprite2D" parent="Peta/Aset/Lamps" unique_id=1319370188]
+material = SubResource("ShaderMaterial_ivjnc")
+position = Vector2(1170, 218)
+scale = Vector2(0.4714065, 0.4714065)
+texture = SubResource("AtlasTexture_43lar")
+centered = false
+
+[node name="Lamp02" type="Sprite2D" parent="Peta/Aset/Lamps" unique_id=977255817]
+material = SubResource("ShaderMaterial_ooc0x")
+position = Vector2(2270, 218)
+scale = Vector2(0.4714065, 0.4714065)
+texture = SubResource("AtlasTexture_43lar")
+centered = false
+
+[node name="Lamp03" type="Sprite2D" parent="Peta/Aset/Lamps" unique_id=838927797]
+material = SubResource("ShaderMaterial_v5jnu")
+position = Vector2(3370, 218)
+scale = Vector2(0.4714065, 0.4714065)
+texture = SubResource("AtlasTexture_43lar")
+centered = false
+
+[node name="Lamp04" type="Sprite2D" parent="Peta/Aset/Lamps" unique_id=1284740327]
+material = SubResource("ShaderMaterial_q3n1u")
+position = Vector2(4470, 218)
+scale = Vector2(0.4714065, 0.4714065)
+texture = SubResource("AtlasTexture_43lar")
+centered = false
+
+[node name="Lamp05" type="Sprite2D" parent="Peta/Aset/Lamps" unique_id=137481376]
+material = SubResource("ShaderMaterial_5p71l")
+position = Vector2(5570, 218)
+scale = Vector2(0.4714065, 0.4714065)
+texture = SubResource("AtlasTexture_43lar")
+centered = false
+
+[node name="Lamp06" type="Sprite2D" parent="Peta/Aset/Lamps" unique_id=1950404198]
+material = SubResource("ShaderMaterial_vkh3m")
+position = Vector2(6670, 218)
+scale = Vector2(0.4714065, 0.4714065)
+texture = SubResource("AtlasTexture_43lar")
+centered = false
+
+[node name="Lamp07" type="Sprite2D" parent="Peta/Aset/Lamps" unique_id=1718868084]
+material = SubResource("ShaderMaterial_gd8ye")
+position = Vector2(7770, 218)
+scale = Vector2(0.4714065, 0.4714065)
+texture = SubResource("AtlasTexture_43lar")
+centered = false
+
+[node name="Lamp08" type="Sprite2D" parent="Peta/Aset/Lamps" unique_id=1263940616]
+material = SubResource("ShaderMaterial_qkpmm")
+position = Vector2(8870, 218)
+scale = Vector2(0.4714065, 0.4714065)
+texture = SubResource("AtlasTexture_43lar")
+centered = false
+
+[node name="Lamp09" type="Sprite2D" parent="Peta/Aset/Lamps" unique_id=1603741858]
+material = SubResource("ShaderMaterial_pgi7p")
+position = Vector2(9970, 218)
+scale = Vector2(0.4714065, 0.4714065)
+texture = SubResource("AtlasTexture_43lar")
+centered = false
+
+[node name="Lamp10" type="Sprite2D" parent="Peta/Aset/Lamps" unique_id=382183452]
+material = SubResource("ShaderMaterial_b8l03")
+position = Vector2(11070, 218)
+scale = Vector2(0.4714065, 0.4714065)
+texture = SubResource("AtlasTexture_43lar")
+centered = false
+
+[node name="Lamp11" type="Sprite2D" parent="Peta/Aset/Lamps" unique_id=1170585143]
+material = SubResource("ShaderMaterial_vop1p")
+position = Vector2(12170, 218)
+scale = Vector2(0.4714065, 0.4714065)
+texture = SubResource("AtlasTexture_43lar")
+centered = false
+
+[node name="Kedai" type="Node2D" parent="Peta/Aset" unique_id=988610555]
+texture_filter = 1
+position = Vector2(10322, 0)
+
+[node name="Kiosks" type="Sprite2D" parent="Peta/Aset/Kedai" unique_id=1086697269]
+material = SubResource("ShaderMaterial_6773x")
+position = Vector2(0, 290.8)
+scale = Vector2(0.8, 0.8)
+texture = SubResource("AtlasTexture_xiiyg")
+centered = false
+
+[node name="NeighborRow" type="Sprite2D" parent="Peta/Aset/Kedai" unique_id=601264892]
+material = SubResource("ShaderMaterial_genb7")
+position = Vector2(1072, 290.8)
+scale = Vector2(0.8, 0.8)
+texture = SubResource("AtlasTexture_bf8ub")
+centered = false
+
+[node name="FirstTable" type="Sprite2D" parent="Peta/Aset/Kedai" unique_id=935618532]
+material = SubResource("ShaderMaterial_ocs23")
+position = Vector2(8, 663.906)
+scale = Vector2(0.552, 0.598)
+texture = SubResource("AtlasTexture_t2jhi")
+centered = false
+
+[node name="SecondTable" type="Sprite2D" parent="Peta/Aset/Kedai" unique_id=293756567]
+material = SubResource("ShaderMaterial_ha2dh")
+position = Vector2(521.888, 663.906)
+scale = Vector2(0.552, 0.598)
+texture = SubResource("AtlasTexture_x42bi")
+centered = false
+
+[node name="Tara" type="Node2D" parent="Peta/Aset" unique_id=2141348862]
+texture_filter = 1
+position = Vector2(220, 870)
+
+[node name="Sprite" type="Sprite2D" parent="Peta/Aset/Tara" unique_id=509441445]
+material = SubResource("ShaderMaterial_xeqxy")
+position = Vector2(-9.234994, 0)
+scale = Vector2(0.59580606, 0.59580606)
+texture = SubResource("Idle1")
+offset = Vector2(0, -279.5)
+
+[node name="SakaPreview" type="Node2D" parent="Peta/Aset" unique_id=1600178136]
+position = Vector2(440, 870)
+
+[node name="Sprite" type="Sprite2D" parent="Peta/Aset/SakaPreview" unique_id=541845914]
+material = SubResource("ShaderMaterial_37gw6")
+scale = Vector2(0.6998158, 0.6998158)
+texture = SubResource("IdleRight1")
+offset = Vector2(0, -271)
+
+[node name="MorningRays" type="ColorRect" parent="Peta/Aset" unique_id=747046656]
+z_index = 4
+material = SubResource("ShaderMaterial_iykqu")
+offset_left = -1672.0
+offset_top = -941.0
+offset_right = 12827.36
+offset_bottom = 1882.0
+mouse_filter = 2

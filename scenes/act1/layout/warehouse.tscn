@@ -1,0 +1,1783 @@
+[gd_scene format=3]
+
+[ext_resource type="FontFile" path="res://assets/fonts/pixelify.ttf" id="1_2kulp"]
+[ext_resource type="Texture2D" path="res://assets/act1/mangrove/backdrop.png" id="2_38w7m"]
+[ext_resource type="Texture2D" path="res://assets/act1/mangrove/ground_mud.png" id="3_4enm2"]
+[ext_resource type="Texture2D" path="res://assets/act1/gudang/warehouse.png" id="4_xcll3"]
+[ext_resource type="Texture2D" path="res://assets/act1/gudang/interior.png" id="5_2gkpf"]
+[ext_resource type="Shader" path="res://assets/shaders/cutout.gdshader" id="6_ajgnm"]
+[ext_resource type="Texture2D" path="res://assets/characters/saka/jarik/idle_right.png" id="7_i218y"]
+[ext_resource type="Texture2D" path="res://assets/act1/gudang/guard_idle.png" id="8_jmuco"]
+[ext_resource type="Texture2D" path="res://assets/act1/gudang/bush.png" id="9_5o8gn"]
+[ext_resource type="Texture2D" path="res://assets/act1/gudang/belakang.png" id="10_kd6k5"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_2kulp"]
+shader = ExtResource("6_ajgnm")
+shader_parameter/alpha_threshold = null
+
+[sub_resource type="AtlasTexture" id="IdleRight0"]
+atlas = ExtResource("7_i218y")
+region = Rect2(0, 0, 512, 720)
+filter_clip = true
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_38w7m"]
+shader = ExtResource("6_ajgnm")
+shader_parameter/alpha_threshold = null
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_4enm2"]
+shader = ExtResource("6_ajgnm")
+shader_parameter/alpha_threshold = null
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xcll3"]
+atlas = ExtResource("5_2gkpf")
+region = Rect2(0, 0, 834, 812)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2gkpf"]
+atlas = ExtResource("5_2gkpf")
+region = Rect2(834, 0, 837, 812)
+filter_clip = true
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_ajgnm"]
+shader = ExtResource("6_ajgnm")
+shader_parameter/alpha_threshold = null
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_i218y"]
+shader = ExtResource("6_ajgnm")
+shader_parameter/alpha_threshold = null
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_jmuco"]
+shader = ExtResource("6_ajgnm")
+shader_parameter/alpha_threshold = null
+
+[node name="GudangRempah" type="Node2D" unique_id=256909792]
+texture_filter = 1
+
+[node name="DepanGudang" type="Node2D" parent="." unique_id=159131187]
+position = Vector2(0, 145)
+
+[node name="Judul" type="Label" parent="DepanGudang" unique_id=242827679]
+z_index = 250
+offset_left = 48.0
+offset_top = -108.0
+offset_right = 48.0
+offset_bottom = -108.0
+theme_override_colors/font_color = Color(0.91764706, 0.8627451, 0.73333335, 1)
+theme_override_fonts/font = ExtResource("1_2kulp")
+theme_override_font_sizes/font_size = 68
+text = "Depan gudang · Jalur dari hutan bakau"
+
+[node name="Peta" type="Control" parent="DepanGudang" unique_id=1356031093]
+clip_contents = true
+layout_mode = 3
+anchors_preset = 0
+offset_right = 4312.0
+offset_bottom = 941.0
+mouse_filter = 2
+
+[node name="Aset" type="Node2D" parent="DepanGudang/Peta" unique_id=2115153790]
+
+[node name="LatarDanBangunan" type="Node2D" parent="DepanGudang/Peta/Aset" unique_id=368190185]
+
+[node name="Node2D" type="Node2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan" unique_id=1292590820]
+
+[node name="Sprite2D" type="Sprite2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/Node2D" unique_id=1032982140]
+position = Vector2(-2340.8, -318.8)
+scale = Vector2(1.4, 1.4)
+texture = ExtResource("2_38w7m")
+centered = false
+flip_h = true
+
+[node name="Sprite2D2" type="Sprite2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/Node2D" unique_id=1869643994]
+position = Vector2(0, -318.8)
+scale = Vector2(1.4, 1.4)
+texture = ExtResource("2_38w7m")
+centered = false
+
+[node name="Sprite2D3" type="Sprite2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/Node2D" unique_id=1938979733]
+position = Vector2(2340.8, -318.8)
+scale = Vector2(1.4, 1.4)
+texture = ExtResource("2_38w7m")
+centered = false
+flip_h = true
+
+[node name="Sprite2D4" type="Sprite2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/Node2D" unique_id=2100756533]
+position = Vector2(4681.6, -318.8)
+scale = Vector2(1.4, 1.4)
+texture = ExtResource("2_38w7m")
+centered = false
+
+[node name="Sprite2D" type="Sprite2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan" unique_id=256948291]
+position = Vector2(-792, 797)
+texture = ExtResource("3_4enm2")
+centered = false
+flip_h = true
+
+[node name="Sprite2D2" type="Sprite2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan" unique_id=1476195300]
+position = Vector2(0, 797)
+texture = ExtResource("3_4enm2")
+centered = false
+
+[node name="Sprite2D3" type="Sprite2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan" unique_id=881259367]
+position = Vector2(792, 797)
+texture = ExtResource("3_4enm2")
+centered = false
+flip_h = true
+
+[node name="Sprite2D4" type="Sprite2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan" unique_id=1285927931]
+position = Vector2(1584, 797)
+texture = ExtResource("3_4enm2")
+centered = false
+
+[node name="Sprite2D5" type="Sprite2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan" unique_id=2092433127]
+position = Vector2(2376, 797)
+texture = ExtResource("3_4enm2")
+centered = false
+flip_h = true
+
+[node name="Sprite2D6" type="Sprite2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan" unique_id=444760587]
+position = Vector2(3168, 797)
+texture = ExtResource("3_4enm2")
+centered = false
+
+[node name="Sprite2D7" type="Sprite2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan" unique_id=1026118216]
+position = Vector2(3960, 797)
+texture = ExtResource("3_4enm2")
+centered = false
+flip_h = true
+
+[node name="Sprite2D8" type="Sprite2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan" unique_id=936679127]
+position = Vector2(4752, 797)
+texture = ExtResource("3_4enm2")
+centered = false
+
+[node name="Sprite2D9" type="Sprite2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan" unique_id=2020369653]
+position = Vector2(5544, 797)
+texture = ExtResource("3_4enm2")
+centered = false
+flip_h = true
+
+[node name="Sprite2D10" type="Sprite2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan" unique_id=1431585608]
+position = Vector2(6336, 797)
+texture = ExtResource("3_4enm2")
+centered = false
+
+[node name="GudangRempah" type="Node2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan" unique_id=128808920]
+position = Vector2(3200, 839)
+
+[node name="BadanGudang" type="Sprite2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/GudangRempah" unique_id=54828330]
+position = Vector2(-280, -792)
+texture = ExtResource("4_xcll3")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 1608, 792)
+
+[node name="Polygon2D" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/GudangRempah" unique_id=1475672509]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(130, -4, 1292, -4, 1292, 112, 130, 112)
+
+[node name="Polygon2D2" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/GudangRempah" unique_id=872181332]
+color = Color(0.39215687, 0.3137255, 0.25882354, 1)
+polygon = PackedVector2Array(136, 6, 1286, 6, 1286, 112, 136, 112)
+
+[node name="Polygon2D3" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/GudangRempah" unique_id=2143138354]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(136, 8, 1286, 8, 1286, 14, 136, 14)
+
+[node name="Polygon2D4" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/GudangRempah" unique_id=905540629]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(-99, -4, 122, -4, 122, 6, -99, 6)
+
+[node name="Polygon2D5" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/GudangRempah" unique_id=1337181660]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(-92, -3, 115, -3, 115, 2, -92, 2)
+
+[node name="PekaranganGudang" type="Node2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan" unique_id=392571930]
+position = Vector2(0, 42)
+
+[node name="Polygon2D" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=276719707]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(360, 694, 624, 694, 624, 709, 360, 709)
+
+[node name="Polygon2D2" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=274406991]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(360, 697, 624, 697, 624, 704, 360, 704)
+
+[node name="Polygon2D3" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=1693921105]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(360, 748, 624, 748, 624, 761, 360, 761)
+
+[node name="Polygon2D4" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=2146468140]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(360, 751, 624, 751, 624, 757, 360, 757)
+
+[node name="Polygon2D5" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=1736328212]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(360, 665, 381, 665, 381, 797, 360, 797)
+
+[node name="Polygon2D6" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=259949145]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(365, 670, 376, 670, 376, 792, 365, 792)
+
+[node name="Polygon2D7" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=1945638150]
+color = Color(0.72156864, 0.5254902, 0.3764706, 1)
+polygon = PackedVector2Array(365, 670, 376, 670, 376, 677, 365, 677)
+
+[node name="Polygon2D8" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=481044694]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(620, 694, 884, 694, 884, 709, 620, 709)
+
+[node name="Polygon2D9" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=1476730103]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(620, 697, 884, 697, 884, 704, 620, 704)
+
+[node name="Polygon2D10" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=211326204]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(620, 748, 884, 748, 884, 761, 620, 761)
+
+[node name="Polygon2D11" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=1055278524]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(620, 751, 884, 751, 884, 757, 620, 757)
+
+[node name="Polygon2D12" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=766596078]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(620, 665, 641, 665, 641, 797, 620, 797)
+
+[node name="Polygon2D13" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=1394563430]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(625, 670, 636, 670, 636, 792, 625, 792)
+
+[node name="Polygon2D14" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=385509933]
+color = Color(0.72156864, 0.5254902, 0.3764706, 1)
+polygon = PackedVector2Array(625, 670, 636, 670, 636, 677, 625, 677)
+
+[node name="Polygon2D15" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=2009526744]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(880, 694, 1144, 694, 1144, 709, 880, 709)
+
+[node name="Polygon2D16" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=819009555]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(880, 697, 1144, 697, 1144, 704, 880, 704)
+
+[node name="Polygon2D17" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=1620355260]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(880, 748, 1144, 748, 1144, 761, 880, 761)
+
+[node name="Polygon2D18" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=120485104]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(880, 751, 1144, 751, 1144, 757, 880, 757)
+
+[node name="Polygon2D19" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=1938637527]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(880, 665, 901, 665, 901, 797, 880, 797)
+
+[node name="Polygon2D20" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=752932867]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(885, 670, 896, 670, 896, 792, 885, 792)
+
+[node name="Polygon2D21" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=2135730682]
+color = Color(0.72156864, 0.5254902, 0.3764706, 1)
+polygon = PackedVector2Array(885, 670, 896, 670, 896, 677, 885, 677)
+
+[node name="Polygon2D22" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=1613904891]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(1140, 694, 1404, 694, 1404, 709, 1140, 709)
+
+[node name="Polygon2D23" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=903950306]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(1140, 697, 1404, 697, 1404, 704, 1140, 704)
+
+[node name="Polygon2D24" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=312824210]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(1140, 748, 1404, 748, 1404, 761, 1140, 761)
+
+[node name="Polygon2D25" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=5097802]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(1140, 751, 1404, 751, 1404, 757, 1140, 757)
+
+[node name="Polygon2D26" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=2113087057]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(1140, 665, 1161, 665, 1161, 797, 1140, 797)
+
+[node name="Polygon2D27" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=1917177395]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(1145, 670, 1156, 670, 1156, 792, 1145, 792)
+
+[node name="Polygon2D28" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=480570127]
+color = Color(0.72156864, 0.5254902, 0.3764706, 1)
+polygon = PackedVector2Array(1145, 670, 1156, 670, 1156, 677, 1145, 677)
+
+[node name="Polygon2D29" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=1300994871]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(1400, 694, 1664, 694, 1664, 709, 1400, 709)
+
+[node name="Polygon2D30" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=1022198843]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(1400, 697, 1664, 697, 1664, 704, 1400, 704)
+
+[node name="Polygon2D31" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=1100996911]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(1400, 748, 1664, 748, 1664, 761, 1400, 761)
+
+[node name="Polygon2D32" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=1082168811]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(1400, 751, 1664, 751, 1664, 757, 1400, 757)
+
+[node name="Polygon2D33" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=1006240919]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(1400, 665, 1421, 665, 1421, 797, 1400, 797)
+
+[node name="Polygon2D34" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=1885289504]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(1405, 670, 1416, 670, 1416, 792, 1405, 792)
+
+[node name="Polygon2D35" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=1480135466]
+color = Color(0.72156864, 0.5254902, 0.3764706, 1)
+polygon = PackedVector2Array(1405, 670, 1416, 670, 1416, 677, 1405, 677)
+
+[node name="Polygon2D36" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=674483877]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(1660, 694, 1924, 694, 1924, 709, 1660, 709)
+
+[node name="Polygon2D37" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=1165290427]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(1660, 697, 1924, 697, 1924, 704, 1660, 704)
+
+[node name="Polygon2D38" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=1029456324]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(1660, 748, 1924, 748, 1924, 761, 1660, 761)
+
+[node name="Polygon2D39" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=190836870]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(1660, 751, 1924, 751, 1924, 757, 1660, 757)
+
+[node name="Polygon2D40" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=1564939854]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(1660, 665, 1681, 665, 1681, 797, 1660, 797)
+
+[node name="Polygon2D41" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=928115987]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(1665, 670, 1676, 670, 1676, 792, 1665, 792)
+
+[node name="Polygon2D42" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=356380658]
+color = Color(0.72156864, 0.5254902, 0.3764706, 1)
+polygon = PackedVector2Array(1665, 670, 1676, 670, 1676, 677, 1665, 677)
+
+[node name="Polygon2D43" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=2002914728]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(1920, 694, 2184, 694, 2184, 709, 1920, 709)
+
+[node name="Polygon2D44" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=2120091296]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(1920, 697, 2184, 697, 2184, 704, 1920, 704)
+
+[node name="Polygon2D45" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=541167231]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(1920, 748, 2184, 748, 2184, 761, 1920, 761)
+
+[node name="Polygon2D46" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=883906527]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(1920, 751, 2184, 751, 2184, 757, 1920, 757)
+
+[node name="Polygon2D47" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=1301073681]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(1920, 665, 1941, 665, 1941, 797, 1920, 797)
+
+[node name="Polygon2D48" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=1982056360]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(1925, 670, 1936, 670, 1936, 792, 1925, 792)
+
+[node name="Polygon2D49" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=1732287058]
+color = Color(0.72156864, 0.5254902, 0.3764706, 1)
+polygon = PackedVector2Array(1925, 670, 1936, 670, 1936, 677, 1925, 677)
+
+[node name="Polygon2D50" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=1387183049]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(2180, 694, 2444, 694, 2444, 709, 2180, 709)
+
+[node name="Polygon2D51" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=1726136940]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(2180, 697, 2444, 697, 2444, 704, 2180, 704)
+
+[node name="Polygon2D52" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=1778577912]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(2180, 748, 2444, 748, 2444, 761, 2180, 761)
+
+[node name="Polygon2D53" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=2117004116]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(2180, 751, 2444, 751, 2444, 757, 2180, 757)
+
+[node name="Polygon2D54" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=172108319]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(2180, 665, 2201, 665, 2201, 797, 2180, 797)
+
+[node name="Polygon2D55" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=575583836]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(2185, 670, 2196, 670, 2196, 792, 2185, 792)
+
+[node name="Polygon2D56" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=900941439]
+color = Color(0.72156864, 0.5254902, 0.3764706, 1)
+polygon = PackedVector2Array(2185, 670, 2196, 670, 2196, 677, 2185, 677)
+
+[node name="Polygon2D57" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=1825755632]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(2440, 694, 2704, 694, 2704, 709, 2440, 709)
+
+[node name="Polygon2D58" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=231496445]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(2440, 697, 2704, 697, 2704, 704, 2440, 704)
+
+[node name="Polygon2D59" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=1112145396]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(2440, 748, 2704, 748, 2704, 761, 2440, 761)
+
+[node name="Polygon2D60" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=1729576671]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(2440, 751, 2704, 751, 2704, 757, 2440, 757)
+
+[node name="Polygon2D61" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=749901807]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(2440, 665, 2461, 665, 2461, 797, 2440, 797)
+
+[node name="Polygon2D62" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=537687387]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(2445, 670, 2456, 670, 2456, 792, 2445, 792)
+
+[node name="Polygon2D63" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=250751541]
+color = Color(0.72156864, 0.5254902, 0.3764706, 1)
+polygon = PackedVector2Array(2445, 670, 2456, 670, 2456, 677, 2445, 677)
+
+[node name="Polygon2D64" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=94358348]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(2700, 694, 2964, 694, 2964, 709, 2700, 709)
+
+[node name="Polygon2D65" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=241464676]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(2700, 697, 2964, 697, 2964, 704, 2700, 704)
+
+[node name="Polygon2D66" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=839819366]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(2700, 748, 2964, 748, 2964, 761, 2700, 761)
+
+[node name="Polygon2D67" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=115260623]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(2700, 751, 2964, 751, 2964, 757, 2700, 757)
+
+[node name="Polygon2D68" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=624378219]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(2700, 665, 2721, 665, 2721, 797, 2700, 797)
+
+[node name="Polygon2D69" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=299286892]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(2705, 670, 2716, 670, 2716, 792, 2705, 792)
+
+[node name="Polygon2D70" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=1828484757]
+color = Color(0.72156864, 0.5254902, 0.3764706, 1)
+polygon = PackedVector2Array(2705, 670, 2716, 670, 2716, 677, 2705, 677)
+
+[node name="Muatan00" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=689132173]
+z_index = 1
+position = Vector2(277.6, 145.20001)
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("5_2gkpf")
+polygon = PackedVector2Array(528, 660, 678, 660, 678, 806, 528, 806)
+uv = PackedVector2Array(528, 660, 678, 660, 678, 806, 528, 806)
+
+[node name="Muatan01" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=1332574462]
+z_index = 1
+position = Vector2(134, 154)
+texture = ExtResource("5_2gkpf")
+polygon = PackedVector2Array(546, 520, 546, 493, 553, 493, 553, 480, 568, 467, 584, 461, 584, 450, 580, 450, 580, 443, 627, 443, 627, 450, 622, 450, 622, 461, 638, 468, 652, 481, 652, 494, 658, 494, 658, 520)
+uv = PackedVector2Array(546, 520, 546, 493, 553, 493, 553, 480, 568, 467, 584, 461, 584, 450, 580, 450, 580, 443, 627, 443, 627, 450, 622, 450, 622, 461, 638, 468, 652, 481, 652, 494, 658, 494, 658, 520)
+
+[node name="Muatan02" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=841111514]
+z_index = 1
+position = Vector2(588.16003, 163.32)
+scale = Vector2(0.78, 0.78)
+texture = ExtResource("5_2gkpf")
+polygon = PackedVector2Array(528, 660, 678, 660, 678, 806, 528, 806)
+uv = PackedVector2Array(528, 660, 678, 660, 678, 806, 528, 806)
+
+[node name="Muatan03" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=217787823]
+z_index = 1
+position = Vector2(897.5, 142)
+scale = Vector2(1.25, 1.25)
+texture = ExtResource("5_2gkpf")
+polygon = PackedVector2Array(546, 520, 546, 493, 553, 493, 553, 480, 568, 467, 584, 461, 584, 450, 580, 450, 580, 443, 627, 443, 627, 450, 622, 450, 622, 461, 638, 468, 652, 481, 652, 494, 658, 494, 658, 520)
+uv = PackedVector2Array(546, 520, 546, 493, 553, 493, 553, 480, 568, 467, 584, 461, 584, 450, 580, 450, 580, 443, 627, 443, 627, 450, 622, 450, 622, 461, 638, 468, 652, 481, 652, 494, 658, 494, 658, 520)
+
+[node name="Muatan04" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=2032695653]
+z_index = 1
+position = Vector2(1162, 272)
+texture = ExtResource("5_2gkpf")
+polygon = PackedVector2Array(546, 520, 546, 493, 553, 493, 553, 480, 568, 467, 584, 461, 584, 450, 580, 450, 580, 443, 627, 443, 627, 450, 622, 450, 622, 461, 638, 468, 652, 481, 652, 494, 658, 494, 658, 520)
+uv = PackedVector2Array(546, 520, 546, 493, 553, 493, 553, 480, 568, 467, 584, 461, 584, 450, 580, 450, 580, 443, 627, 443, 627, 450, 622, 450, 622, 461, 638, 468, 652, 481, 652, 494, 658, 494, 658, 520)
+
+[node name="Muatan05" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=253663818]
+z_index = 1
+position = Vector2(2139.5, 190)
+scale = Vector2(0.75, 0.75)
+texture = ExtResource("5_2gkpf")
+polygon = PackedVector2Array(334, 670, 384, 670, 384, 575, 496, 575, 496, 658, 522, 658, 522, 808, 334, 808)
+uv = PackedVector2Array(334, 670, 384, 670, 384, 575, 496, 575, 496, 658, 522, 658, 522, 808, 334, 808)
+
+[node name="Muatan06" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=1925697811]
+z_index = 1
+position = Vector2(2158.4, 231.79999)
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("5_2gkpf")
+polygon = PackedVector2Array(528, 660, 678, 660, 678, 806, 528, 806)
+uv = PackedVector2Array(528, 660, 678, 660, 678, 806, 528, 806)
+
+[node name="Muatan07" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=640220704]
+z_index = 1
+position = Vector2(2477.04, 131.08002)
+scale = Vector2(0.82, 0.82)
+texture = ExtResource("5_2gkpf")
+polygon = PackedVector2Array(528, 660, 678, 660, 678, 806, 528, 806)
+uv = PackedVector2Array(528, 660, 678, 660, 678, 806, 528, 806)
+
+[node name="Muatan08" type="Polygon2D" parent="DepanGudang/Peta/Aset/LatarDanBangunan/PekaranganGudang" unique_id=1553267844]
+z_index = 1
+position = Vector2(2132.1, 194)
+scale = Vector2(1.15, 1.15)
+texture = ExtResource("5_2gkpf")
+polygon = PackedVector2Array(546, 520, 546, 493, 553, 493, 553, 480, 568, 467, 584, 461, 584, 450, 580, 450, 580, 443, 627, 443, 627, 450, 622, 450, 622, 461, 638, 468, 652, 481, 652, 494, 658, 494, 658, 520)
+uv = PackedVector2Array(546, 520, 546, 493, 553, 493, 553, 480, 568, 467, 584, 461, 584, 450, 580, 450, 580, 443, 627, 443, 627, 450, 622, 450, 622, 461, 638, 468, 652, 481, 652, 494, 658, 494, 658, 520)
+
+[node name="KarakterDanPersembunyian" type="Node2D" parent="DepanGudang/Peta/Aset" unique_id=1661548009]
+
+[node name="Saka" type="Node2D" parent="DepanGudang/Peta/Aset/KarakterDanPersembunyian" unique_id=367539959]
+z_index = 10
+position = Vector2(450, 839)
+
+[node name="Polygon2D" type="Polygon2D" parent="DepanGudang/Peta/Aset/KarakterDanPersembunyian/Saka" unique_id=578140766]
+color = Color(0.06, 0.1, 0.1, 0.24)
+polygon = PackedVector2Array(-35, 2, -23, -3, 24, -3, 38, 2, 25, 8, -24, 8)
+
+[node name="Sprite" type="Sprite2D" parent="DepanGudang/Peta/Aset/KarakterDanPersembunyian/Saka" unique_id=525849336]
+material = SubResource("ShaderMaterial_2kulp")
+scale = Vector2(0.46685916, 0.46685916)
+texture = SubResource("IdleRight0")
+offset = Vector2(0, -344)
+
+[node name="Penjaga1" type="Node2D" parent="DepanGudang/Peta/Aset/KarakterDanPersembunyian" unique_id=2120779141]
+z_index = 30
+position = Vector2(2960, 839)
+
+[node name="Polygon2D" type="Polygon2D" parent="DepanGudang/Peta/Aset/KarakterDanPersembunyian/Penjaga1" unique_id=1862067987]
+z_index = -25
+color = Color(0.91, 0.8, 0.48, 0.07)
+polygon = PackedVector2Array(0, -230, -310, -290, -310, 12)
+
+[node name="Polygon2D2" type="Polygon2D" parent="DepanGudang/Peta/Aset/KarakterDanPersembunyian/Penjaga1" unique_id=795364963]
+color = Color(0.06, 0.1, 0.1, 0.2)
+polygon = PackedVector2Array(-42, 2, -25, -3, 32, -3, 48, 2, 30, 8, -30, 8)
+
+[node name="Sprite2D" type="Sprite2D" parent="DepanGudang/Peta/Aset/KarakterDanPersembunyian/Penjaga1" unique_id=1839613784]
+material = SubResource("ShaderMaterial_38w7m")
+scale = Vector2(0.34969324, 0.34969324)
+texture = ExtResource("8_jmuco")
+offset = Vector2(-20.9, -429.5)
+
+[node name="Penjaga2" type="Node2D" parent="DepanGudang/Peta/Aset/KarakterDanPersembunyian" unique_id=912679571]
+z_index = 30
+position = Vector2(3120, 839)
+
+[node name="Polygon2D" type="Polygon2D" parent="DepanGudang/Peta/Aset/KarakterDanPersembunyian/Penjaga2" unique_id=1828338577]
+z_index = -25
+color = Color(0.91, 0.8, 0.48, 0.07)
+polygon = PackedVector2Array(0, -230, -310, -290, -310, 12)
+
+[node name="Polygon2D2" type="Polygon2D" parent="DepanGudang/Peta/Aset/KarakterDanPersembunyian/Penjaga2" unique_id=1871355277]
+color = Color(0.06, 0.1, 0.1, 0.2)
+polygon = PackedVector2Array(-42, 2, -25, -3, 32, -3, 48, 2, 30, 8, -30, 8)
+
+[node name="Sprite2D" type="Sprite2D" parent="DepanGudang/Peta/Aset/KarakterDanPersembunyian/Penjaga2" unique_id=1426486582]
+material = SubResource("ShaderMaterial_4enm2")
+scale = Vector2(0.34969324, 0.34969324)
+texture = ExtResource("8_jmuco")
+offset = Vector2(-20.9, -429.5)
+
+[node name="TempatSembunyi1" type="Sprite2D" parent="DepanGudang/Peta/Aset/KarakterDanPersembunyian" unique_id=1512378472]
+z_index = 5
+position = Vector2(1166.6666, 584)
+scale = Vector2(1.6666666, 1.6666666)
+texture = ExtResource("9_5o8gn")
+centered = false
+
+[node name="TempatSembunyi2" type="Sprite2D" parent="DepanGudang/Peta/Aset/KarakterDanPersembunyian" unique_id=242095592]
+z_index = 5
+position = Vector2(1916.6666, 584)
+scale = Vector2(1.6666666, 1.6666666)
+texture = ExtResource("9_5o8gn")
+centered = false
+
+[node name="DalamGudang" type="Node2D" parent="." unique_id=1957127811]
+position = Vector2(0, 1275)
+
+[node name="Judul" type="Label" parent="DalamGudang" unique_id=1057107491]
+z_index = 250
+offset_left = 48.0
+offset_top = -108.0
+offset_right = 48.0
+offset_bottom = -108.0
+theme_override_colors/font_color = Color(0.91764706, 0.8627451, 0.73333335, 1)
+theme_override_fonts/font = ExtResource("1_2kulp")
+theme_override_font_sizes/font_size = 68
+text = "Dalam gudang · Rak, peti, dan pos penjaga"
+
+[node name="Peta" type="Control" parent="DalamGudang" unique_id=604522775]
+clip_contents = true
+layout_mode = 3
+anchors_preset = 0
+offset_right = 3639.0
+offset_bottom = 941.0
+mouse_filter = 2
+
+[node name="Aset" type="Node2D" parent="DalamGudang/Peta" unique_id=1491788602]
+
+[node name="RakDanRuangGudang" type="Node2D" parent="DalamGudang/Peta/Aset" unique_id=50075209]
+
+[node name="Polygon2D" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1448425874]
+color = Color(0.8392157, 0.69411767, 0.5647059, 1)
+polygon = PackedVector2Array(0, 797, 3639, 797, 3639, 941, 0, 941)
+
+[node name="Polygon2D2" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=938362940]
+color = Color(0.75686276, 0.62352943, 0.49019608, 1)
+polygon = PackedVector2Array(0, 829, 3639, 829, 3639, 862, 0, 862)
+
+[node name="Polygon2D3" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=2109957450]
+color = Color(0.64705884, 0.54509807, 0.44705883, 1)
+polygon = PackedVector2Array(0, 822, 3639, 822, 3639, 827, 0, 827)
+
+[node name="Polygon2D4" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=906998437]
+color = Color(0.64705884, 0.54509807, 0.44705883, 1)
+polygon = PackedVector2Array(0, 858, 3639, 858, 3639, 863, 0, 863)
+
+[node name="Polygon2D5" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=706926776]
+color = Color(0.64705884, 0.54509807, 0.44705883, 1)
+polygon = PackedVector2Array(0, 902, 3639, 902, 3639, 907, 0, 907)
+
+[node name="Polygon2D6" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=398243639]
+color = Color(0.64705884, 0.54509807, 0.44705883, 1)
+polygon = PackedVector2Array(192, 824, 197, 824, 197, 858, 192, 858)
+
+[node name="Polygon2D7" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=648941216]
+color = Color(0.64705884, 0.54509807, 0.44705883, 1)
+polygon = PackedVector2Array(704, 824, 709, 824, 709, 858, 704, 858)
+
+[node name="Polygon2D8" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1279109612]
+color = Color(0.64705884, 0.54509807, 0.44705883, 1)
+polygon = PackedVector2Array(1216, 824, 1221, 824, 1221, 858, 1216, 858)
+
+[node name="Polygon2D9" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1607809375]
+color = Color(0.64705884, 0.54509807, 0.44705883, 1)
+polygon = PackedVector2Array(1728, 824, 1733, 824, 1733, 858, 1728, 858)
+
+[node name="Polygon2D10" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=2083980183]
+color = Color(0.64705884, 0.54509807, 0.44705883, 1)
+polygon = PackedVector2Array(2240, 824, 2245, 824, 2245, 858, 2240, 858)
+
+[node name="Polygon2D11" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=427304569]
+color = Color(0.64705884, 0.54509807, 0.44705883, 1)
+polygon = PackedVector2Array(2752, 824, 2757, 824, 2757, 858, 2752, 858)
+
+[node name="Polygon2D12" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=489324966]
+color = Color(0.64705884, 0.54509807, 0.44705883, 1)
+polygon = PackedVector2Array(3264, 824, 3269, 824, 3269, 858, 3264, 858)
+
+[node name="Polygon2D13" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=636366127]
+color = Color(0.64705884, 0.54509807, 0.44705883, 1)
+polygon = PackedVector2Array(80, 862, 86, 862, 86, 902, 80, 902)
+
+[node name="Polygon2D14" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=560816300]
+color = Color(0.64705884, 0.54509807, 0.44705883, 1)
+polygon = PackedVector2Array(528, 862, 534, 862, 534, 902, 528, 902)
+
+[node name="Polygon2D15" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=703240052]
+color = Color(0.64705884, 0.54509807, 0.44705883, 1)
+polygon = PackedVector2Array(976, 862, 982, 862, 982, 902, 976, 902)
+
+[node name="Polygon2D16" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1794705559]
+color = Color(0.64705884, 0.54509807, 0.44705883, 1)
+polygon = PackedVector2Array(1424, 862, 1430, 862, 1430, 902, 1424, 902)
+
+[node name="Polygon2D17" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1484060419]
+color = Color(0.64705884, 0.54509807, 0.44705883, 1)
+polygon = PackedVector2Array(1872, 862, 1878, 862, 1878, 902, 1872, 902)
+
+[node name="Polygon2D18" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=738395901]
+color = Color(0.64705884, 0.54509807, 0.44705883, 1)
+polygon = PackedVector2Array(2320, 862, 2326, 862, 2326, 902, 2320, 902)
+
+[node name="Polygon2D19" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1944808865]
+color = Color(0.64705884, 0.54509807, 0.44705883, 1)
+polygon = PackedVector2Array(2768, 862, 2774, 862, 2774, 902, 2768, 902)
+
+[node name="Polygon2D20" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1406543054]
+color = Color(0.64705884, 0.54509807, 0.44705883, 1)
+polygon = PackedVector2Array(3216, 862, 3222, 862, 3222, 902, 3216, 902)
+
+[node name="Polygon2D21" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1389313169]
+color = Color(0.64705884, 0.54509807, 0.44705883, 1)
+polygon = PackedVector2Array(376, 907, 381, 907, 381, 941, 376, 941)
+
+[node name="Polygon2D22" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1000410465]
+color = Color(0.64705884, 0.54509807, 0.44705883, 1)
+polygon = PackedVector2Array(920, 907, 925, 907, 925, 941, 920, 941)
+
+[node name="Polygon2D23" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1274136346]
+color = Color(0.64705884, 0.54509807, 0.44705883, 1)
+polygon = PackedVector2Array(1464, 907, 1469, 907, 1469, 941, 1464, 941)
+
+[node name="Polygon2D24" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=76797325]
+color = Color(0.64705884, 0.54509807, 0.44705883, 1)
+polygon = PackedVector2Array(2008, 907, 2013, 907, 2013, 941, 2008, 941)
+
+[node name="Polygon2D25" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=125200604]
+color = Color(0.64705884, 0.54509807, 0.44705883, 1)
+polygon = PackedVector2Array(2552, 907, 2557, 907, 2557, 941, 2552, 941)
+
+[node name="Polygon2D26" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=886881568]
+color = Color(0.64705884, 0.54509807, 0.44705883, 1)
+polygon = PackedVector2Array(3096, 907, 3101, 907, 3101, 941, 3096, 941)
+
+[node name="Sprite2D" type="Sprite2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=605468008]
+texture = SubResource("AtlasTexture_xcll3")
+centered = false
+
+[node name="Sprite2D2" type="Sprite2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=818750013]
+position = Vector2(2802, 0)
+texture = SubResource("AtlasTexture_2gkpf")
+centered = false
+
+[node name="Polygon2D27" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1401654991]
+color = Color(0.45882353, 0.32941177, 0.2627451, 1)
+polygon = PackedVector2Array(834, 0, 1490, 0, 1490, 799, 834, 799)
+
+[node name="Polygon2D28" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=18605446]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(834, 0, 1490, 0, 1490, 189, 834, 189)
+
+[node name="Polygon2D29" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1136543311]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(882, 0, 892, 0, 892, 181, 882, 181)
+
+[node name="Polygon2D30" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1099184650]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(976, 0, 986, 0, 986, 181, 976, 181)
+
+[node name="Polygon2D31" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=2118356714]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(1070, 0, 1080, 0, 1080, 181, 1070, 181)
+
+[node name="Polygon2D32" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=787668045]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(1164, 0, 1174, 0, 1174, 181, 1164, 181)
+
+[node name="Polygon2D33" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=535637059]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(1258, 0, 1268, 0, 1268, 181, 1258, 181)
+
+[node name="Polygon2D34" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1660515054]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(1352, 0, 1362, 0, 1362, 181, 1352, 181)
+
+[node name="Polygon2D35" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=267304583]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(1446, 0, 1456, 0, 1456, 181, 1446, 181)
+
+[node name="Polygon2D36" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1252563201]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(882, 268, 890, 268, 890, 799, 882, 799)
+
+[node name="Polygon2D37" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=782353489]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(944, 268, 952, 268, 952, 799, 944, 799)
+
+[node name="Polygon2D38" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=506455185]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(1006, 268, 1014, 268, 1014, 799, 1006, 799)
+
+[node name="Polygon2D39" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=2095048077]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(1068, 268, 1076, 268, 1076, 799, 1068, 799)
+
+[node name="Polygon2D40" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1349277644]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(1130, 268, 1138, 268, 1138, 799, 1130, 799)
+
+[node name="Polygon2D41" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=757783482]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(1192, 268, 1200, 268, 1200, 799, 1192, 799)
+
+[node name="Polygon2D42" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1707822574]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(1254, 268, 1262, 268, 1262, 799, 1254, 799)
+
+[node name="Polygon2D43" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=173350469]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(1316, 268, 1324, 268, 1324, 799, 1316, 799)
+
+[node name="Polygon2D44" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=573179226]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(1378, 268, 1386, 268, 1386, 799, 1378, 799)
+
+[node name="Polygon2D45" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=151912903]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(1440, 268, 1448, 268, 1448, 799, 1440, 799)
+
+[node name="Polygon2D46" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1302299744]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(834, 20, 1490, 20, 1490, 38, 834, 38)
+
+[node name="Polygon2D47" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=612022532]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(834, 82, 1490, 82, 1490, 95, 834, 95)
+
+[node name="Polygon2D48" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1915142600]
+color = Color(0.64705884, 0.54509807, 0.44705883, 1)
+polygon = PackedVector2Array(834, 105, 1490, 105, 1490, 110, 834, 110)
+
+[node name="Polygon2D49" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1777659224]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(834, 178, 1490, 178, 1490, 207, 834, 207)
+
+[node name="Polygon2D50" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=997736405]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(834, 207, 1490, 207, 1490, 254, 834, 254)
+
+[node name="Polygon2D51" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1641370544]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(834, 254, 1490, 254, 1490, 280, 834, 280)
+
+[node name="Polygon2D52" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1569488647]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(834, 334, 1490, 334, 1490, 350, 834, 350)
+
+[node name="Polygon2D53" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1217196035]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(834, 749, 1490, 749, 1490, 799, 834, 799)
+
+[node name="Polygon2D54" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=224664803]
+color = Color(0.75686276, 0.62352943, 0.49019608, 1)
+polygon = PackedVector2Array(834, 799, 1490, 799, 1490, 812, 834, 812)
+
+[node name="Polygon2D55" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=876756555]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(1022, 372, 1276, 372, 1276, 432, 1022, 432)
+
+[node name="Polygon2D56" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=821478856]
+color = Color(0.64705884, 0.54509807, 0.44705883, 1)
+polygon = PackedVector2Array(1030, 378, 1268, 378, 1268, 385, 1030, 385)
+
+[node name="Polygon2D57" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=550495311]
+color = Color(0.5019608, 0.39607844, 0.3137255, 1)
+polygon = PackedVector2Array(1042, 386, 1054, 386, 1054, 420, 1042, 420)
+
+[node name="Polygon2D58" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=474515949]
+color = Color(0.5019608, 0.39607844, 0.3137255, 1)
+polygon = PackedVector2Array(1071, 386, 1083, 386, 1083, 420, 1071, 420)
+
+[node name="Polygon2D59" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=938114281]
+color = Color(0.5019608, 0.39607844, 0.3137255, 1)
+polygon = PackedVector2Array(1100, 386, 1112, 386, 1112, 420, 1100, 420)
+
+[node name="Polygon2D60" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=35711868]
+color = Color(0.5019608, 0.39607844, 0.3137255, 1)
+polygon = PackedVector2Array(1129, 386, 1141, 386, 1141, 420, 1129, 420)
+
+[node name="Polygon2D61" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1577934944]
+color = Color(0.5019608, 0.39607844, 0.3137255, 1)
+polygon = PackedVector2Array(1158, 386, 1170, 386, 1170, 420, 1158, 420)
+
+[node name="Polygon2D62" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=603314251]
+color = Color(0.5019608, 0.39607844, 0.3137255, 1)
+polygon = PackedVector2Array(1187, 386, 1199, 386, 1199, 420, 1187, 420)
+
+[node name="Polygon2D63" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1787089170]
+color = Color(0.5019608, 0.39607844, 0.3137255, 1)
+polygon = PackedVector2Array(1216, 386, 1228, 386, 1228, 420, 1216, 420)
+
+[node name="Polygon2D64" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=2074918660]
+color = Color(0.5019608, 0.39607844, 0.3137255, 1)
+polygon = PackedVector2Array(1245, 386, 1257, 386, 1257, 420, 1245, 420)
+
+[node name="Polygon2D65" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1181091159]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(1030, 422, 1268, 422, 1268, 428, 1030, 428)
+
+[node name="Polygon2D66" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=2052328333]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(958, 646, 986, 646, 986, 768, 958, 768)
+
+[node name="Polygon2D67" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=617865348]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(965, 646, 977, 646, 977, 764, 965, 764)
+
+[node name="Polygon2D68" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1750999239]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(1208, 646, 1236, 646, 1236, 768, 1208, 768)
+
+[node name="Polygon2D69" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=2065735163]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(1215, 646, 1227, 646, 1227, 764, 1215, 764)
+
+[node name="Polygon2D70" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1288557343]
+position = Vector2(452, 9)
+texture = ExtResource("5_2gkpf")
+polygon = PackedVector2Array(502, 449, 538, 449, 538, 475, 570, 458, 577, 441, 630, 441, 641, 464, 664, 477, 677, 441, 735, 441, 741, 464, 760, 476, 760, 451, 788, 451, 788, 649, 502, 649)
+uv = PackedVector2Array(502, 449, 538, 449, 538, 475, 570, 458, 577, 441, 630, 441, 641, 464, 664, 477, 677, 441, 735, 441, 741, 464, 760, 476, 760, 451, 788, 451, 788, 649, 502, 649)
+
+[node name="Polygon2D71" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=861109444]
+position = Vector2(655.56, 278.96002)
+scale = Vector2(0.64, 0.64)
+texture = ExtResource("5_2gkpf")
+polygon = PackedVector2Array(521, 652, 687, 652, 687, 811, 521, 811)
+uv = PackedVector2Array(521, 652, 687, 652, 687, 811, 521, 811)
+
+[node name="Polygon2D72" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=916844800]
+color = Color(0.45882353, 0.32941177, 0.2627451, 1)
+polygon = PackedVector2Array(1490, 0, 2146, 0, 2146, 799, 1490, 799)
+
+[node name="Polygon2D73" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=604946358]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(1490, 0, 2146, 0, 2146, 189, 1490, 189)
+
+[node name="Polygon2D74" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1898781870]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(1538, 0, 1548, 0, 1548, 181, 1538, 181)
+
+[node name="Polygon2D75" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=814534759]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(1632, 0, 1642, 0, 1642, 181, 1632, 181)
+
+[node name="Polygon2D76" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=669796594]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(1726, 0, 1736, 0, 1736, 181, 1726, 181)
+
+[node name="Polygon2D77" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1692814055]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(1820, 0, 1830, 0, 1830, 181, 1820, 181)
+
+[node name="Polygon2D78" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1380002978]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(1914, 0, 1924, 0, 1924, 181, 1914, 181)
+
+[node name="Polygon2D79" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=782513961]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(2008, 0, 2018, 0, 2018, 181, 2008, 181)
+
+[node name="Polygon2D80" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=786426621]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(2102, 0, 2112, 0, 2112, 181, 2102, 181)
+
+[node name="Polygon2D81" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1083658577]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(1538, 268, 1546, 268, 1546, 799, 1538, 799)
+
+[node name="Polygon2D82" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=286936405]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(1600, 268, 1608, 268, 1608, 799, 1600, 799)
+
+[node name="Polygon2D83" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1209576195]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(1662, 268, 1670, 268, 1670, 799, 1662, 799)
+
+[node name="Polygon2D84" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1635685096]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(1724, 268, 1732, 268, 1732, 799, 1724, 799)
+
+[node name="Polygon2D85" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=806707547]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(1786, 268, 1794, 268, 1794, 799, 1786, 799)
+
+[node name="Polygon2D86" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=830518992]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(1848, 268, 1856, 268, 1856, 799, 1848, 799)
+
+[node name="Polygon2D87" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1971644896]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(1910, 268, 1918, 268, 1918, 799, 1910, 799)
+
+[node name="Polygon2D88" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1484408527]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(1972, 268, 1980, 268, 1980, 799, 1972, 799)
+
+[node name="Polygon2D89" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1839768081]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(2034, 268, 2042, 268, 2042, 799, 2034, 799)
+
+[node name="Polygon2D90" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=543533264]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(2096, 268, 2104, 268, 2104, 799, 2096, 799)
+
+[node name="Polygon2D91" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=645966051]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(1490, 20, 2146, 20, 2146, 38, 1490, 38)
+
+[node name="Polygon2D92" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1951934564]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(1490, 82, 2146, 82, 2146, 95, 1490, 95)
+
+[node name="Polygon2D93" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=615137869]
+color = Color(0.64705884, 0.54509807, 0.44705883, 1)
+polygon = PackedVector2Array(1490, 105, 2146, 105, 2146, 110, 1490, 110)
+
+[node name="Polygon2D94" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=239109147]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(1490, 178, 2146, 178, 2146, 207, 1490, 207)
+
+[node name="Polygon2D95" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=2096197066]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(1490, 207, 2146, 207, 2146, 254, 1490, 254)
+
+[node name="Polygon2D96" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=227532774]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(1490, 254, 2146, 254, 2146, 280, 1490, 280)
+
+[node name="Polygon2D97" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1035402826]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(1490, 334, 2146, 334, 2146, 350, 1490, 350)
+
+[node name="Polygon2D98" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1559175096]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(1490, 749, 2146, 749, 2146, 799, 1490, 799)
+
+[node name="Polygon2D99" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1857328791]
+color = Color(0.75686276, 0.62352943, 0.49019608, 1)
+polygon = PackedVector2Array(1490, 799, 2146, 799, 2146, 812, 1490, 812)
+
+[node name="Polygon2D100" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1277785601]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(1678, 372, 1932, 372, 1932, 432, 1678, 432)
+
+[node name="Polygon2D101" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=439004390]
+color = Color(0.64705884, 0.54509807, 0.44705883, 1)
+polygon = PackedVector2Array(1686, 378, 1924, 378, 1924, 385, 1686, 385)
+
+[node name="Polygon2D102" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=489264864]
+color = Color(0.5019608, 0.39607844, 0.3137255, 1)
+polygon = PackedVector2Array(1698, 386, 1710, 386, 1710, 420, 1698, 420)
+
+[node name="Polygon2D103" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=166267336]
+color = Color(0.5019608, 0.39607844, 0.3137255, 1)
+polygon = PackedVector2Array(1727, 386, 1739, 386, 1739, 420, 1727, 420)
+
+[node name="Polygon2D104" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=836664977]
+color = Color(0.5019608, 0.39607844, 0.3137255, 1)
+polygon = PackedVector2Array(1756, 386, 1768, 386, 1768, 420, 1756, 420)
+
+[node name="Polygon2D105" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=72952778]
+color = Color(0.5019608, 0.39607844, 0.3137255, 1)
+polygon = PackedVector2Array(1785, 386, 1797, 386, 1797, 420, 1785, 420)
+
+[node name="Polygon2D106" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=625899851]
+color = Color(0.5019608, 0.39607844, 0.3137255, 1)
+polygon = PackedVector2Array(1814, 386, 1826, 386, 1826, 420, 1814, 420)
+
+[node name="Polygon2D107" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=361324104]
+color = Color(0.5019608, 0.39607844, 0.3137255, 1)
+polygon = PackedVector2Array(1843, 386, 1855, 386, 1855, 420, 1843, 420)
+
+[node name="Polygon2D108" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=94316024]
+color = Color(0.5019608, 0.39607844, 0.3137255, 1)
+polygon = PackedVector2Array(1872, 386, 1884, 386, 1884, 420, 1872, 420)
+
+[node name="Polygon2D109" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1989669925]
+color = Color(0.5019608, 0.39607844, 0.3137255, 1)
+polygon = PackedVector2Array(1901, 386, 1913, 386, 1913, 420, 1901, 420)
+
+[node name="Polygon2D110" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1231130146]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(1686, 422, 1924, 422, 1924, 428, 1686, 428)
+
+[node name="Polygon2D111" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=174274555]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(1614, 678, 1642, 678, 1642, 768, 1614, 768)
+
+[node name="Polygon2D112" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1892325585]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(1621, 678, 1633, 678, 1633, 764, 1621, 764)
+
+[node name="Polygon2D113" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=263508245]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(1864, 678, 1892, 678, 1892, 768, 1864, 768)
+
+[node name="Polygon2D114" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1578527094]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(1871, 678, 1883, 678, 1883, 764, 1871, 764)
+
+[node name="Polygon2D115" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=534823400]
+position = Vector2(729, 23)
+texture = ExtResource("5_2gkpf")
+polygon = PackedVector2Array(881, 447, 912, 447, 912, 462, 1128, 462, 1128, 449, 1158, 449, 1158, 667, 881, 667)
+uv = PackedVector2Array(881, 447, 912, 447, 912, 462, 1128, 462, 1128, 449, 1158, 449, 1158, 667, 881, 667)
+
+[node name="Polygon2D116" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=17345651]
+color = Color(0.45882353, 0.32941177, 0.2627451, 1)
+polygon = PackedVector2Array(2146, 0, 2802, 0, 2802, 799, 2146, 799)
+
+[node name="Polygon2D117" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=2081973565]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(2146, 0, 2802, 0, 2802, 189, 2146, 189)
+
+[node name="Polygon2D118" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=526235109]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(2194, 0, 2204, 0, 2204, 181, 2194, 181)
+
+[node name="Polygon2D119" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1253588857]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(2288, 0, 2298, 0, 2298, 181, 2288, 181)
+
+[node name="Polygon2D120" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1136052258]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(2382, 0, 2392, 0, 2392, 181, 2382, 181)
+
+[node name="Polygon2D121" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1938333990]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(2476, 0, 2486, 0, 2486, 181, 2476, 181)
+
+[node name="Polygon2D122" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1709547296]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(2570, 0, 2580, 0, 2580, 181, 2570, 181)
+
+[node name="Polygon2D123" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1526780387]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(2664, 0, 2674, 0, 2674, 181, 2664, 181)
+
+[node name="Polygon2D124" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1094291841]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(2758, 0, 2768, 0, 2768, 181, 2758, 181)
+
+[node name="Polygon2D125" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=533256390]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(2194, 268, 2202, 268, 2202, 799, 2194, 799)
+
+[node name="Polygon2D126" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=599919807]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(2256, 268, 2264, 268, 2264, 799, 2256, 799)
+
+[node name="Polygon2D127" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1905473426]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(2318, 268, 2326, 268, 2326, 799, 2318, 799)
+
+[node name="Polygon2D128" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1422629737]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(2380, 268, 2388, 268, 2388, 799, 2380, 799)
+
+[node name="Polygon2D129" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=570656158]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(2442, 268, 2450, 268, 2450, 799, 2442, 799)
+
+[node name="Polygon2D130" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1893463921]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(2504, 268, 2512, 268, 2512, 799, 2504, 799)
+
+[node name="Polygon2D131" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=407466176]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(2566, 268, 2574, 268, 2574, 799, 2566, 799)
+
+[node name="Polygon2D132" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=17244175]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(2628, 268, 2636, 268, 2636, 799, 2628, 799)
+
+[node name="Polygon2D133" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1884218800]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(2690, 268, 2698, 268, 2698, 799, 2690, 799)
+
+[node name="Polygon2D134" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=446844406]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(2752, 268, 2760, 268, 2760, 799, 2752, 799)
+
+[node name="Polygon2D135" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1275814157]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(2146, 20, 2802, 20, 2802, 38, 2146, 38)
+
+[node name="Polygon2D136" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1944748165]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(2146, 82, 2802, 82, 2802, 95, 2146, 95)
+
+[node name="Polygon2D137" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=688248149]
+color = Color(0.64705884, 0.54509807, 0.44705883, 1)
+polygon = PackedVector2Array(2146, 105, 2802, 105, 2802, 110, 2146, 110)
+
+[node name="Polygon2D138" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1344430993]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(2146, 178, 2802, 178, 2802, 207, 2146, 207)
+
+[node name="Polygon2D139" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1924672217]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(2146, 207, 2802, 207, 2802, 254, 2146, 254)
+
+[node name="Polygon2D140" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1710233600]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(2146, 254, 2802, 254, 2802, 280, 2146, 280)
+
+[node name="Polygon2D141" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=449858642]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(2146, 334, 2802, 334, 2802, 350, 2146, 350)
+
+[node name="Polygon2D142" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=376828137]
+color = Color(0.34901962, 0.2509804, 0.19607843, 1)
+polygon = PackedVector2Array(2146, 749, 2802, 749, 2802, 799, 2146, 799)
+
+[node name="Polygon2D143" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=976466833]
+color = Color(0.75686276, 0.62352943, 0.49019608, 1)
+polygon = PackedVector2Array(2146, 799, 2802, 799, 2802, 812, 2146, 812)
+
+[node name="Polygon2D144" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=802818505]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(2334, 372, 2588, 372, 2588, 432, 2334, 432)
+
+[node name="Polygon2D145" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1268160055]
+color = Color(0.64705884, 0.54509807, 0.44705883, 1)
+polygon = PackedVector2Array(2342, 378, 2580, 378, 2580, 385, 2342, 385)
+
+[node name="Polygon2D146" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1145982435]
+color = Color(0.5019608, 0.39607844, 0.3137255, 1)
+polygon = PackedVector2Array(2354, 386, 2366, 386, 2366, 420, 2354, 420)
+
+[node name="Polygon2D147" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1919304293]
+color = Color(0.5019608, 0.39607844, 0.3137255, 1)
+polygon = PackedVector2Array(2383, 386, 2395, 386, 2395, 420, 2383, 420)
+
+[node name="Polygon2D148" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1537983665]
+color = Color(0.5019608, 0.39607844, 0.3137255, 1)
+polygon = PackedVector2Array(2412, 386, 2424, 386, 2424, 420, 2412, 420)
+
+[node name="Polygon2D149" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1773182776]
+color = Color(0.5019608, 0.39607844, 0.3137255, 1)
+polygon = PackedVector2Array(2441, 386, 2453, 386, 2453, 420, 2441, 420)
+
+[node name="Polygon2D150" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=810736783]
+color = Color(0.5019608, 0.39607844, 0.3137255, 1)
+polygon = PackedVector2Array(2470, 386, 2482, 386, 2482, 420, 2470, 420)
+
+[node name="Polygon2D151" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1511147753]
+color = Color(0.5019608, 0.39607844, 0.3137255, 1)
+polygon = PackedVector2Array(2499, 386, 2511, 386, 2511, 420, 2499, 420)
+
+[node name="Polygon2D152" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1552910055]
+color = Color(0.5019608, 0.39607844, 0.3137255, 1)
+polygon = PackedVector2Array(2528, 386, 2540, 386, 2540, 420, 2528, 420)
+
+[node name="Polygon2D153" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1352583444]
+color = Color(0.5019608, 0.39607844, 0.3137255, 1)
+polygon = PackedVector2Array(2557, 386, 2569, 386, 2569, 420, 2557, 420)
+
+[node name="Polygon2D154" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=26747186]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(2342, 422, 2580, 422, 2580, 428, 2342, 428)
+
+[node name="Polygon2D155" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1297967588]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(2270, 646, 2298, 646, 2298, 768, 2270, 768)
+
+[node name="Polygon2D156" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=820629563]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(2277, 646, 2289, 646, 2289, 764, 2277, 764)
+
+[node name="Polygon2D157" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1665715309]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(2520, 646, 2548, 646, 2548, 768, 2520, 768)
+
+[node name="Polygon2D158" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=67896105]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(2527, 646, 2539, 646, 2539, 764, 2527, 764)
+
+[node name="Polygon2D159" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=2012951816]
+position = Vector2(1764, 9)
+texture = ExtResource("5_2gkpf")
+polygon = PackedVector2Array(502, 449, 538, 449, 538, 475, 570, 458, 577, 441, 630, 441, 641, 464, 664, 477, 677, 441, 735, 441, 741, 464, 760, 476, 760, 451, 788, 451, 788, 649, 502, 649)
+uv = PackedVector2Array(502, 449, 538, 449, 538, 475, 570, 458, 577, 441, 630, 441, 641, 464, 664, 477, 677, 441, 735, 441, 741, 464, 760, 476, 760, 451, 788, 451, 788, 649, 502, 649)
+
+[node name="Polygon2D160" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=240014986]
+position = Vector2(1967.56, 278.96002)
+scale = Vector2(0.64, 0.64)
+texture = ExtResource("5_2gkpf")
+polygon = PackedVector2Array(521, 652, 687, 652, 687, 811, 521, 811)
+uv = PackedVector2Array(521, 652, 687, 652, 687, 811, 521, 811)
+
+[node name="Polygon2D161" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=94567124]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(797, 48, 871, 48, 871, 759, 797, 759)
+
+[node name="Polygon2D162" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=2093092327]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(809, 48, 859, 48, 859, 759, 809, 759)
+
+[node name="Polygon2D163" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=191130143]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(796, 237, 872, 237, 872, 290, 796, 290)
+
+[node name="Polygon2D164" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=152293024]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(801, 242, 867, 242, 867, 281, 801, 281)
+
+[node name="Polygon2D165" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1382142290]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(797, 737, 871, 737, 871, 799, 797, 799)
+
+[node name="Polygon2D166" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=105053809]
+color = Color(0.45882353, 0.32941177, 0.2627451, 1)
+polygon = PackedVector2Array(803, 744, 865, 744, 865, 794, 803, 794)
+
+[node name="Polygon2D167" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=451338951]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(1453, 48, 1527, 48, 1527, 759, 1453, 759)
+
+[node name="Polygon2D168" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=404727926]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(1465, 48, 1515, 48, 1515, 759, 1465, 759)
+
+[node name="Polygon2D169" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1469870804]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(1452, 237, 1528, 237, 1528, 290, 1452, 290)
+
+[node name="Polygon2D170" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=967618472]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(1457, 242, 1523, 242, 1523, 281, 1457, 281)
+
+[node name="Polygon2D171" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1876379338]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(1453, 737, 1527, 737, 1527, 799, 1453, 799)
+
+[node name="Polygon2D172" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1252940054]
+color = Color(0.45882353, 0.32941177, 0.2627451, 1)
+polygon = PackedVector2Array(1459, 744, 1521, 744, 1521, 794, 1459, 794)
+
+[node name="Polygon2D173" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1304750311]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(2109, 48, 2183, 48, 2183, 759, 2109, 759)
+
+[node name="Polygon2D174" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=977485724]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(2121, 48, 2171, 48, 2171, 759, 2121, 759)
+
+[node name="Polygon2D175" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1524347813]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(2108, 237, 2184, 237, 2184, 290, 2108, 290)
+
+[node name="Polygon2D176" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=327102331]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(2113, 242, 2179, 242, 2179, 281, 2113, 281)
+
+[node name="Polygon2D177" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=295909652]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(2109, 737, 2183, 737, 2183, 799, 2109, 799)
+
+[node name="Polygon2D178" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1599075395]
+color = Color(0.45882353, 0.32941177, 0.2627451, 1)
+polygon = PackedVector2Array(2115, 744, 2177, 744, 2177, 794, 2115, 794)
+
+[node name="Polygon2D179" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1174295703]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(2765, 48, 2839, 48, 2839, 759, 2765, 759)
+
+[node name="Polygon2D180" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=2067917088]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(2777, 48, 2827, 48, 2827, 759, 2777, 759)
+
+[node name="Polygon2D181" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=990380426]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(2764, 237, 2840, 237, 2840, 290, 2764, 290)
+
+[node name="Polygon2D182" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=764231164]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(2769, 242, 2835, 242, 2835, 281, 2769, 281)
+
+[node name="Polygon2D183" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=576367024]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(2765, 737, 2839, 737, 2839, 799, 2765, 799)
+
+[node name="Polygon2D184" type="Polygon2D" parent="DalamGudang/Peta/Aset/RakDanRuangGudang" unique_id=1636610541]
+color = Color(0.45882353, 0.32941177, 0.2627451, 1)
+polygon = PackedVector2Array(2771, 744, 2833, 744, 2833, 794, 2771, 794)
+
+[node name="KarakterDanPersembunyian" type="Node2D" parent="DalamGudang/Peta/Aset" unique_id=169597882]
+
+[node name="Saka" type="Node2D" parent="DalamGudang/Peta/Aset/KarakterDanPersembunyian" unique_id=1314902578]
+z_index = 10
+position = Vector2(180, 839)
+
+[node name="Polygon2D" type="Polygon2D" parent="DalamGudang/Peta/Aset/KarakterDanPersembunyian/Saka" unique_id=1877114221]
+color = Color(0.06, 0.1, 0.1, 0.24)
+polygon = PackedVector2Array(-35, 2, -23, -3, 24, -3, 38, 2, 25, 8, -24, 8)
+
+[node name="Sprite" type="Sprite2D" parent="DalamGudang/Peta/Aset/KarakterDanPersembunyian/Saka" unique_id=1803257889]
+material = SubResource("ShaderMaterial_2kulp")
+scale = Vector2(0.46685916, 0.46685916)
+texture = SubResource("IdleRight0")
+offset = Vector2(0, -344)
+
+[node name="Penjaga1" type="Node2D" parent="DalamGudang/Peta/Aset/KarakterDanPersembunyian" unique_id=1237979774]
+z_index = 30
+position = Vector2(1200, 839)
+
+[node name="Polygon2D" type="Polygon2D" parent="DalamGudang/Peta/Aset/KarakterDanPersembunyian/Penjaga1" unique_id=1917319525]
+z_index = -25
+color = Color(0.91, 0.8, 0.48, 0.07)
+polygon = PackedVector2Array(0, -230, 205, -290, 205, 12)
+
+[node name="Polygon2D2" type="Polygon2D" parent="DalamGudang/Peta/Aset/KarakterDanPersembunyian/Penjaga1" unique_id=1684047443]
+color = Color(0.06, 0.1, 0.1, 0.2)
+polygon = PackedVector2Array(-42, 2, -25, -3, 32, -3, 48, 2, 30, 8, -30, 8)
+
+[node name="Sprite2D" type="Sprite2D" parent="DalamGudang/Peta/Aset/KarakterDanPersembunyian/Penjaga1" unique_id=873483147]
+material = SubResource("ShaderMaterial_ajgnm")
+scale = Vector2(0.34969324, 0.34969324)
+texture = ExtResource("8_jmuco")
+offset = Vector2(20.9, -429.5)
+flip_h = true
+
+[node name="Penjaga2" type="Node2D" parent="DalamGudang/Peta/Aset/KarakterDanPersembunyian" unique_id=999264107]
+z_index = 30
+position = Vector2(1375, 839)
+
+[node name="Polygon2D" type="Polygon2D" parent="DalamGudang/Peta/Aset/KarakterDanPersembunyian/Penjaga2" unique_id=438320042]
+z_index = -25
+color = Color(0.91, 0.8, 0.48, 0.07)
+polygon = PackedVector2Array(0, -230, -205, -290, -205, 12)
+
+[node name="Polygon2D2" type="Polygon2D" parent="DalamGudang/Peta/Aset/KarakterDanPersembunyian/Penjaga2" unique_id=1929058948]
+color = Color(0.06, 0.1, 0.1, 0.2)
+polygon = PackedVector2Array(-42, 2, -25, -3, 32, -3, 48, 2, 30, 8, -30, 8)
+
+[node name="Sprite2D" type="Sprite2D" parent="DalamGudang/Peta/Aset/KarakterDanPersembunyian/Penjaga2" unique_id=2000958292]
+material = SubResource("ShaderMaterial_i218y")
+scale = Vector2(0.34969324, 0.34969324)
+texture = ExtResource("8_jmuco")
+offset = Vector2(-20.9, -429.5)
+
+[node name="Penjaga3" type="Node2D" parent="DalamGudang/Peta/Aset/KarakterDanPersembunyian" unique_id=742200485]
+z_index = 30
+position = Vector2(1550, 839)
+
+[node name="Polygon2D" type="Polygon2D" parent="DalamGudang/Peta/Aset/KarakterDanPersembunyian/Penjaga3" unique_id=2032962159]
+z_index = -25
+color = Color(0.91, 0.8, 0.48, 0.07)
+polygon = PackedVector2Array(0, -230, -205, -290, -205, 12)
+
+[node name="Polygon2D2" type="Polygon2D" parent="DalamGudang/Peta/Aset/KarakterDanPersembunyian/Penjaga3" unique_id=238408609]
+color = Color(0.06, 0.1, 0.1, 0.2)
+polygon = PackedVector2Array(-42, 2, -25, -3, 32, -3, 48, 2, 30, 8, -30, 8)
+
+[node name="Sprite2D" type="Sprite2D" parent="DalamGudang/Peta/Aset/KarakterDanPersembunyian/Penjaga3" unique_id=296824092]
+material = SubResource("ShaderMaterial_jmuco")
+scale = Vector2(0.34969324, 0.34969324)
+texture = ExtResource("8_jmuco")
+offset = Vector2(-20.9, -429.5)
+
+[node name="TempatSembunyi1" type="Polygon2D" parent="DalamGudang/Peta/Aset/KarakterDanPersembunyian" unique_id=372355501]
+z_index = 5
+texture = ExtResource("5_2gkpf")
+polygon = PackedVector2Array(521, 652, 687, 652, 687, 811, 521, 811)
+uv = PackedVector2Array(521, 652, 687, 652, 687, 811, 521, 811)
+
+[node name="TempatSembunyi2" type="Polygon2D" parent="DalamGudang/Peta/Aset/KarakterDanPersembunyian" unique_id=1665627627]
+z_index = 5
+position = Vector2(115, 27)
+texture = ExtResource("5_2gkpf")
+polygon = PackedVector2Array(1114, 670, 1178, 670, 1178, 577, 1293, 577, 1293, 670, 1337, 670, 1337, 812, 1114, 812)
+uv = PackedVector2Array(1114, 670, 1178, 670, 1178, 577, 1293, 577, 1293, 670, 1337, 670, 1337, 812, 1114, 812)
+
+[node name="TempatSembunyi3" type="Polygon2D" parent="DalamGudang/Peta/Aset/KarakterDanPersembunyian" unique_id=1746613303]
+z_index = 5
+position = Vector2(1380, 30)
+texture = ExtResource("5_2gkpf")
+polygon = PackedVector2Array(334, 668, 383, 668, 383, 574, 501, 574, 501, 665, 526, 665, 526, 809, 334, 809)
+uv = PackedVector2Array(334, 668, 383, 668, 383, 574, 501, 574, 501, 665, 526, 665, 526, 809, 334, 809)
+
+[node name="TempatSembunyi4" type="Polygon2D" parent="DalamGudang/Peta/Aset/KarakterDanPersembunyian" unique_id=371875967]
+z_index = 5
+position = Vector2(1706, 28)
+texture = ExtResource("5_2gkpf")
+polygon = PackedVector2Array(521, 652, 687, 652, 687, 811, 521, 811)
+uv = PackedVector2Array(521, 652, 687, 652, 687, 811, 521, 811)
+
+[node name="TempatSembunyi5" type="Polygon2D" parent="DalamGudang/Peta/Aset/KarakterDanPersembunyian" unique_id=1194368193]
+z_index = 5
+position = Vector2(1520, 27)
+texture = ExtResource("5_2gkpf")
+polygon = PackedVector2Array(1114, 670, 1178, 670, 1178, 577, 1293, 577, 1293, 670, 1337, 670, 1337, 812, 1114, 812)
+uv = PackedVector2Array(1114, 670, 1178, 670, 1178, 577, 1293, 577, 1293, 670, 1337, 670, 1337, 812, 1114, 812)
+
+[node name="TempatSembunyi6" type="Polygon2D" parent="DalamGudang/Peta/Aset/KarakterDanPersembunyian" unique_id=808750203]
+z_index = 5
+position = Vector2(1968, 0)
+texture = ExtResource("5_2gkpf")
+polygon = PackedVector2Array(1114, 670, 1178, 670, 1178, 577, 1293, 577, 1293, 670, 1337, 670, 1337, 812, 1114, 812)
+uv = PackedVector2Array(1114, 670, 1178, 670, 1178, 577, 1293, 577, 1293, 670, 1337, 670, 1337, 812, 1114, 812)
+
+[node name="BelakangGudang" type="Node2D" parent="." unique_id=933906958]
+position = Vector2(0, 2405)
+
+[node name="Judul" type="Label" parent="BelakangGudang" unique_id=1885247444]
+z_index = 250
+offset_left = 48.0
+offset_top = -108.0
+offset_right = 48.0
+offset_bottom = -108.0
+theme_override_colors/font_color = Color(0.91764706, 0.8627451, 0.73333335, 1)
+theme_override_fonts/font = ExtResource("1_2kulp")
+theme_override_font_sizes/font_size = 68
+text = "Belakang gudang · Jalur keluar"
+
+[node name="Peta" type="Control" parent="BelakangGudang" unique_id=1115962896]
+clip_contents = true
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1672.0
+offset_bottom = 941.0
+mouse_filter = 2
+
+[node name="Aset" type="Node2D" parent="BelakangGudang/Peta" unique_id=2025911977]
+
+[node name="DindingDanJalurKeluar" type="Node2D" parent="BelakangGudang/Peta/Aset" unique_id=262652814]
+
+[node name="Node2D" type="Node2D" parent="BelakangGudang/Peta/Aset/DindingDanJalurKeluar" unique_id=738010091]
+
+[node name="Sprite2D" type="Sprite2D" parent="BelakangGudang/Peta/Aset/DindingDanJalurKeluar/Node2D" unique_id=116589518]
+position = Vector2(-2340.8, -318.8)
+scale = Vector2(1.4, 1.4)
+texture = ExtResource("2_38w7m")
+centered = false
+flip_h = true
+
+[node name="Sprite2D2" type="Sprite2D" parent="BelakangGudang/Peta/Aset/DindingDanJalurKeluar/Node2D" unique_id=1921347042]
+position = Vector2(0, -318.8)
+scale = Vector2(1.4, 1.4)
+texture = ExtResource("2_38w7m")
+centered = false
+
+[node name="Sprite2D3" type="Sprite2D" parent="BelakangGudang/Peta/Aset/DindingDanJalurKeluar/Node2D" unique_id=828235957]
+position = Vector2(2340.8, -318.8)
+scale = Vector2(1.4, 1.4)
+texture = ExtResource("2_38w7m")
+centered = false
+flip_h = true
+
+[node name="Sprite2D4" type="Sprite2D" parent="BelakangGudang/Peta/Aset/DindingDanJalurKeluar/Node2D" unique_id=835910025]
+position = Vector2(4681.6, -318.8)
+scale = Vector2(1.4, 1.4)
+texture = ExtResource("2_38w7m")
+centered = false
+
+[node name="Sprite2D" type="Sprite2D" parent="BelakangGudang/Peta/Aset/DindingDanJalurKeluar" unique_id=1027801902]
+position = Vector2(-792, 797)
+texture = ExtResource("3_4enm2")
+centered = false
+flip_h = true
+
+[node name="Sprite2D2" type="Sprite2D" parent="BelakangGudang/Peta/Aset/DindingDanJalurKeluar" unique_id=431431339]
+position = Vector2(0, 797)
+texture = ExtResource("3_4enm2")
+centered = false
+
+[node name="Sprite2D3" type="Sprite2D" parent="BelakangGudang/Peta/Aset/DindingDanJalurKeluar" unique_id=123742246]
+position = Vector2(792, 797)
+texture = ExtResource("3_4enm2")
+centered = false
+flip_h = true
+
+[node name="Sprite2D4" type="Sprite2D" parent="BelakangGudang/Peta/Aset/DindingDanJalurKeluar" unique_id=914986450]
+position = Vector2(1584, 797)
+texture = ExtResource("3_4enm2")
+centered = false
+
+[node name="Sprite2D5" type="Sprite2D" parent="BelakangGudang/Peta/Aset/DindingDanJalurKeluar" unique_id=1204661959]
+position = Vector2(2376, 797)
+texture = ExtResource("3_4enm2")
+centered = false
+flip_h = true
+
+[node name="Sprite2D6" type="Sprite2D" parent="BelakangGudang/Peta/Aset/DindingDanJalurKeluar" unique_id=288378486]
+position = Vector2(3168, 797)
+texture = ExtResource("3_4enm2")
+centered = false
+
+[node name="Sprite2D7" type="Sprite2D" parent="BelakangGudang/Peta/Aset/DindingDanJalurKeluar" unique_id=591792971]
+position = Vector2(3960, 797)
+texture = ExtResource("3_4enm2")
+centered = false
+flip_h = true
+
+[node name="Sprite2D8" type="Sprite2D" parent="BelakangGudang/Peta/Aset/DindingDanJalurKeluar" unique_id=1594933555]
+position = Vector2(4752, 797)
+texture = ExtResource("3_4enm2")
+centered = false
+
+[node name="Sprite2D9" type="Sprite2D" parent="BelakangGudang/Peta/Aset/DindingDanJalurKeluar" unique_id=1011468413]
+position = Vector2(5544, 797)
+texture = ExtResource("3_4enm2")
+centered = false
+flip_h = true
+
+[node name="Sprite2D10" type="Sprite2D" parent="BelakangGudang/Peta/Aset/DindingDanJalurKeluar" unique_id=628383736]
+position = Vector2(6336, 797)
+texture = ExtResource("3_4enm2")
+centered = false
+
+[node name="Polygon2D" type="Polygon2D" parent="BelakangGudang/Peta/Aset/DindingDanJalurKeluar" unique_id=1984974208]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(548, 694, 812, 694, 812, 709, 548, 709)
+
+[node name="Polygon2D2" type="Polygon2D" parent="BelakangGudang/Peta/Aset/DindingDanJalurKeluar" unique_id=1019468085]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(548, 697, 812, 697, 812, 704, 548, 704)
+
+[node name="Polygon2D3" type="Polygon2D" parent="BelakangGudang/Peta/Aset/DindingDanJalurKeluar" unique_id=817948368]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(548, 748, 812, 748, 812, 761, 548, 761)
+
+[node name="Polygon2D4" type="Polygon2D" parent="BelakangGudang/Peta/Aset/DindingDanJalurKeluar" unique_id=600196734]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(548, 751, 812, 751, 812, 757, 548, 757)
+
+[node name="Polygon2D5" type="Polygon2D" parent="BelakangGudang/Peta/Aset/DindingDanJalurKeluar" unique_id=1882303184]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(548, 665, 569, 665, 569, 797, 548, 797)
+
+[node name="Polygon2D6" type="Polygon2D" parent="BelakangGudang/Peta/Aset/DindingDanJalurKeluar" unique_id=451361932]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(553, 670, 564, 670, 564, 792, 553, 792)
+
+[node name="Polygon2D7" type="Polygon2D" parent="BelakangGudang/Peta/Aset/DindingDanJalurKeluar" unique_id=1594272409]
+color = Color(0.72156864, 0.5254902, 0.3764706, 1)
+polygon = PackedVector2Array(553, 670, 564, 670, 564, 677, 553, 677)
+
+[node name="Polygon2D8" type="Polygon2D" parent="BelakangGudang/Peta/Aset/DindingDanJalurKeluar" unique_id=1498942251]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(808, 694, 1072, 694, 1072, 709, 808, 709)
+
+[node name="Polygon2D9" type="Polygon2D" parent="BelakangGudang/Peta/Aset/DindingDanJalurKeluar" unique_id=1669959586]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(808, 697, 1072, 697, 1072, 704, 808, 704)
+
+[node name="Polygon2D10" type="Polygon2D" parent="BelakangGudang/Peta/Aset/DindingDanJalurKeluar" unique_id=615206163]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(808, 748, 1072, 748, 1072, 761, 808, 761)
+
+[node name="Polygon2D11" type="Polygon2D" parent="BelakangGudang/Peta/Aset/DindingDanJalurKeluar" unique_id=428792770]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(808, 751, 1072, 751, 1072, 757, 808, 757)
+
+[node name="Polygon2D12" type="Polygon2D" parent="BelakangGudang/Peta/Aset/DindingDanJalurKeluar" unique_id=850772472]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(808, 665, 829, 665, 829, 797, 808, 797)
+
+[node name="Polygon2D13" type="Polygon2D" parent="BelakangGudang/Peta/Aset/DindingDanJalurKeluar" unique_id=925035405]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(813, 670, 824, 670, 824, 792, 813, 792)
+
+[node name="Polygon2D14" type="Polygon2D" parent="BelakangGudang/Peta/Aset/DindingDanJalurKeluar" unique_id=204971679]
+color = Color(0.72156864, 0.5254902, 0.3764706, 1)
+polygon = PackedVector2Array(813, 670, 824, 670, 824, 677, 813, 677)
+
+[node name="Polygon2D15" type="Polygon2D" parent="BelakangGudang/Peta/Aset/DindingDanJalurKeluar" unique_id=949238309]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(1068, 694, 1332, 694, 1332, 709, 1068, 709)
+
+[node name="Polygon2D16" type="Polygon2D" parent="BelakangGudang/Peta/Aset/DindingDanJalurKeluar" unique_id=1006872424]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(1068, 697, 1332, 697, 1332, 704, 1068, 704)
+
+[node name="Polygon2D17" type="Polygon2D" parent="BelakangGudang/Peta/Aset/DindingDanJalurKeluar" unique_id=1516709627]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(1068, 748, 1332, 748, 1332, 761, 1068, 761)
+
+[node name="Polygon2D18" type="Polygon2D" parent="BelakangGudang/Peta/Aset/DindingDanJalurKeluar" unique_id=814651221]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(1068, 751, 1332, 751, 1332, 757, 1068, 757)
+
+[node name="Polygon2D19" type="Polygon2D" parent="BelakangGudang/Peta/Aset/DindingDanJalurKeluar" unique_id=635257790]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(1068, 665, 1089, 665, 1089, 797, 1068, 797)
+
+[node name="Polygon2D20" type="Polygon2D" parent="BelakangGudang/Peta/Aset/DindingDanJalurKeluar" unique_id=525547966]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(1073, 670, 1084, 670, 1084, 792, 1073, 792)
+
+[node name="Polygon2D21" type="Polygon2D" parent="BelakangGudang/Peta/Aset/DindingDanJalurKeluar" unique_id=1963235013]
+color = Color(0.72156864, 0.5254902, 0.3764706, 1)
+polygon = PackedVector2Array(1073, 670, 1084, 670, 1084, 677, 1073, 677)
+
+[node name="Polygon2D22" type="Polygon2D" parent="BelakangGudang/Peta/Aset/DindingDanJalurKeluar" unique_id=1492091250]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(1328, 694, 1592, 694, 1592, 709, 1328, 709)
+
+[node name="Polygon2D23" type="Polygon2D" parent="BelakangGudang/Peta/Aset/DindingDanJalurKeluar" unique_id=340429530]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(1328, 697, 1592, 697, 1592, 704, 1328, 704)
+
+[node name="Polygon2D24" type="Polygon2D" parent="BelakangGudang/Peta/Aset/DindingDanJalurKeluar" unique_id=491022027]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(1328, 748, 1592, 748, 1592, 761, 1328, 761)
+
+[node name="Polygon2D25" type="Polygon2D" parent="BelakangGudang/Peta/Aset/DindingDanJalurKeluar" unique_id=890203423]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(1328, 751, 1592, 751, 1592, 757, 1328, 757)
+
+[node name="Polygon2D26" type="Polygon2D" parent="BelakangGudang/Peta/Aset/DindingDanJalurKeluar" unique_id=448433977]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(1328, 665, 1349, 665, 1349, 797, 1328, 797)
+
+[node name="Polygon2D27" type="Polygon2D" parent="BelakangGudang/Peta/Aset/DindingDanJalurKeluar" unique_id=828402815]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(1333, 670, 1344, 670, 1344, 792, 1333, 792)
+
+[node name="Polygon2D28" type="Polygon2D" parent="BelakangGudang/Peta/Aset/DindingDanJalurKeluar" unique_id=1326107861]
+color = Color(0.72156864, 0.5254902, 0.3764706, 1)
+polygon = PackedVector2Array(1333, 670, 1344, 670, 1344, 677, 1333, 677)
+
+[node name="Polygon2D29" type="Polygon2D" parent="BelakangGudang/Peta/Aset/DindingDanJalurKeluar" unique_id=1928727999]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(1588, 694, 1852, 694, 1852, 709, 1588, 709)
+
+[node name="Polygon2D30" type="Polygon2D" parent="BelakangGudang/Peta/Aset/DindingDanJalurKeluar" unique_id=579442416]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(1588, 697, 1852, 697, 1852, 704, 1588, 704)
+
+[node name="Polygon2D31" type="Polygon2D" parent="BelakangGudang/Peta/Aset/DindingDanJalurKeluar" unique_id=1866906406]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(1588, 748, 1852, 748, 1852, 761, 1588, 761)
+
+[node name="Polygon2D32" type="Polygon2D" parent="BelakangGudang/Peta/Aset/DindingDanJalurKeluar" unique_id=1603542029]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(1588, 751, 1852, 751, 1852, 757, 1588, 757)
+
+[node name="Polygon2D33" type="Polygon2D" parent="BelakangGudang/Peta/Aset/DindingDanJalurKeluar" unique_id=1836715899]
+color = Color(0.22352941, 0.16862746, 0.15686275, 1)
+polygon = PackedVector2Array(1588, 665, 1609, 665, 1609, 797, 1588, 797)
+
+[node name="Polygon2D34" type="Polygon2D" parent="BelakangGudang/Peta/Aset/DindingDanJalurKeluar" unique_id=1686095757]
+color = Color(0.57254905, 0.40392157, 0.30588236, 1)
+polygon = PackedVector2Array(1593, 670, 1604, 670, 1604, 792, 1593, 792)
+
+[node name="Polygon2D35" type="Polygon2D" parent="BelakangGudang/Peta/Aset/DindingDanJalurKeluar" unique_id=1611413643]
+color = Color(0.72156864, 0.5254902, 0.3764706, 1)
+polygon = PackedVector2Array(1593, 670, 1604, 670, 1604, 677, 1593, 677)
+
+[node name="PintuBelakangGudang" type="Polygon2D" parent="BelakangGudang/Peta/Aset/DindingDanJalurKeluar" unique_id=503059008]
+position = Vector2(0, 18)
+texture = ExtResource("10_kd6k5")
+polygon = PackedVector2Array(0, 345, 12, 335, 17, 320, 24, 295, 38, 290, 46, 283, 97, 283, 97, 267, 109, 267, 114, 247, 125, 247, 135, 225, 174, 225, 176, 243, 192, 243, 192, 255, 212, 255, 212, 266, 256, 266, 256, 258, 281, 258, 281, 270, 292, 270, 292, 281, 318, 281, 318, 289, 364, 289, 364, 282, 392, 282, 392, 270, 405, 270, 405, 257, 468, 257, 468, 269, 481, 269, 481, 281, 505, 281, 505, 288, 517, 288, 517, 296, 527, 296, 527, 310, 536, 310, 543, 317, 572, 317, 572, 333, 587, 333, 587, 344, 611, 344, 611, 358, 626, 358, 626, 398, 612, 398, 612, 403, 572, 403, 572, 429, 558, 429, 558, 755, 566, 755, 566, 821, 0, 821)
+uv = PackedVector2Array(0, 345, 12, 335, 17, 320, 24, 295, 38, 290, 46, 283, 97, 283, 97, 267, 109, 267, 114, 247, 125, 247, 135, 225, 174, 225, 176, 243, 192, 243, 192, 255, 212, 255, 212, 266, 256, 266, 256, 258, 281, 258, 281, 270, 292, 270, 292, 281, 318, 281, 318, 289, 364, 289, 364, 282, 392, 282, 392, 270, 405, 270, 405, 257, 468, 257, 468, 269, 481, 269, 481, 281, 505, 281, 505, 288, 517, 288, 517, 296, 527, 296, 527, 310, 536, 310, 543, 317, 572, 317, 572, 333, 587, 333, 587, 344, 611, 344, 611, 358, 626, 358, 626, 398, 612, 398, 612, 403, 572, 403, 572, 429, 558, 429, 558, 755, 566, 755, 566, 821, 0, 821)
+
+[node name="KarakterDanPersembunyian" type="Node2D" parent="BelakangGudang/Peta/Aset" unique_id=79275177]
+
+[node name="Saka" type="Node2D" parent="BelakangGudang/Peta/Aset/KarakterDanPersembunyian" unique_id=743718645]
+z_index = 10
+position = Vector2(341, 839)
+
+[node name="Polygon2D" type="Polygon2D" parent="BelakangGudang/Peta/Aset/KarakterDanPersembunyian/Saka" unique_id=1604793445]
+color = Color(0.06, 0.1, 0.1, 0.24)
+polygon = PackedVector2Array(-35, 2, -23, -3, 24, -3, 38, 2, 25, 8, -24, 8)
+
+[node name="Sprite" type="Sprite2D" parent="BelakangGudang/Peta/Aset/KarakterDanPersembunyian/Saka" unique_id=1155483765]
+material = SubResource("ShaderMaterial_2kulp")
+scale = Vector2(0.46685916, 0.46685916)
+texture = SubResource("IdleRight0")
+offset = Vector2(0, -344)

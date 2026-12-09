@@ -1,0 +1,165 @@
+[gd_scene format=3]
+
+[ext_resource type="FontFile" path="res://assets/fonts/pixelify.ttf" id="1_font"]
+[ext_resource type="Texture2D" path="res://assets/act1/scene5/aula_gema.png" id="2_aula"]
+[ext_resource type="Texture2D" path="res://assets/act1/scene5/lantai_batu_aula.png" id="3_floor"]
+[ext_resource type="Texture2D" path="res://assets/act1/scene5/ukiran_gema.png" id="4_glyphs"]
+[ext_resource type="Texture2D" path="res://assets/act1/scene5/relief_sederhana.png" id="5_relief"]
+[ext_resource type="Texture2D" path="res://assets/act1/scene5/obor_sederhana.png" id="6_torch"]
+[ext_resource type="Texture2D" path="res://assets/act1/scene5/vas_sederhana.png" id="7_vase"]
+[ext_resource type="Texture2D" path="res://assets/act1/scene5/tangga_batu_padat.png" id="8_stairs"]
+[ext_resource type="Texture2D" path="res://assets/act1/scene5/ruang_altar_tinggi.png" id="9_altar_room"]
+[ext_resource type="Texture2D" path="res://assets/act1/scene5/altar_sederhana.png" id="10_altar"]
+[ext_resource type="Texture2D" path="res://assets/act1/scene5/keris_sederhana.png" id="11_keris"]
+[ext_resource type="Texture2D" path="res://assets/act1/scene5/bayangan_utusan.png" id="12_monster"]
+[ext_resource type="Texture2D" path="res://assets/characters/saka/jarik/idle_right.png" id="13_saka"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_paving"]
+atlas = ExtResource("3_floor")
+region = Rect2(0, 274, 2172, 174)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_glyph0"]
+atlas = ExtResource("4_glyphs")
+region = Rect2(262, 78, 217, 584)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_glyph1"]
+atlas = ExtResource("4_glyphs")
+region = Rect2(849, 252, 474, 274)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_glyph2"]
+atlas = ExtResource("4_glyphs")
+region = Rect2(1537, 246, 547, 269)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_saka"]
+atlas = ExtResource("13_saka")
+region = Rect2(0, 0, 512, 720)
+filter_clip = true
+
+[node name="RuangAltar" type="Node2D"]
+texture_filter = 1
+
+[node name="Altar" type="Node2D" parent="."]
+position = Vector2(0, 145)
+
+[node name="Judul" type="Label" parent="Altar"]
+z_index = 250
+offset_left = 48.0
+offset_top = -108.0
+offset_right = 1500.0
+offset_bottom = -20.0
+theme_override_colors/font_color = Color(0.917647, 0.862745, 0.733333, 1)
+theme_override_fonts/font = ExtResource("1_font")
+theme_override_font_sizes/font_size = 68
+text = "Aula Gema  ·  Tangga Batu  ·  Ruang Altar & Keris"
+
+[node name="AulaGema" type="Control" parent="Altar"]
+clip_contents = true
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1671.0
+offset_bottom = 941.0
+mouse_filter = 2
+
+[node name="Wall" type="Sprite2D" parent="Altar/AulaGema"]
+texture = ExtResource("2_aula")
+centered = false
+
+[node name="Paving" type="Sprite2D" parent="Altar/AulaGema"]
+position = Vector2(0, 774)
+scale = Vector2(0.2564, 0.3218)
+texture = SubResource("AtlasTexture_paving")
+centered = false
+
+[node name="Relief" type="Sprite2D" parent="Altar/AulaGema"]
+position = Vector2(480, 420)
+scale = Vector2(4, 4)
+texture = ExtResource("5_relief")
+
+[node name="Torch" type="Sprite2D" parent="Altar/AulaGema"]
+position = Vector2(274, 430)
+scale = Vector2(4, 4)
+texture = ExtResource("6_torch")
+
+[node name="Vase" type="Sprite2D" parent="Altar/AulaGema"]
+position = Vector2(680, 710)
+scale = Vector2(4, 4)
+texture = ExtResource("7_vase")
+
+[node name="Glyph0" type="Sprite2D" parent="Altar/AulaGema"]
+position = Vector2(582, 650)
+scale = Vector2(0.14, 0.14)
+texture = SubResource("AtlasTexture_glyph0")
+
+[node name="Glyph1" type="Sprite2D" parent="Altar/AulaGema"]
+position = Vector2(888, 650)
+scale = Vector2(0.14, 0.14)
+texture = SubResource("AtlasTexture_glyph1")
+
+[node name="Glyph2" type="Sprite2D" parent="Altar/AulaGema"]
+position = Vector2(1068, 650)
+scale = Vector2(0.14, 0.14)
+texture = SubResource("AtlasTexture_glyph2")
+
+[node name="TanggaBatu" type="Control" parent="Altar"]
+clip_contents = true
+layout_mode = 3
+anchors_preset = 0
+offset_left = 1800.0
+offset_right = 3472.0
+offset_bottom = 941.0
+mouse_filter = 2
+
+[node name="Background" type="ColorRect" parent="Altar/TanggaBatu"]
+layout_mode = 0
+offset_right = 1672.0
+offset_bottom = 941.0
+color = Color(0.098039, 0.239216, 0.301961, 1)
+
+[node name="Stairs" type="Sprite2D" parent="Altar/TanggaBatu"]
+position = Vector2(240, 220)
+scale = Vector2(1.15, 1.15)
+texture = ExtResource("8_stairs")
+centered = false
+
+[node name="RuangAltarTinggi" type="Control" parent="Altar"]
+clip_contents = true
+layout_mode = 3
+anchors_preset = 0
+offset_left = 3600.0
+offset_right = 5272.0
+offset_bottom = 941.0
+mouse_filter = 2
+
+[node name="Room" type="Sprite2D" parent="Altar/RuangAltarTinggi"]
+texture = ExtResource("9_altar_room")
+centered = false
+
+[node name="MonsterLeft" type="Sprite2D" parent="Altar/RuangAltarTinggi"]
+position = Vector2(490, 690)
+scale = Vector2(0.28, 0.28)
+texture = ExtResource("12_monster")
+
+[node name="MonsterRight" type="Sprite2D" parent="Altar/RuangAltarTinggi"]
+position = Vector2(1180, 690)
+scale = Vector2(0.28, 0.28)
+texture = ExtResource("12_monster")
+flip_h = true
+
+[node name="Altar" type="Sprite2D" parent="Altar/RuangAltarTinggi"]
+position = Vector2(836, 712)
+scale = Vector2(4, 4)
+texture = ExtResource("10_altar")
+
+[node name="Keris" type="Sprite2D" parent="Altar/RuangAltarTinggi"]
+position = Vector2(836, 616)
+scale = Vector2(3, 3)
+texture = ExtResource("11_keris")
+
+[node name="SakaJarik" type="Sprite2D" parent="Altar/RuangAltarTinggi"]
+position = Vector2(690, 668)
+scale = Vector2(0.394, 0.394)
+texture = SubResource("AtlasTexture_saka")

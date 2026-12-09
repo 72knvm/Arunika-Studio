@@ -1,0 +1,305 @@
+[gd_scene format=3]
+
+[ext_resource type="FontFile" path="res://assets/fonts/pixelify.ttf" id="1_qm4fi"]
+[ext_resource type="Texture2D" path="res://assets/world/ruins/sky.png" id="2_j26bw"]
+[ext_resource type="Texture2D" path="res://assets/world/ruins/city.tres" id="3_s21tp"]
+[ext_resource type="Texture2D" path="res://assets/world/room/aftermath.png" id="4_1hd4f"]
+[ext_resource type="Shader" path="res://assets/shaders/cutout.gdshader" id="5_yvcr7"]
+[ext_resource type="Texture2D" path="res://assets/characters/saka/idle_left.png" id="6_tow5k"]
+[ext_resource type="Theme" path="res://assets/themes/pixelify.tres" id="8_sn6ml"]
+[ext_resource type="Texture2D" path="res://assets/items/belt.png" id="9_wccje"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_qm4fi"]
+shader = ExtResource("5_yvcr7")
+shader_parameter/alpha_threshold = null
+
+[sub_resource type="AtlasTexture" id="IdleLeft1"]
+atlas = ExtResource("6_tow5k")
+region = Rect2(154, 33, 223, 689)
+filter_clip = true
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7djtv"]
+content_margin_left = 28.0
+content_margin_top = 24.0
+content_margin_right = 28.0
+content_margin_bottom = 24.0
+bg_color = Color(0.025, 0.095, 0.13, 0.74)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.36, 0.64, 0.7, 0.8)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_cfx05"]
+content_margin_left = 16.0
+content_margin_top = 10.0
+content_margin_right = 16.0
+content_margin_bottom = 10.0
+bg_color = Color(0.34, 0.51, 0.56, 0.18)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.45, 0.73, 0.79, 0.35)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7rx83"]
+atlas = ExtResource("9_wccje")
+region = Rect2(17, 35, 222, 59)
+filter_clip = true
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8r8mb"]
+content_margin_left = 16.0
+content_margin_top = 10.0
+content_margin_right = 16.0
+content_margin_bottom = 10.0
+bg_color = Color(0.08, 0.24, 0.3, 0.88)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.3764706, 0.58431375, 0.627451, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_af44b"]
+content_margin_left = 16.0
+content_margin_top = 10.0
+content_margin_right = 16.0
+content_margin_bottom = 10.0
+bg_color = Color(0.0627451, 0.16862746, 0.20392157, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.827451, 0.92156863, 0.9372549, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_txwwt"]
+content_margin_left = 16.0
+content_margin_top = 10.0
+content_margin_right = 16.0
+content_margin_bottom = 10.0
+bg_color = Color(0.14117648, 0.3137255, 0.36078432, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.654902, 0.8666667, 0.8980392, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wfcai"]
+content_margin_left = 16.0
+content_margin_top = 10.0
+content_margin_right = 16.0
+content_margin_bottom = 10.0
+bg_color = Color(1, 1, 1, 0)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.8392157, 0.92941177, 0.9411765, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ek6c3"]
+content_margin_left = 16.0
+content_margin_top = 10.0
+content_margin_right = 16.0
+content_margin_bottom = 10.0
+bg_color = Color(0.08, 0.24, 0.3, 0.88)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.3764706, 0.58431375, 0.627451, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_b30hj"]
+content_margin_left = 16.0
+content_margin_top = 10.0
+content_margin_right = 16.0
+content_margin_bottom = 10.0
+bg_color = Color(0.0627451, 0.16862746, 0.20392157, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.827451, 0.92156863, 0.9372549, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ef75x"]
+content_margin_left = 16.0
+content_margin_top = 10.0
+content_margin_right = 16.0
+content_margin_bottom = 10.0
+bg_color = Color(0.14117648, 0.3137255, 0.36078432, 1)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.654902, 0.8666667, 0.8980392, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2u5on"]
+content_margin_left = 16.0
+content_margin_top = 10.0
+content_margin_right = 16.0
+content_margin_bottom = 10.0
+bg_color = Color(1, 1, 1, 0)
+border_width_left = 1
+border_width_top = 1
+border_width_right = 1
+border_width_bottom = 1
+border_color = Color(0.8392157, 0.92941177, 0.9411765, 1)
+
+[node name="Brankas" type="Node2D" unique_id=562422718]
+texture_filter = 1
+
+[node name="Judul" type="Label" parent="." unique_id=1874328893]
+z_index = 250
+offset_left = 48.0
+offset_top = -108.0
+offset_right = 48.0
+offset_bottom = -108.0
+theme_override_colors/font_color = Color(0.91764706, 0.8627451, 0.73333335, 1)
+theme_override_fonts/font = ExtResource("1_qm4fi")
+theme_override_font_sizes/font_size = 68
+text = "7 · Brankas dan Chronos-Belt"
+
+[node name="Peta" type="Control" parent="." unique_id=1799748791]
+clip_contents = true
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1672.0
+offset_bottom = 941.0
+mouse_filter = 2
+
+[node name="Aset" type="Node2D" parent="Peta" unique_id=230094967]
+
+[node name="WindowClip" type="Control" parent="Peta/Aset" unique_id=1643828058]
+clip_contents = true
+layout_mode = 3
+anchors_preset = 0
+offset_left = 239.0
+offset_top = 254.0
+offset_right = 944.0
+offset_bottom = 503.0
+mouse_filter = 2
+
+[node name="Sky" type="Sprite2D" parent="Peta/Aset/WindowClip" unique_id=132140330]
+position = Vector2(-195, -254)
+texture = ExtResource("2_j26bw")
+centered = false
+
+[node name="City" type="Sprite2D" parent="Peta/Aset/WindowClip" unique_id=1044850156]
+position = Vector2(-239, -254)
+texture = ExtResource("3_s21tp")
+centered = false
+
+[node name="RoomShell" type="Sprite2D" parent="Peta/Aset" unique_id=2095104479]
+texture = ExtResource("4_1hd4f")
+centered = false
+
+[node name="SakaPreview" type="Node2D" parent="Peta/Aset" unique_id=1953405536]
+z_index = 2
+position = Vector2(1320, 760)
+
+[node name="Sprite" type="Sprite2D" parent="Peta/Aset/SakaPreview" unique_id=1476944155]
+material = SubResource("ShaderMaterial_qm4fi")
+scale = Vector2(0.54992765, 0.54992765)
+texture = SubResource("IdleLeft1")
+offset = Vector2(0, -344.5)
+
+[node name="Antarmuka" type="Node2D" parent="Peta/Aset" unique_id=1903458700]
+z_index = 100
+
+[node name="SafePanel" type="Control" parent="Peta/Aset/Antarmuka" unique_id=1688971542]
+texture_filter = 1
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1672.0
+offset_bottom = 941.0
+theme = ExtResource("8_sn6ml")
+
+[node name="_ColorRect_238" type="ColorRect" parent="Peta/Aset/Antarmuka/SafePanel" unique_id=833972200]
+layout_mode = 0
+anchor_right = 1.0
+anchor_bottom = 1.0
+color = Color(0.02, 0.055, 0.075, 0.08)
+
+[node name="_PanelContainer_239" type="PanelContainer" parent="Peta/Aset/Antarmuka/SafePanel" unique_id=796620841]
+custom_minimum_size = Vector2(900, 0)
+layout_mode = 0
+offset_left = 100.0
+offset_top = 212.0
+offset_right = 1000.0
+offset_bottom = 729.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_7djtv")
+
+[node name="_VBoxContainer_240" type="VBoxContainer" parent="Peta/Aset/Antarmuka/SafePanel/_PanelContainer_239" unique_id=1478849482]
+layout_mode = 2
+theme_override_constants/separation = 14
+
+[node name="_Label_241" type="Label" parent="Peta/Aset/Antarmuka/SafePanel/_PanelContainer_239/_VBoxContainer_240" unique_id=1048742494]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.8392157, 0.92941177, 0.9411765, 1)
+theme_override_font_sizes/font_size = 34
+text = "Sabuk Kakek"
+autowrap_mode = 3
+
+[node name="_PanelContainer_242" type="PanelContainer" parent="Peta/Aset/Antarmuka/SafePanel/_PanelContainer_239/_VBoxContainer_240" unique_id=1860953002]
+custom_minimum_size = Vector2(0, 220)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_cfx05")
+
+[node name="_TextureRect_243" type="TextureRect" parent="Peta/Aset/Antarmuka/SafePanel/_PanelContainer_239/_VBoxContainer_240/_PanelContainer_242" unique_id=1698096691]
+custom_minimum_size = Vector2(0, 196)
+layout_mode = 2
+mouse_filter = 2
+texture = SubResource("AtlasTexture_7rx83")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="_Label_244" type="Label" parent="Peta/Aset/Antarmuka/SafePanel/_PanelContainer_239/_VBoxContainer_240" unique_id=1906593755]
+layout_mode = 2
+theme_override_font_sizes/font_size = 28
+text = "Saka: Ini dia... prototipe yang ada di catatan Kakek."
+autowrap_mode = 3
+
+[node name="_Label_245" type="Label" parent="Peta/Aset/Antarmuka/SafePanel/_PanelContainer_239/_VBoxContainer_240" unique_id=1402331015]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.62352943, 0.7529412, 0.77254903, 1)
+theme_override_font_sizes/font_size = 25
+text = "Dudukan konektornya sesuai dengan modul yang Saka kerjakan semalam."
+autowrap_mode = 3
+
+[node name="_HBoxContainer_246" type="HBoxContainer" parent="Peta/Aset/Antarmuka/SafePanel/_PanelContainer_239/_VBoxContainer_240" unique_id=1499265453]
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="_Button_247" type="Button" parent="Peta/Aset/Antarmuka/SafePanel/_PanelContainer_239/_VBoxContainer_240/_HBoxContainer_246" unique_id=100631193]
+custom_minimum_size = Vector2(240, 54)
+layout_mode = 2
+size_flags_horizontal = 0
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0.8392157, 0.92941177, 0.9411765, 1)
+theme_override_colors/font_pressed_color = Color(0.8392157, 0.92941177, 0.9411765, 1)
+theme_override_colors/font_hover_color = Color(0.8392157, 0.92941177, 0.9411765, 1)
+theme_override_font_sizes/font_size = 26
+theme_override_styles/normal = SubResource("StyleBoxFlat_8r8mb")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_af44b")
+theme_override_styles/hover = SubResource("StyleBoxFlat_txwwt")
+theme_override_styles/focus = SubResource("StyleBoxFlat_wfcai")
+text = "Pakai sabuk"
+
+[node name="_Button_248" type="Button" parent="Peta/Aset/Antarmuka/SafePanel/_PanelContainer_239/_VBoxContainer_240/_HBoxContainer_246" unique_id=727008176]
+custom_minimum_size = Vector2(150, 54)
+layout_mode = 2
+size_flags_horizontal = 0
+mouse_default_cursor_shape = 2
+theme_override_colors/font_color = Color(0.8392157, 0.92941177, 0.9411765, 1)
+theme_override_colors/font_pressed_color = Color(0.8392157, 0.92941177, 0.9411765, 1)
+theme_override_colors/font_hover_color = Color(0.8392157, 0.92941177, 0.9411765, 1)
+theme_override_font_sizes/font_size = 26
+theme_override_styles/normal = SubResource("StyleBoxFlat_ek6c3")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_b30hj")
+theme_override_styles/hover = SubResource("StyleBoxFlat_ef75x")
+theme_override_styles/focus = SubResource("StyleBoxFlat_2u5on")
+text = "Nanti"
+
+[node name="_Label_249" type="Label" parent="Peta/Aset/Antarmuka/SafePanel/_PanelContainer_239/_VBoxContainer_240" unique_id=1321321608]
+visible = false
+layout_mode = 2
+theme_override_font_sizes/font_size = 22
+autowrap_mode = 3

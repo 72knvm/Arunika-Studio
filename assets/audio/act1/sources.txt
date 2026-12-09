@@ -1,0 +1,31 @@
+KALA - Sumber efek suara Act 1
+
+Rekaman berikut berlisensi CC0 1.0 Universal.
+https://creativecommons.org/publicdomain/zero/1.0/
+
+forest_birds.ogg - 2023_nature_birds01 oleh DrBrinkki
+https://freesound.org/people/DrBrinkki/sounds/713950/
+Cuplikan rekaman burung dan angin untuk ambience Bakau. Kedua ujung disambung dengan crossfade.
+
+heartbeat.ogg - Heartbeats 61.wav oleh patobottos, berdasarkan detak jantung Woodingp (116642)
+https://freesound.org/people/patobottos/sounds/369017/
+Detak dipercepat, disaring, dan dipotong untuk loop ketika Saka bersembunyi.
+
+torch.ogg - Fire Crackle and Flames 002 oleh TheWoodlandNomad
+https://freesound.org/people/TheWoodlandNomad/sounds/363092/
+Cuplikan rekaman api untuk suara obor di ruang altar. Kedua ujung disambung dengan crossfade.
+
+monster_growl.ogg - Deep Monster Growl oleh uagadugu
+https://freesound.org/people/uagadugu/sounds/222523/
+Rekaman vokal berlapis yang diturunkan nadanya oleh pembuatnya dan disaring untuk Utusan.
+
+footstep_1.ogg, footstep_2.ogg, footstep_3.ogg - concrete_11a_sneakers_walk.wav oleh sturmankin
+https://freesound.org/people/sturmankin/sounds/272259/
+Tiga pijakan dari rekaman yang juga dipakai di Prolog. Dinamika dan volume disetel ulang untuk Act 1.
+
+keris_percussion.ogg - Cinematic percussion loop oleh Marwan Antonios
+https://opengameart.org/content/cinematic-percussion-loop
+Perkusi sinematik bergaya taiko untuk adegan mencabut keris di ruang altar. Dikonversi dari WAV asli ke Ogg Vorbis.
+
+Efek dari Freesound diproses dari pratinjau publik menjadi Ogg Vorbis.
+Petir jauh dan angin memakai rekaman yang tercatat di ../prolog/sources.txt.

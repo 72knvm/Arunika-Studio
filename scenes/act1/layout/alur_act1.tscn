@@ -1,0 +1,24 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/act1/layout/wanua.tscn" id="1_wanua"]
+[ext_resource type="PackedScene" path="res://scenes/act1/layout/mangrove.tscn" id="2_mangrove"]
+[ext_resource type="PackedScene" path="res://scenes/act1/layout/warehouse.tscn" id="3_warehouse"]
+[ext_resource type="PackedScene" path="res://scenes/act1/layout/foothill.tscn" id="4_foothill"]
+[ext_resource type="PackedScene" path="res://scenes/act1/layout/altar.tscn" id="5_altar"]
+
+[node name="AsetAct1" type="Node2D"]
+texture_filter = 1
+
+[node name="Scene1Wanua" parent="." instance=ExtResource("1_wanua")]
+
+[node name="Scene2Mangrove" parent="." instance=ExtResource("2_mangrove")]
+position = Vector2(0, 1180)
+
+[node name="Scene3Gudang" parent="." instance=ExtResource("3_warehouse")]
+position = Vector2(0, 2360)
+
+[node name="Scene4KakiBukit" parent="." instance=ExtResource("4_foothill")]
+position = Vector2(0, 3540)
+
+[node name="Scene5Altar" parent="." instance=ExtResource("5_altar")]
+position = Vector2(0, 4720)

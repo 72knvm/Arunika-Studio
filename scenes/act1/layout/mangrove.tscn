@@ -1,0 +1,372 @@
+[gd_scene format=3]
+
+[ext_resource type="FontFile" path="res://assets/fonts/pixelify.ttf" id="1_1gaem"]
+[ext_resource type="Texture2D" path="res://assets/act1/mangrove/backdrop.png" id="2_sf1gk"]
+[ext_resource type="Texture2D" path="res://assets/act1/mangrove/ground_mud.png" id="3_exc10"]
+[ext_resource type="Texture2D" path="res://assets/act1/mangrove/gerbang/gate.png" id="4_7drm8"]
+[ext_resource type="Texture2D" path="res://assets/act1/mangrove/gerbang/fence.png" id="5_2oynq"]
+[ext_resource type="Shader" path="res://assets/shaders/cutout.gdshader" id="6_adhf6"]
+[ext_resource type="Texture2D" path="res://assets/characters/saka/jarik/idle_right.png" id="7_md6vl"]
+[ext_resource type="Texture2D" path="res://assets/act1/mangrove/foreground.png" id="8_yb37q"]
+[ext_resource type="Texture2D" path="res://assets/act1/astanapura/backdrop.png" id="9_tx0qp"]
+[ext_resource type="Texture2D" path="res://assets/act1/astanapura/ground.png" id="10_50coi"]
+[ext_resource type="Texture2D" path="res://assets/act1/astanapura/pipa.png" id="11_datag"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_1gaem"]
+shader = ExtResource("6_adhf6")
+shader_parameter/alpha_threshold = null
+
+[sub_resource type="AtlasTexture" id="IdleRight0"]
+atlas = ExtResource("7_md6vl")
+region = Rect2(0, 0, 512, 720)
+filter_clip = true
+
+[node name="HutanBakauDanAstanapura" type="Node2D" unique_id=370153304]
+texture_filter = 1
+
+[node name="HutanBakau" type="Node2D" parent="." unique_id=142280193]
+position = Vector2(0, 145)
+
+[node name="Judul" type="Label" parent="HutanBakau" unique_id=100465567]
+z_index = 250
+offset_left = 48.0
+offset_top = -108.0
+offset_right = 48.0
+offset_bottom = -108.0
+theme_override_colors/font_color = Color(0.91764706, 0.8627451, 0.73333335, 1)
+theme_override_fonts/font = ExtResource("1_1gaem")
+theme_override_font_sizes/font_size = 68
+text = "682 M · Hutan bakau dan gerbang kayu"
+
+[node name="Peta" type="Control" parent="HutanBakau" unique_id=838226697]
+clip_contents = true
+layout_mode = 3
+anchors_preset = 0
+offset_right = 7600.0
+offset_bottom = 941.0
+mouse_filter = 2
+
+[node name="Aset" type="Node2D" parent="HutanBakau/Peta" unique_id=1958629328]
+
+[node name="DistantMangroves" type="Node2D" parent="HutanBakau/Peta/Aset" unique_id=271823510]
+
+[node name="Sprite2D" type="Sprite2D" parent="HutanBakau/Peta/Aset/DistantMangroves" unique_id=1026883793]
+position = Vector2(0, -318.8)
+scale = Vector2(1.4, 1.4)
+texture = ExtResource("2_sf1gk")
+centered = false
+
+[node name="Sprite2D2" type="Sprite2D" parent="HutanBakau/Peta/Aset/DistantMangroves" unique_id=525313579]
+position = Vector2(2340.8, -318.8)
+scale = Vector2(1.4, 1.4)
+texture = ExtResource("2_sf1gk")
+centered = false
+flip_h = true
+
+[node name="@Sprite2D@142" type="Sprite2D" parent="HutanBakau/Peta/Aset/DistantMangroves" unique_id=1236048960]
+position = Vector2(4681.6, -318.8)
+scale = Vector2(1.4, 1.4)
+texture = ExtResource("2_sf1gk")
+centered = false
+
+[node name="@Sprite2D@143" type="Sprite2D" parent="HutanBakau/Peta/Aset/DistantMangroves" unique_id=1965366253]
+position = Vector2(7022.4, -318.8)
+scale = Vector2(1.4, 1.4)
+texture = ExtResource("2_sf1gk")
+centered = false
+flip_h = true
+
+[node name="PastGroundAndGate" type="Node2D" parent="HutanBakau/Peta/Aset" unique_id=1625123826]
+
+[node name="Polygon2D" type="Polygon2D" parent="HutanBakau/Peta/Aset/PastGroundAndGate" unique_id=2117122948]
+color = Color(0.5921569, 0.4862745, 0.39215687, 1)
+polygon = PackedVector2Array(-1800, 941, 9400, 941, 9400, 1461, -1800, 1461)
+
+[node name="Sprite2D" type="Sprite2D" parent="HutanBakau/Peta/Aset/PastGroundAndGate" unique_id=1517453739]
+position = Vector2(0, 797)
+texture = ExtResource("3_exc10")
+centered = false
+
+[node name="Sprite2D2" type="Sprite2D" parent="HutanBakau/Peta/Aset/PastGroundAndGate" unique_id=1595891949]
+position = Vector2(792, 797)
+texture = ExtResource("3_exc10")
+centered = false
+flip_h = true
+
+[node name="Sprite2D3" type="Sprite2D" parent="HutanBakau/Peta/Aset/PastGroundAndGate" unique_id=1491534940]
+position = Vector2(1584, 797)
+texture = ExtResource("3_exc10")
+centered = false
+
+[node name="Sprite2D4" type="Sprite2D" parent="HutanBakau/Peta/Aset/PastGroundAndGate" unique_id=1737883807]
+position = Vector2(2376, 797)
+texture = ExtResource("3_exc10")
+centered = false
+flip_h = true
+
+[node name="Sprite2D5" type="Sprite2D" parent="HutanBakau/Peta/Aset/PastGroundAndGate" unique_id=1134867241]
+position = Vector2(3168, 797)
+texture = ExtResource("3_exc10")
+centered = false
+
+[node name="Sprite2D6" type="Sprite2D" parent="HutanBakau/Peta/Aset/PastGroundAndGate" unique_id=171395163]
+position = Vector2(3960, 797)
+texture = ExtResource("3_exc10")
+centered = false
+flip_h = true
+
+[node name="Sprite2D7" type="Sprite2D" parent="HutanBakau/Peta/Aset/PastGroundAndGate" unique_id=1714936215]
+position = Vector2(4752, 797)
+texture = ExtResource("3_exc10")
+centered = false
+
+[node name="Sprite2D8" type="Sprite2D" parent="HutanBakau/Peta/Aset/PastGroundAndGate" unique_id=1932016371]
+position = Vector2(5544, 797)
+texture = ExtResource("3_exc10")
+centered = false
+flip_h = true
+
+[node name="Sprite2D9" type="Sprite2D" parent="HutanBakau/Peta/Aset/PastGroundAndGate" unique_id=1826379075]
+position = Vector2(6336, 797)
+texture = ExtResource("3_exc10")
+centered = false
+
+[node name="Sprite2D10" type="Sprite2D" parent="HutanBakau/Peta/Aset/PastGroundAndGate" unique_id=444303088]
+position = Vector2(7128, 797)
+texture = ExtResource("3_exc10")
+centered = false
+flip_h = true
+
+[node name="Sprite2D11" type="Sprite2D" parent="HutanBakau/Peta/Aset/PastGroundAndGate" unique_id=36304718]
+position = Vector2(7920, 797)
+texture = ExtResource("3_exc10")
+centered = false
+
+[node name="ClosedGate" type="Sprite2D" parent="HutanBakau/Peta/Aset/PastGroundAndGate" unique_id=1709662087]
+z_index = 2
+position = Vector2(3067.7515, 212.04144)
+scale = Vector2(0.71005917, 0.71005917)
+texture = ExtResource("4_7drm8")
+centered = false
+
+[node name="TimberWall" type="Sprite2D" parent="HutanBakau/Peta/Aset/PastGroundAndGate" unique_id=1584901797]
+z_index = 10
+position = Vector2(3607.3965, 212.04144)
+scale = Vector2(0.71005917, 0.71005917)
+texture = ExtResource("5_2oynq")
+centered = false
+
+[node name="Saka" type="Node2D" parent="HutanBakau/Peta/Aset" unique_id=755858689]
+z_index = 100
+position = Vector2(640, 839)
+
+[node name="Polygon2D" type="Polygon2D" parent="HutanBakau/Peta/Aset/Saka" unique_id=339551949]
+color = Color(0.04, 0.09, 0.12, 0.28)
+polygon = PackedVector2Array(-35, 2, -23, -3, 24, -3, 38, 2, 25, 8, -24, 8)
+
+[node name="Sprite" type="Sprite2D" parent="HutanBakau/Peta/Aset/Saka" unique_id=449105379]
+material = SubResource("ShaderMaterial_1gaem")
+scale = Vector2(0.46685916, 0.46685916)
+texture = SubResource("IdleRight0")
+offset = Vector2(0, -344)
+
+[node name="Node2D" type="Node2D" parent="HutanBakau/Peta/Aset/Saka" unique_id=1886055674]
+modulate = Color(1, 1, 1, 0)
+z_index = 2
+position = Vector2(8, -133)
+
+[node name="Polygon2D" type="Polygon2D" parent="HutanBakau/Peta/Aset/Saka/Node2D" unique_id=2120012170]
+color = Color(0.5, 0.77, 0.9, 0.22)
+polygon = PackedVector2Array(-24, 0, -12, -12, 0, -24, 12, -12, 24, 0, 12, 12, 0, 24, -12, 12)
+
+[node name="Polygon2D2" type="Polygon2D" parent="HutanBakau/Peta/Aset/Saka/Node2D" unique_id=1538399553]
+color = Color(0.75, 0.91, 0.95, 0.85)
+polygon = PackedVector2Array(-4, -4, 4, -4, 4, 4, -4, 4)
+
+[node name="NearTrees" type="Node2D" parent="HutanBakau/Peta/Aset" unique_id=534871850]
+z_index = 200
+
+[node name="Sprite2D" type="Sprite2D" parent="HutanBakau/Peta/Aset/NearTrees" unique_id=1304695907]
+modulate = Color(0.4, 0.49, 0.45, 1)
+position = Vector2(490, -250)
+scale = Vector2(1.1961722, 1.1961722)
+texture = ExtResource("8_yb37q")
+centered = false
+
+[node name="Sprite2D2" type="Sprite2D" parent="HutanBakau/Peta/Aset/NearTrees" unique_id=606617654]
+modulate = Color(0.4, 0.49, 0.45, 1)
+position = Vector2(6880, -190)
+scale = Vector2(1.1483253, 1.1483253)
+texture = ExtResource("8_yb37q")
+centered = false
+flip_h = true
+
+[node name="Astanapura" type="Node2D" parent="." unique_id=1216644927]
+position = Vector2(0, 1275)
+
+[node name="Judul" type="Label" parent="Astanapura" unique_id=329066079]
+z_index = 250
+offset_left = 48.0
+offset_top = -108.0
+offset_right = 48.0
+offset_bottom = -108.0
+theme_override_colors/font_color = Color(0.91764706, 0.8627451, 0.73333335, 1)
+theme_override_fonts/font = ExtResource("1_1gaem")
+theme_override_font_sizes/font_size = 68
+text = "2150 · Jalan Astanapura dan pipa uap"
+
+[node name="Peta" type="Control" parent="Astanapura" unique_id=26908869]
+clip_contents = true
+layout_mode = 3
+anchors_preset = 0
+offset_right = 3420.0
+offset_bottom = 941.0
+mouse_filter = 2
+
+[node name="Aset" type="Node2D" parent="Astanapura/Peta" unique_id=1697245561]
+position = Vector2(-2449.2012, 0)
+
+[node name="FutureStreetAndSteam" type="Node2D" parent="Astanapura/Peta/Aset" unique_id=1332072226]
+
+[node name="Polygon2D" type="Polygon2D" parent="Astanapura/Peta/Aset/FutureStreetAndSteam" unique_id=1034452814]
+color = Color(0.17254902, 0.27450982, 0.3137255, 1)
+polygon = PackedVector2Array(-1800, 941, 9400, 941, 9400, 1461, -1800, 1461)
+
+[node name="Sprite2D" type="Sprite2D" parent="Astanapura/Peta/Aset/FutureStreetAndSteam" unique_id=20551395]
+position = Vector2(-894.7988, 0)
+texture = ExtResource("9_tx0qp")
+centered = false
+
+[node name="Sprite2D2" type="Sprite2D" parent="Astanapura/Peta/Aset/FutureStreetAndSteam" unique_id=1338334702]
+position = Vector2(-894.7988, 797)
+texture = ExtResource("10_50coi")
+centered = false
+
+[node name="Sprite2D3" type="Sprite2D" parent="Astanapura/Peta/Aset/FutureStreetAndSteam" unique_id=1962392549]
+position = Vector2(777.2012, 0)
+texture = ExtResource("9_tx0qp")
+centered = false
+flip_h = true
+
+[node name="Sprite2D4" type="Sprite2D" parent="Astanapura/Peta/Aset/FutureStreetAndSteam" unique_id=666458045]
+position = Vector2(777.2012, 797)
+texture = ExtResource("10_50coi")
+centered = false
+flip_h = true
+
+[node name="Polygon2D2" type="Polygon2D" parent="Astanapura/Peta/Aset/FutureStreetAndSteam" unique_id=495359871]
+position = Vector2(777.2012, 0)
+color = Color(0.078431375, 0.1764706, 0.21176471, 1)
+polygon = PackedVector2Array(-24, 0, 24, 0, 24, 797, -24, 797)
+
+[node name="Sprite2D5" type="Sprite2D" parent="Astanapura/Peta/Aset/FutureStreetAndSteam" unique_id=1381948730]
+position = Vector2(2449.2012, 0)
+texture = ExtResource("9_tx0qp")
+centered = false
+
+[node name="Sprite2D6" type="Sprite2D" parent="Astanapura/Peta/Aset/FutureStreetAndSteam" unique_id=751794218]
+position = Vector2(2449.2012, 797)
+texture = ExtResource("10_50coi")
+centered = false
+
+[node name="Polygon2D3" type="Polygon2D" parent="Astanapura/Peta/Aset/FutureStreetAndSteam" unique_id=427253021]
+position = Vector2(2449.2012, 0)
+color = Color(0.078431375, 0.1764706, 0.21176471, 1)
+polygon = PackedVector2Array(-24, 0, 24, 0, 24, 797, -24, 797)
+
+[node name="Sprite2D7" type="Sprite2D" parent="Astanapura/Peta/Aset/FutureStreetAndSteam" unique_id=233950052]
+position = Vector2(4121.201, 0)
+texture = ExtResource("9_tx0qp")
+centered = false
+flip_h = true
+
+[node name="Sprite2D8" type="Sprite2D" parent="Astanapura/Peta/Aset/FutureStreetAndSteam" unique_id=1039039595]
+position = Vector2(4121.201, 797)
+texture = ExtResource("10_50coi")
+centered = false
+flip_h = true
+
+[node name="Polygon2D4" type="Polygon2D" parent="Astanapura/Peta/Aset/FutureStreetAndSteam" unique_id=120132857]
+position = Vector2(4121.201, 0)
+color = Color(0.078431375, 0.1764706, 0.21176471, 1)
+polygon = PackedVector2Array(-24, 0, 24, 0, 24, 797, -24, 797)
+
+[node name="Sprite2D9" type="Sprite2D" parent="Astanapura/Peta/Aset/FutureStreetAndSteam" unique_id=1281219727]
+position = Vector2(5793.201, 0)
+texture = ExtResource("9_tx0qp")
+centered = false
+
+[node name="Sprite2D10" type="Sprite2D" parent="Astanapura/Peta/Aset/FutureStreetAndSteam" unique_id=353563082]
+position = Vector2(5793.201, 797)
+texture = ExtResource("10_50coi")
+centered = false
+
+[node name="Polygon2D5" type="Polygon2D" parent="Astanapura/Peta/Aset/FutureStreetAndSteam" unique_id=195931868]
+position = Vector2(5793.201, 0)
+color = Color(0.078431375, 0.1764706, 0.21176471, 1)
+polygon = PackedVector2Array(-24, 0, 24, 0, 24, 797, -24, 797)
+
+[node name="Sprite2D11" type="Sprite2D" parent="Astanapura/Peta/Aset/FutureStreetAndSteam" unique_id=61328403]
+position = Vector2(7465.201, 0)
+texture = ExtResource("9_tx0qp")
+centered = false
+flip_h = true
+
+[node name="Sprite2D12" type="Sprite2D" parent="Astanapura/Peta/Aset/FutureStreetAndSteam" unique_id=1920487510]
+position = Vector2(7465.201, 797)
+texture = ExtResource("10_50coi")
+centered = false
+flip_h = true
+
+[node name="Polygon2D6" type="Polygon2D" parent="Astanapura/Peta/Aset/FutureStreetAndSteam" unique_id=1210927692]
+position = Vector2(7465.201, 0)
+color = Color(0.078431375, 0.1764706, 0.21176471, 1)
+polygon = PackedVector2Array(-24, 0, 24, 0, 24, 797, -24, 797)
+
+[node name="Sprite2D13" type="Sprite2D" parent="Astanapura/Peta/Aset/FutureStreetAndSteam" unique_id=531176404]
+position = Vector2(9137.201, 0)
+texture = ExtResource("9_tx0qp")
+centered = false
+
+[node name="Sprite2D14" type="Sprite2D" parent="Astanapura/Peta/Aset/FutureStreetAndSteam" unique_id=958693089]
+position = Vector2(9137.201, 797)
+texture = ExtResource("10_50coi")
+centered = false
+
+[node name="Polygon2D7" type="Polygon2D" parent="Astanapura/Peta/Aset/FutureStreetAndSteam" unique_id=1525047389]
+position = Vector2(9137.201, 0)
+color = Color(0.078431375, 0.1764706, 0.21176471, 1)
+polygon = PackedVector2Array(-24, 0, 24, 0, 24, 797, -24, 797)
+
+[node name="Sprite2D15" type="Sprite2D" parent="Astanapura/Peta/Aset/FutureStreetAndSteam" unique_id=1487442852]
+position = Vector2(4859.201, 190)
+scale = Vector2(0.6875, 0.6875)
+texture = ExtResource("11_datag")
+centered = false
+
+[node name="Saka" type="Node2D" parent="Astanapura/Peta/Aset" unique_id=2062975902]
+z_index = 100
+position = Vector2(3089.2012, 839)
+
+[node name="Polygon2D" type="Polygon2D" parent="Astanapura/Peta/Aset/Saka" unique_id=1074833691]
+color = Color(0.04, 0.09, 0.12, 0.28)
+polygon = PackedVector2Array(-35, 2, -23, -3, 24, -3, 38, 2, 25, 8, -24, 8)
+
+[node name="Sprite" type="Sprite2D" parent="Astanapura/Peta/Aset/Saka" unique_id=1716401919]
+material = SubResource("ShaderMaterial_1gaem")
+scale = Vector2(0.46685916, 0.46685916)
+texture = SubResource("IdleRight0")
+offset = Vector2(0, -344)
+
+[node name="Node2D" type="Node2D" parent="Astanapura/Peta/Aset/Saka" unique_id=827712959]
+modulate = Color(1, 1, 1, 0)
+z_index = 2
+position = Vector2(8, -133)
+
+[node name="Polygon2D" type="Polygon2D" parent="Astanapura/Peta/Aset/Saka/Node2D" unique_id=472379956]
+color = Color(0.5, 0.77, 0.9, 0.22)
+polygon = PackedVector2Array(-24, 0, -12, -12, 0, -24, 12, -12, 24, 0, 12, 12, 0, 24, -12, 12)
+
+[node name="Polygon2D2" type="Polygon2D" parent="Astanapura/Peta/Aset/Saka/Node2D" unique_id=1672042324]
+color = Color(0.75, 0.91, 0.95, 0.85)
+polygon = PackedVector2Array(-4, -4, 4, -4, 4, 4, -4, 4)

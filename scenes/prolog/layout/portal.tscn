@@ -1,0 +1,106 @@
+[gd_scene format=3]
+
+[ext_resource type="FontFile" path="res://assets/fonts/pixelify.ttf" id="1_qm4fi"]
+[ext_resource type="Texture2D" path="res://assets/world/ruins/sky.png" id="2_j26bw"]
+[ext_resource type="Texture2D" path="res://assets/world/ruins/city.tres" id="3_s21tp"]
+[ext_resource type="Texture2D" path="res://assets/world/room/aftermath.png" id="4_1hd4f"]
+[ext_resource type="Shader" path="res://assets/shaders/cutout.gdshader" id="5_yvcr7"]
+[ext_resource type="Texture2D" path="res://assets/world/room/safe.png" id="10_vsqdi"]
+[ext_resource type="Texture2D" path="res://assets/characters/saka/belt/idle_left.png" id="11_ue3do"]
+[ext_resource type="Shader" path="res://assets/shaders/portal.gdshader" id="12_nlw6p"]
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_qm4fi"]
+shader = ExtResource("5_yvcr7")
+shader_parameter/alpha_threshold = null
+
+[sub_resource type="AtlasTexture" id="IdleLeft2"]
+atlas = ExtResource("11_ue3do")
+region = Rect2(632, 33, 223, 689)
+filter_clip = true
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_s1pvl"]
+shader = ExtResource("12_nlw6p")
+shader_parameter/portal_radius = Vector2(155, 235)
+shader_parameter/surface_size = Vector2(465, 705)
+shader_parameter/elapsed = 0.0
+shader_parameter/openness = 1.0
+shader_parameter/intake = 0.0
+shader_parameter/pixel_size = 3.0
+
+[node name="Portal" type="Node2D" unique_id=894930562]
+texture_filter = 1
+
+[node name="Judul" type="Label" parent="." unique_id=733535506]
+z_index = 250
+offset_left = 48.0
+offset_top = -108.0
+offset_right = 48.0
+offset_bottom = -108.0
+theme_override_colors/font_color = Color(0.91764706, 0.8627451, 0.73333335, 1)
+theme_override_fonts/font = ExtResource("1_qm4fi")
+theme_override_font_sizes/font_size = 68
+text = "Portal · Penutup Prolog"
+
+[node name="Peta" type="Control" parent="." unique_id=1917953561]
+clip_contents = true
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1672.0
+offset_bottom = 941.0
+mouse_filter = 2
+
+[node name="Aset" type="Node2D" parent="Peta" unique_id=820155215]
+
+[node name="WindowClip" type="Control" parent="Peta/Aset" unique_id=40079035]
+clip_contents = true
+layout_mode = 3
+anchors_preset = 0
+offset_left = 239.0
+offset_top = 254.0
+offset_right = 944.0
+offset_bottom = 503.0
+mouse_filter = 2
+
+[node name="Sky" type="Sprite2D" parent="Peta/Aset/WindowClip" unique_id=10952036]
+position = Vector2(-195, -254)
+texture = ExtResource("2_j26bw")
+centered = false
+
+[node name="City" type="Sprite2D" parent="Peta/Aset/WindowClip" unique_id=1748738733]
+position = Vector2(-239, -254)
+texture = ExtResource("3_s21tp")
+centered = false
+
+[node name="RoomShell" type="Sprite2D" parent="Peta/Aset" unique_id=887034703]
+texture = ExtResource("4_1hd4f")
+centered = false
+
+[node name="OpenSafe" type="Sprite2D" parent="Peta/Aset" unique_id=464003948]
+texture = ExtResource("10_vsqdi")
+centered = false
+
+[node name="SakaPreview" type="Node2D" parent="Peta/Aset" unique_id=42933816]
+z_index = 2
+position = Vector2(1320, 760)
+
+[node name="Sprite" type="Sprite2D" parent="Peta/Aset/SakaPreview" unique_id=231175654]
+material = SubResource("ShaderMaterial_qm4fi")
+scale = Vector2(0.54992765, 0.54992765)
+texture = SubResource("IdleLeft2")
+offset = Vector2(0, -344.5)
+
+[node name="PrologEnding" type="Node2D" parent="Peta/Aset" unique_id=950027655]
+z_index = 3
+
+[node name="RoomPortal" type="Node2D" parent="Peta/Aset/PrologEnding" unique_id=476346069]
+z_index = -2
+texture_filter = 1
+position = Vector2(1020, 570)
+
+[node name="PortalSurface" type="ColorRect" parent="Peta/Aset/PrologEnding/RoomPortal" unique_id=1122332745]
+material = SubResource("ShaderMaterial_s1pvl")
+offset_left = -232.5
+offset_top = -352.5
+offset_right = 232.5
+offset_bottom = 352.5
+mouse_filter = 2

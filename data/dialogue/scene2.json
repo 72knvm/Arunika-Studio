@@ -1,0 +1,48 @@
+{
+	"summaries": {
+		"gate": "Gerbang kayu terkunci. Saka mencari jalan lain.",
+		"first_arrival": "Sabuk memindahkan Saka ke Astanapura setelah Doomsday. Ia masih berada di lokasi yang sama, tetapi di era berbeda.",
+		"rear_block": "Keadaan di belakang terlalu kacau untuk dilalui. Saka meneruskan jalan ke depan.",
+		"steam": "Uap panas menghalangi jalan di depan. Saka harus mencari jalan lain.",
+		"second_arrival": "Saka kembali ke hutan bakau di balik gerbang. Ia bisa meneruskan perjalanan ke gudang rempah."
+	},
+  "cooperative_pass": [
+    {"text":"Lho… kayak kenal gedung ini.","hold":3.2},
+    {"text":"Kopdes kayaknya bisa spawn di mana aja.","hold":3.8}
+  ],
+  "gate": [
+    {"speaker":"Saka","text":"Dikunci..."},
+    {"speaker":"Saka","text":"Kayu setebal ini... didobrak juga percuma."},
+    {"speaker":"Saka","text":"Gua harus cari jalan masuk lain."}
+  ],
+  "first_cue": [
+    {"speaker":"Saka","text":"Tunggu... tadi gua lihat bangunan?","hold":3.2},
+    {"speaker":"Saka","text":"Sabuknya juga... bereaksi?","hold":2.6},
+    {"speaker":"Arkeo-Optics","text":"Resonansi waktu terdeteksi.","hold":2.7},
+    {"speaker":"Saka","text":"Kayak waktu di kamar...","hold":2.5},
+    {"speaker":"Arkeo-Optics","text":"Resonansi stabil. Sinkronisasi tersedia.","hold":3.6},
+    {"speaker":"Saka","text":"Stabil...? ...Oke. Coba sekali lagi.","hold":3.0}
+  ],
+  "first_arrival": [
+    {"speaker":"Saka","text":"Astanapura...? Gua balik?"},
+    {"speaker":"Saka","text":"Gerbangnya tadi persis di sini..."},
+    {"speaker":"Saka","text":"Jadi... gua nggak pindah tempat?"},
+    {"speaker":"Saka","text":"Yang berubah... waktunya?"}
+  ],
+  "rear_block": [
+    {"speaker":"Saka","text":"Di belakang kacau banget. Nggak mungkin gua balik lewat sana."}
+  ],
+  "steam": [
+		{"speaker":"Saka","text":"Panas banget… lebih dekat dikit aja nggak kuat."},
+		{"speaker":"Saka","text":"Balik juga nggak bisa. Terus gua mesti ke mana?"}
+  ],
+  "second_cue": [
+		{"speaker":"Arkeo-Optics","text":"Resonansi waktu terdeteksi kembali.","hold":2.8},
+    {"speaker":"Saka","text":"Cahayanya sama...","hold":2.5},
+    {"speaker":"Saka","text":"Kalau gua bisa balik ke hutan tadi...","hold":3.1}
+  ],
+  "second_arrival": [
+    {"speaker":"Saka","text":"Berhasil..."},
+    {"speaker":"Saka","text":"Oke... mulai ngerti."}
+  ]
+}

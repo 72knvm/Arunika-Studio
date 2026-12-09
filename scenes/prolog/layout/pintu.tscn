@@ -1,0 +1,59 @@
+[gd_scene format=3]
+
+[ext_resource type="FontFile" path="res://assets/fonts/pixelify.ttf" id="1_8y7ys"]
+[ext_resource type="Texture2D" path="res://assets/ui/door/left.png" id="43_3mw8v"]
+[ext_resource type="Texture2D" path="res://assets/ui/door/right.png" id="44_qp4ge"]
+
+[node name="TampilanDekatPintu" type="Node2D" unique_id=454047930]
+texture_filter = 1
+
+[node name="Judul" type="Label" parent="." unique_id=968223042]
+z_index = 250
+offset_left = 48.0
+offset_top = -108.0
+offset_right = 48.0
+offset_bottom = -108.0
+theme_override_colors/font_color = Color(0.91764706, 0.8627451, 0.73333335, 1)
+theme_override_fonts/font = ExtResource("1_8y7ys")
+theme_override_font_sizes/font_size = 68
+text = "Pintu Megabuilding · Tampilan dekat"
+
+[node name="Peta" type="Control" parent="." unique_id=1441599768]
+clip_contents = true
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1672.0
+offset_bottom = 941.0
+mouse_filter = 2
+
+[node name="Aset" type="Node2D" parent="Peta" unique_id=678574239]
+
+[node name="Celah" type="Polygon2D" parent="Peta/Aset" unique_id=1011716476]
+color = Color(0.043137256, 0.08235294, 0.10980392, 1)
+polygon = PackedVector2Array(0, 0, 1672, 0, 1672, 941, 0, 941)
+
+[node name="DaunPintu" type="Polygon2D" parent="Peta/Aset" unique_id=1261654427]
+color = Color(0.14509805, 0.24313726, 0.28235295, 1)
+polygon = PackedVector2Array(0, 0, 714, 0, 714, 941, 0, 941)
+
+[node name="TepiPintu" type="Polygon2D" parent="Peta/Aset" unique_id=1010327135]
+color = Color(0.21176471, 0.3254902, 0.36862746, 1)
+polygon = PackedVector2Array(644, 0, 714, 0, 714, 941, 644, 941)
+
+[node name="DaunPintu2" type="Polygon2D" parent="Peta/Aset" unique_id=1409025977]
+color = Color(0.14509805, 0.24313726, 0.28235295, 1)
+polygon = PackedVector2Array(958, 0, 1672, 0, 1672, 941, 958, 941)
+
+[node name="TepiPintu2" type="Polygon2D" parent="Peta/Aset" unique_id=642518696]
+color = Color(0.21176471, 0.3254902, 0.36862746, 1)
+polygon = PackedVector2Array(958, 0, 1028, 0, 1028, 941, 958, 941)
+
+[node name="TanganKiri" type="Sprite2D" parent="Peta/Aset" unique_id=1028771040]
+position = Vector2(74, 0)
+texture = ExtResource("43_3mw8v")
+centered = false
+
+[node name="TanganKanan" type="Sprite2D" parent="Peta/Aset" unique_id=1099696034]
+position = Vector2(-74, 0)
+texture = ExtResource("44_qp4ge")
+centered = false

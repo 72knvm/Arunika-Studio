@@ -1,0 +1,168 @@
+[gd_scene format=3]
+
+[ext_resource type="FontFile" path="res://assets/fonts/pixelify.ttf" id="1_font"]
+[ext_resource type="Texture2D" path="res://assets/act1/scene4/foothill/master_682_lumpur.png" id="2_past"]
+[ext_resource type="Texture2D" path="res://assets/world/ruins/sky.png" id="3_sky"]
+[ext_resource type="Texture2D" path="res://assets/world/ruins/city.tres" id="4_city"]
+[ext_resource type="Texture2D" path="res://assets/act1/scene4/foothill/foreground_2150_pixel.png" id="5_future_fg"]
+[ext_resource type="Texture2D" path="res://assets/act1/scene4/foothill/acid_2150_pixel.png" id="6_acid"]
+[ext_resource type="Texture2D" path="res://assets/act1/scene4/dam/master_lumpur.png" id="7_dam_mud"]
+[ext_resource type="Texture2D" path="res://assets/act1/scene4/dam/master_surut.png" id="8_dam_dry"]
+[ext_resource type="Texture2D" path="res://assets/act1/scene4/terowongan/master_pintu_altar.png" id="9_tunnel"]
+[ext_resource type="Texture2D" path="res://assets/act1/scene4/terowongan/pipa_depan.png" id="10_pipes"]
+[ext_resource type="Texture2D" path="res://assets/act1/scene4/maran/master_idle_left.png" id="11_maran_idle"]
+[ext_resource type="Texture2D" path="res://assets/act1/scene4/maran/pose_pistol_left.png" id="12_maran_pistol"]
+[ext_resource type="Texture2D" path="res://assets/act1/scene4/foothill/saka_tarik_pasak.png" id="13_pull"]
+[ext_resource type="Texture2D" path="res://assets/characters/saka/jarik/idle_right.png" id="14_saka"]
+[ext_resource type="Texture2D" path="res://assets/act1/mangrove/backdrop.png" id="15_mangrove"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_saka"]
+atlas = ExtResource("14_saka")
+region = Rect2(0, 0, 512, 720)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pull"]
+atlas = ExtResource("13_pull")
+region = Rect2(0, 0, 512, 768)
+filter_clip = true
+
+[node name="KakiBukitKuil" type="Node2D"]
+texture_filter = 1
+
+[node name="Foothill" type="Node2D" parent="."]
+position = Vector2(0, 145)
+
+[node name="Judul" type="Label" parent="Foothill"]
+z_index = 250
+offset_left = 48.0
+offset_top = -108.0
+offset_right = 1600.0
+offset_bottom = -20.0
+theme_override_colors/font_color = Color(0.917647, 0.862745, 0.733333, 1)
+theme_override_fonts/font = ExtResource("1_font")
+theme_override_font_sizes/font_size = 68
+text = "Kaki Bukit Kuil  ·  682  ·  2150  ·  Bendungan  ·  Terowongan"
+
+[node name="Past682" type="Control" parent="Foothill"]
+clip_contents = true
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1672.0
+offset_bottom = 941.0
+mouse_filter = 2
+
+[node name="MangroveBackdrop" type="Sprite2D" parent="Foothill/Past682"]
+position = Vector2(0, -24)
+texture = ExtResource("15_mangrove")
+centered = false
+
+[node name="Backdrop" type="Sprite2D" parent="Foothill/Past682"]
+texture = ExtResource("2_past")
+centered = false
+
+[node name="SakaJarik" type="Sprite2D" parent="Foothill/Past682"]
+position = Vector2(652, 668)
+scale = Vector2(0.394, 0.394)
+texture = SubResource("AtlasTexture_saka")
+
+[node name="Future2150" type="Control" parent="Foothill"]
+clip_contents = true
+layout_mode = 3
+anchors_preset = 0
+offset_left = 1800.0
+offset_right = 3472.0
+offset_bottom = 941.0
+mouse_filter = 2
+
+[node name="DoomsdaySky" type="Sprite2D" parent="Foothill/Future2150"]
+position = Vector2(0, -86)
+texture = ExtResource("3_sky")
+centered = false
+
+[node name="DoomsdayCity" type="Sprite2D" parent="Foothill/Future2150"]
+position = Vector2(72, -38)
+scale = Vector2(0.76, 0.76)
+texture = ExtResource("4_city")
+centered = false
+
+[node name="Foreground" type="Sprite2D" parent="Foothill/Future2150"]
+scale = Vector2(4, 4)
+texture = ExtResource("5_future_fg")
+centered = false
+
+[node name="Acid" type="Sprite2D" parent="Foothill/Future2150"]
+scale = Vector2(4, 4)
+texture = ExtResource("6_acid")
+centered = false
+
+[node name="DamLumpur" type="Control" parent="Foothill"]
+clip_contents = true
+layout_mode = 3
+anchors_preset = 0
+offset_left = 3600.0
+offset_right = 5272.0
+offset_bottom = 941.0
+mouse_filter = 2
+
+[node name="MangroveBackdrop" type="Sprite2D" parent="Foothill/DamLumpur"]
+position = Vector2(-470, -320)
+scale = Vector2(1.45, 1.45)
+texture = ExtResource("15_mangrove")
+centered = false
+
+[node name="Backdrop" type="Sprite2D" parent="Foothill/DamLumpur"]
+texture = ExtResource("7_dam_mud")
+centered = false
+
+[node name="SakaTarikPasak" type="Sprite2D" parent="Foothill/DamLumpur"]
+position = Vector2(420, 620)
+scale = Vector2(0.38, 0.38)
+texture = SubResource("AtlasTexture_pull")
+
+[node name="DamSurut" type="Control" parent="Foothill"]
+clip_contents = true
+layout_mode = 3
+anchors_preset = 0
+offset_left = 5400.0
+offset_right = 7072.0
+offset_bottom = 941.0
+mouse_filter = 2
+
+[node name="MangroveBackdrop" type="Sprite2D" parent="Foothill/DamSurut"]
+position = Vector2(-470, -320)
+scale = Vector2(1.45, 1.45)
+texture = ExtResource("15_mangrove")
+centered = false
+
+[node name="Backdrop" type="Sprite2D" parent="Foothill/DamSurut"]
+texture = ExtResource("8_dam_dry")
+centered = false
+
+[node name="Terowongan" type="Control" parent="Foothill"]
+clip_contents = true
+layout_mode = 3
+anchors_preset = 0
+offset_left = 7200.0
+offset_right = 9700.0
+offset_bottom = 941.0
+mouse_filter = 2
+
+[node name="Walls" type="Sprite2D" parent="Foothill/Terowongan"]
+scale = Vector2(3.98729, 3.98729)
+texture = ExtResource("9_tunnel")
+centered = false
+
+[node name="MaranIdle" type="Sprite2D" parent="Foothill/Terowongan"]
+position = Vector2(1487, 654)
+scale = Vector2(2, 2)
+texture = ExtResource("11_maran_idle")
+
+[node name="MaranPistol" type="Sprite2D" parent="Foothill/Terowongan"]
+position = Vector2(1639, 654)
+scale = Vector2(2, 2)
+texture = ExtResource("12_maran_pistol")
+
+[node name="Pipes" type="Sprite2D" parent="Foothill/Terowongan"]
+scale = Vector2(3.98729, 3.98729)
+texture = ExtResource("10_pipes")
+centered = false

@@ -1,0 +1,294 @@
+[gd_scene format=3]
+
+[ext_resource type="FontFile" path="res://assets/fonts/pixelify.ttf" id="1_hbu18"]
+[ext_resource type="Texture2D" path="res://assets/act1/wanua/layer/langit.png" id="2_37kqr"]
+[ext_resource type="Texture2D" path="res://assets/act1/wanua/layer/vegetasi-air.png" id="3_dwwjx"]
+[ext_resource type="Texture2D" path="res://assets/act1/wanua/layer/jalan.png" id="4_ssddi"]
+[ext_resource type="Texture2D" path="res://assets/act1/wanua/properti/rumah_besar.png" id="5_en2dm"]
+[ext_resource type="Texture2D" path="res://assets/act1/wanua/properti/rumah_kecil.png" id="6_4r2lw"]
+[ext_resource type="Texture2D" path="res://assets/act1/wanua/properti/rak_ikan.png" id="7_cnni3"]
+[ext_resource type="Texture2D" path="res://assets/act1/wanua/properti/perahu.png" id="8_sf5vf"]
+[ext_resource type="Texture2D" path="res://assets/act1/wanua/properti/pondok.png" id="9_1ryie"]
+[ext_resource type="Texture2D" path="res://assets/act1/wanua/properti/meja_kerja.png" id="10_ekpb4"]
+[ext_resource type="Shader" path="res://assets/shaders/cutout.gdshader" id="11_w4dna"]
+[ext_resource type="Texture2D" path="res://assets/characters/saka/belt/idle_right.png" id="12_8j70j"]
+[ext_resource type="Texture2D" path="res://assets/act1/wanua/npc/leman.png" id="13_lokjh"]
+[ext_resource type="Texture2D" path="res://assets/act1/wanua/npc/ibu_ikan_v02.png" id="14_la63c"]
+[ext_resource type="Texture2D" path="res://assets/characters/pranata/idle.png" id="15_ykx3v"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_hbu18"]
+atlas = ExtResource("4_ssddi")
+region = Rect2(0, 202, 1080, 1)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_37kqr"]
+atlas = ExtResource("5_en2dm")
+region = Rect2(33, 89, 1336, 990)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_dwwjx"]
+atlas = ExtResource("6_4r2lw")
+region = Rect2(129, 125, 996, 1007)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ssddi"]
+atlas = ExtResource("7_cnni3")
+region = Rect2(0, 0, 468, 217)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_en2dm"]
+atlas = ExtResource("8_sf5vf")
+region = Rect2(4, 4, 499, 192)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_4r2lw"]
+atlas = ExtResource("9_1ryie")
+region = Rect2(18, 24, 1650, 891)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cnni3"]
+atlas = ExtResource("10_ekpb4")
+region = Rect2(4, 4, 349, 191)
+filter_clip = true
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_sf5vf"]
+shader = ExtResource("11_w4dna")
+shader_parameter/alpha_threshold = null
+
+[sub_resource type="AtlasTexture" id="IdleRight1"]
+atlas = ExtResource("12_8j70j")
+region = Rect2(184, 123, 169, 542)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1ryie"]
+atlas = ExtResource("13_lokjh")
+region = Rect2(4, 4, 613, 1025)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ekpb4"]
+atlas = ExtResource("14_la63c")
+region = Rect2(19, 13, 729, 2165)
+filter_clip = true
+
+[sub_resource type="AtlasTexture" id="Frame0"]
+atlas = ExtResource("15_ykx3v")
+region = Rect2(0, 0, 256, 576)
+filter_clip = true
+
+[node name="Wanua" type="Node2D" unique_id=962090312]
+texture_filter = 1
+
+[node name="Wanua" type="Node2D" parent="." unique_id=2125787598]
+position = Vector2(0, 145)
+
+[node name="Judul" type="Label" parent="Wanua" unique_id=50268888]
+z_index = 250
+offset_left = 48.0
+offset_top = -108.0
+offset_right = 48.0
+offset_bottom = -108.0
+theme_override_colors/font_color = Color(0.91764706, 0.8627451, 0.73333335, 1)
+theme_override_fonts/font = ExtResource("1_hbu18")
+theme_override_font_sizes/font_size = 68
+text = "Pesisir Wanua   ·   Kampung   ·   Galangan Ki Pranata"
+
+[node name="Peta" type="Control" parent="Wanua" unique_id=173398206]
+clip_contents = true
+layout_mode = 3
+anchors_preset = 0
+offset_right = 8890.0
+offset_bottom = 941.0
+mouse_filter = 2
+
+[node name="Aset" type="Node2D" parent="Wanua/Peta" unique_id=1429015412]
+
+[node name="WanuaSky" type="Sprite2D" parent="Wanua/Peta/Aset" unique_id=2097567194]
+position = Vector2(0, 11.054187)
+scale = Vector2(8.231482, 4.635468)
+texture = ExtResource("2_37kqr")
+centered = false
+
+[node name="CoastAndTrees" type="Sprite2D" parent="Wanua/Peta/Aset/WanuaSky" unique_id=1279046867]
+position = Vector2(0, -35.64)
+scale = Vector2(1, 1.22)
+texture = ExtResource("3_dwwjx")
+centered = false
+
+[node name="ColorRect" type="ColorRect" parent="Wanua/Peta/Aset/WanuaSky" unique_id=1940489144]
+show_behind_parent = true
+offset_top = -3.3846972
+offset_right = 1080.0
+offset_bottom = 0.99999976
+mouse_filter = 2
+color = Color(0.47058824, 0.61960787, 0.6862745, 1)
+
+[node name="WanuaRoad" type="Sprite2D" parent="Wanua/Peta/Aset" unique_id=1729314924]
+position = Vector2(0, 11.054187)
+scale = Vector2(8.231482, 4.635468)
+texture = ExtResource("4_ssddi")
+centered = false
+
+[node name="Sprite2D" type="Sprite2D" parent="Wanua/Peta/Aset" unique_id=1724675639]
+position = Vector2(0, 951.0542)
+scale = Vector2(8.231482, 219.94582)
+texture = SubResource("AtlasTexture_hbu18")
+centered = false
+
+[node name="KampungProps" type="Node2D" parent="Wanua/Peta/Aset" unique_id=1494197673]
+
+[node name="rumah_besar" type="Sprite2D" parent="Wanua/Peta/Aset/KampungProps" unique_id=1638207178]
+position = Vector2(2150, 818)
+scale = Vector2(0.7070707, 0.7070707)
+texture = SubResource("AtlasTexture_37kqr")
+offset = Vector2(0, -495)
+
+[node name="rumah_kecil" type="Sprite2D" parent="Wanua/Peta/Aset/KampungProps" unique_id=449938661]
+position = Vector2(3030, 818)
+scale = Vector2(0.69513404, 0.69513404)
+texture = SubResource("AtlasTexture_dwwjx")
+offset = Vector2(0, -503.5)
+
+[node name="rak_ikan" type="Sprite2D" parent="Wanua/Peta/Aset/KampungProps" unique_id=175342128]
+position = Vector2(2630, 823)
+scale = Vector2(0.718894, 0.718894)
+texture = SubResource("AtlasTexture_ssddi")
+offset = Vector2(0, -108.5)
+
+[node name="Sprite2D" type="Sprite2D" parent="Wanua/Peta/Aset/KampungProps" unique_id=1954433192]
+position = Vector2(4050, 818)
+scale = Vector2(0.68686867, 0.68686867)
+texture = SubResource("AtlasTexture_37kqr")
+offset = Vector2(0, -495)
+
+[node name="Sprite2D2" type="Sprite2D" parent="Wanua/Peta/Aset/KampungProps" unique_id=915941783]
+position = Vector2(5900, 818)
+scale = Vector2(0.69513404, 0.69513404)
+texture = SubResource("AtlasTexture_dwwjx")
+offset = Vector2(0, -503.5)
+
+[node name="GalanganProps" type="Node2D" parent="Wanua/Peta/Aset" unique_id=1090667250]
+
+[node name="perahu" type="Sprite2D" parent="Wanua/Peta/Aset/GalanganProps" unique_id=65420867]
+position = Vector2(7885, 804)
+scale = Vector2(0.8854167, 0.8854167)
+texture = SubResource("AtlasTexture_en2dm")
+offset = Vector2(0, -96)
+
+[node name="pondok" type="Sprite2D" parent="Wanua/Peta/Aset/GalanganProps" unique_id=837511558]
+position = Vector2(8130, 814)
+scale = Vector2(0.7295174, 0.7295174)
+texture = SubResource("AtlasTexture_4r2lw")
+offset = Vector2(0, -445.5)
+
+[node name="meja_kerja" type="Sprite2D" parent="Wanua/Peta/Aset/GalanganProps" unique_id=244954443]
+position = Vector2(8460, 823)
+scale = Vector2(0.84816754, 0.84816754)
+texture = SubResource("AtlasTexture_cnni3")
+offset = Vector2(0, -95.5)
+
+[node name="Saka" type="Node2D" parent="Wanua/Peta/Aset" unique_id=1631981220]
+z_index = 2
+position = Vector2(410.10483, 839.229)
+
+[node name="Polygon2D" type="Polygon2D" parent="Wanua/Peta/Aset/Saka" unique_id=151756026]
+color = Color(0.26, 0.17, 0.23, 0.28)
+polygon = PackedVector2Array(-48, 4, -35, -3, 30, -3, 49, 5, 30, 12, -30, 12)
+
+[node name="Sprite" type="Sprite2D" parent="Wanua/Peta/Aset/Saka" unique_id=805057577]
+material = SubResource("ShaderMaterial_sf5vf")
+scale = Vector2(0.5450989, 0.5450989)
+texture = SubResource("IdleRight1")
+offset = Vector2(0, -271)
+
+[node name="Node2D" type="Node2D" parent="Wanua/Peta/Aset" unique_id=959076751]
+z_index = 1
+position = Vector2(2300, 839.229)
+
+[node name="Polygon2D" type="Polygon2D" parent="Wanua/Peta/Aset/Node2D" unique_id=949055082]
+color = Color(0.26, 0.17, 0.23, 0.23)
+polygon = PackedVector2Array(-29, 2, -19, -3, 21, -3, 32, 2, 20, 8, -20, 8)
+
+[node name="Sprite2D" type="Sprite2D" parent="Wanua/Peta/Aset/Node2D" unique_id=1489659461]
+scale = Vector2(0.18243903, 0.18243903)
+texture = SubResource("AtlasTexture_1ryie")
+offset = Vector2(0, -512.5)
+
+[node name="Node2D2" type="Node2D" parent="Wanua/Peta/Aset" unique_id=795908746]
+z_index = 1
+position = Vector2(2750, 839.229)
+
+[node name="Polygon2D" type="Polygon2D" parent="Wanua/Peta/Aset/Node2D2" unique_id=1371241451]
+color = Color(0.26, 0.17, 0.23, 0.23)
+polygon = PackedVector2Array(-29, 2, -19, -3, 21, -3, 32, 2, 20, 8, -20, 8)
+
+[node name="Sprite2D" type="Sprite2D" parent="Wanua/Peta/Aset/Node2D2" unique_id=292831808]
+scale = Vector2(0.12378753, 0.12378753)
+texture = SubResource("AtlasTexture_ekpb4")
+offset = Vector2(0, -1082.5)
+
+[node name="Pranata" type="Node2D" parent="Wanua/Peta/Aset" unique_id=87190925]
+z_index = 1
+position = Vector2(8410, 839.229)
+
+[node name="Polygon2D" type="Polygon2D" parent="Wanua/Peta/Aset/Pranata" unique_id=107638915]
+color = Color(0.26, 0.17, 0.23, 0.23)
+polygon = PackedVector2Array(-46, 2, -30, -3, 24, -3, 38, 2, 20, 8, -30, 8)
+
+[node name="KiPranata" type="Sprite2D" parent="Wanua/Peta/Aset/Pranata" unique_id=154629637]
+scale = Vector2(0.5089286, 0.5089286)
+texture = SubResource("Frame0")
+offset = Vector2(0, -280)
+
+[node name="Node2D3" type="Node2D" parent="Wanua/Peta/Aset" unique_id=1498563841]
+z_index = 1
+position = Vector2(3900, 839.229)
+
+[node name="Polygon2D" type="Polygon2D" parent="Wanua/Peta/Aset/Node2D3" unique_id=781992467]
+color = Color(0.26, 0.17, 0.23, 0.23)
+polygon = PackedVector2Array(-29, 2, -19, -3, 21, -3, 32, 2, 20, 8, -20, 8)
+
+[node name="Sprite2D" type="Sprite2D" parent="Wanua/Peta/Aset/Node2D3" unique_id=530803588]
+scale = Vector2(0.12009238, 0.12009238)
+texture = SubResource("AtlasTexture_ekpb4")
+offset = Vector2(0, -1082.5)
+flip_h = true
+
+[node name="Node2D4" type="Node2D" parent="Wanua/Peta/Aset" unique_id=1185373388]
+z_index = 1
+position = Vector2(4180, 839.229)
+
+[node name="Polygon2D" type="Polygon2D" parent="Wanua/Peta/Aset/Node2D4" unique_id=1507308998]
+color = Color(0.26, 0.17, 0.23, 0.23)
+polygon = PackedVector2Array(-29, 2, -19, -3, 21, -3, 32, 2, 20, 8, -20, 8)
+
+[node name="Sprite2D" type="Sprite2D" parent="Wanua/Peta/Aset/Node2D4" unique_id=340931017]
+scale = Vector2(0.12655888, 0.12655888)
+texture = SubResource("AtlasTexture_ekpb4")
+offset = Vector2(0, -1082.5)
+
+[node name="Node2D5" type="Node2D" parent="Wanua/Peta/Aset" unique_id=1819383382]
+z_index = 1
+position = Vector2(5600, 839.229)
+
+[node name="Polygon2D" type="Polygon2D" parent="Wanua/Peta/Aset/Node2D5" unique_id=125855821]
+color = Color(0.26, 0.17, 0.23, 0.23)
+polygon = PackedVector2Array(-29, 2, -19, -3, 21, -3, 32, 2, 20, 8, -20, 8)
+
+[node name="Sprite2D" type="Sprite2D" parent="Wanua/Peta/Aset/Node2D5" unique_id=979460050]
+scale = Vector2(0.12286374, 0.12286374)
+texture = SubResource("AtlasTexture_ekpb4")
+offset = Vector2(0, -1082.5)
+flip_h = true
+
+[node name="Node2D6" type="Node2D" parent="Wanua/Peta/Aset" unique_id=291943775]
+z_index = 1
+position = Vector2(5980, 839.229)
+
+[node name="Polygon2D" type="Polygon2D" parent="Wanua/Peta/Aset/Node2D6" unique_id=350205316]
+color = Color(0.26, 0.17, 0.23, 0.23)
+polygon = PackedVector2Array(-29, 2, -19, -3, 21, -3, 32, 2, 20, 8, -20, 8)
+
+[node name="Sprite2D" type="Sprite2D" parent="Wanua/Peta/Aset/Node2D6" unique_id=153955381]
+scale = Vector2(0.12840647, 0.12840647)
+texture = SubResource("AtlasTexture_ekpb4")
+offset = Vector2(0, -1082.5)

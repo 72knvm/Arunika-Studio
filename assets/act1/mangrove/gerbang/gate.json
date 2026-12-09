@@ -1,0 +1,22 @@
+{
+	"display_post_height": 600.0,
+	"far_foot": [
+		215.0,
+		835.0
+	],
+	"fence_offset": [
+		760.0,
+		0.0
+	],
+	"near_foot": [
+		820.0,
+		990.0
+	],
+	"near_post_top": 145.0,
+	"near_world": [
+		3650.0,
+		915.0
+	],
+	"opaque_left": 164,
+	"status": "Both gate and foreground wall are tall, solid and opaque. Near post at right preserves the visible door face."
+}

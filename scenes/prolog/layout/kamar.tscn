@@ -1,0 +1,97 @@
+[gd_scene format=3]
+
+[ext_resource type="FontFile" path="res://assets/fonts/pixelify.ttf" id="1_8y7ys"]
+[ext_resource type="Texture2D" path="res://assets/world/morning/sky.png" id="2_mmhuo"]
+[ext_resource type="Texture2D" path="res://assets/world/morning/city.tres" id="3_bqpgd"]
+[ext_resource type="Texture2D" path="res://assets/world/room/morning.png" id="4_ar03t"]
+[ext_resource type="Shader" path="res://assets/shaders/cutout.gdshader" id="5_5tt08"]
+[ext_resource type="Texture2D" path="res://assets/characters/saka/sleep.png" id="6_4fca6"]
+[ext_resource type="Texture2D" path="res://assets/characters/tara/idle.png" id="7_ln504"]
+
+[sub_resource type="ShaderMaterial" id="SleepMaterial"]
+shader = ExtResource("5_5tt08")
+shader_parameter/alpha_threshold = 0.5
+
+[sub_resource type="AtlasTexture" id="SleepTexture"]
+atlas = ExtResource("6_4fca6")
+region = Rect2(97, 111, 1989, 529)
+filter_clip = true
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_8y7ys"]
+shader = ExtResource("5_5tt08")
+shader_parameter/alpha_threshold = null
+
+[sub_resource type="AtlasTexture" id="Idle1"]
+atlas = ExtResource("7_ln504")
+region = Rect2(246, 162, 247, 559)
+filter_clip = true
+
+[node name="KamarSaka" type="Node2D" unique_id=543114188]
+texture_filter = 1
+
+[node name="Judul" type="Label" parent="." unique_id=1395990746]
+z_index = 250
+offset_left = 48.0
+offset_top = -108.0
+offset_right = 48.0
+offset_bottom = -108.0
+theme_override_colors/font_color = Color(0.91764706, 0.8627451, 0.73333335, 1)
+theme_override_fonts/font = ExtResource("1_8y7ys")
+theme_override_font_sizes/font_size = 68
+text = "1 · Kamar Saka"
+
+[node name="Peta" type="Control" parent="." unique_id=1870246536]
+clip_contents = true
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1672.0
+offset_bottom = 941.0
+mouse_filter = 2
+
+[node name="Aset" type="Node2D" parent="Peta" unique_id=333975565]
+
+[node name="WindowClip" type="Control" parent="Peta/Aset" unique_id=1978038945]
+clip_contents = true
+layout_mode = 3
+anchors_preset = 0
+offset_left = 239.0
+offset_top = 254.0
+offset_right = 944.0
+offset_bottom = 503.0
+mouse_filter = 2
+
+[node name="Sky" type="Sprite2D" parent="Peta/Aset/WindowClip" unique_id=206211756]
+position = Vector2(-195, -254)
+texture = ExtResource("2_mmhuo")
+centered = false
+
+[node name="City" type="Sprite2D" parent="Peta/Aset/WindowClip" unique_id=2135559708]
+position = Vector2(-239, -254)
+texture = ExtResource("3_bqpgd")
+centered = false
+
+[node name="RoomShell" type="Sprite2D" parent="Peta/Aset" unique_id=1387246404]
+texture = ExtResource("4_ar03t")
+centered = false
+
+[node name="SleepingSaka" type="Node2D" parent="Peta/Aset" unique_id=1859252124]
+texture_filter = 1
+position = Vector2(65, 525)
+
+[node name="Sprite" type="Sprite2D" parent="Peta/Aset/SleepingSaka" unique_id=1853251429]
+material = SubResource("SleepMaterial")
+scale = Vector2(0.216189, 0.216189)
+texture = SubResource("SleepTexture")
+centered = false
+
+[node name="Tara" type="Node2D" parent="Peta/Aset" unique_id=375750425]
+texture_filter = 1
+position = Vector2(610, 760)
+
+[node name="Sprite" type="Sprite2D" parent="Peta/Aset/Tara" unique_id=381886753]
+material = SubResource("ShaderMaterial_8y7ys")
+position = Vector2(9.234994, 0)
+scale = Vector2(0.59580606, 0.59580606)
+texture = SubResource("Idle1")
+offset = Vector2(0, -279.5)
+flip_h = true
